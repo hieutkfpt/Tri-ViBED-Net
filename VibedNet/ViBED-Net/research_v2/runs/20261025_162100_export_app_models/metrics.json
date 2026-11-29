@@ -1,0 +1,15 @@
+{
+  "selfcheck": {
+    "drowsy_hgb": 0.0,
+    "drowsy_lstm": 2.1022543666981974e-07,
+    "yawn": 3.1023217961223537e-07
+  },
+  "ok": true,
+  "cv": {
+    "chunk_acc_mean": 0.5584842596721822,
+    "chunk_acc_std": 0.05236244262244613,
+    "minute_acc_mean": 0.5799588590176172,
+    "matches_research": true
+  },
+  "elapsed_sec": 61.0
+}

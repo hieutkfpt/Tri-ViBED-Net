@@ -1,0 +1,14 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261122_154012_robust_setup
+REPO       : <PROJECT_ROOT>\VibedNet\ViBED-Net
+  [OK] YawDD gốc: <PROJECT_ROOT>\VibedNet\ViBED-Net\dataset_yawndd\archive
+  [OK] DAiSEE gốc: <PROJECT_ROOT>\VibedNet\DaiSEE\archive\DAiSEE
+  [OK] daisee_frames: <PROJECT_ROOT>\VibedNet\ViBED-Net\daisee_frames
+  [OK] DaiseeNet ckpt: <PROJECT_ROOT>\VibedNet\ViBED-Net\daisee_models\best_daisee_finetuned.pt
+  [OK] YawDD extractor: <PROJECT_ROOT>\VibedNet\ViBED-Net\yawndd_workspace\yawndd_feature_extractor.py
+  [OK] DAiSEE frames script: <PROJECT_ROOT>\VibedNet\ViBED-Net\daisee_workspace\daisee_extract_frames.py
+  [OK] lần chạy luận văn YawDD: <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261020_210806_yawdd_subject_deep
+  ffmpeg: D:\ffmpeg\ffmpeg-2024-10-17-git-e1d1ba4cbc-full_build\ffmpeg-2024-10-17-git-e1d1ba4cbc-full_build\bin\ffmpeg.EXE
+  mediapipe 0.10.9: OK
+  ổ đĩa còn trống: 95.4 GB (cần khoảng 8 GB cho robust_work)
+SETUP OK
+[run] xong sau 180.9s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261122_154012_robust_setup\metrics.json

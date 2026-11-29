@@ -1,0 +1,138 @@
+{
+  "name": "yawdd_subject_deep",
+  "started": "20261020_210806",
+  "config": {
+    "protocol": "subject",
+    "seeds": [
+      42,
+      7,
+      2024
+    ],
+    "variants": [
+      [
+        "A_tri_concat",
+        [
+          "full",
+          "face",
+          "eye"
+        ],
+        [
+          128,
+          128,
+          16
+        ],
+        "concat",
+        0.0,
+        0.0
+      ],
+      [
+        "B_eye_only",
+        [
+          "eye"
+        ],
+        [
+          64
+        ],
+        "concat",
+        0.0,
+        0.0
+      ],
+      [
+        "C_appearance_only",
+        [
+          "full",
+          "face"
+        ],
+        [
+          128,
+          128
+        ],
+        "concat",
+        0.0,
+        0.0
+      ],
+      [
+        "E_quad_gated_feature",
+        [
+          "full",
+          "face",
+          "eye",
+          "stats"
+        ],
+        [
+          128,
+          128,
+          64,
+          64
+        ],
+        "gated",
+        0.2,
+        0.0
+      ],
+      [
+        "F_eye_stats_concat",
+        [
+          "eye",
+          "stats"
+        ],
+        [
+          64,
+          64
+        ],
+        "concat",
+        0.0,
+        0.0
+      ],
+      [
+        "I_quad_gated_logit",
+        [
+          "full",
+          "face",
+          "eye",
+          "stats"
+        ],
+        [
+          128,
+          128,
+          64,
+          64
+        ],
+        "gated_logit",
+        0.0,
+        0.0
+      ]
+    ],
+    "epochs": 40,
+    "patience": 12,
+    "batch": 32,
+    "device": "cuda",
+    "n_folds": 5,
+    "smoke": false
+  },
+  "env": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "hostname": "<HOST>",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060"
+  },
+  "git": {
+    "commit": "b2e95dc2d4c326bbd89bf3f11eae8b0a0e765439",
+    "dirty": true
+  },
+  "scripts": {
+    "yawdd_deep.py": "3e6c3ea343d9b1601cf340f319d93175278dc2a6c1c9db1ec1899941ad6e30bb",
+    "rv2_common.py": "c9ab65c5b5a8b71676394b5a01a70e7c86a7f26b45f4a5622177242bb759e3f4",
+    "yawndd_stream_ablation.py": "46590baf20e4f5c5c7140f02794af8dfc50dc06254e224d23f56101452e59080",
+    "gated_fusion.py": "3647a21602bd5b217746ed1340ecc9907b8c1902fbcfbaf1cf0aecae8ab82cb3",
+    "yawdd_data.py": "3acab5ae2b79e2a57d585384ac5135f580b2eb671bb4b24eb869737866b33d63"
+  },
+  "argv": [
+    "yawdd_deep.py",
+    "--protocol",
+    "subject"
+  ]
+}

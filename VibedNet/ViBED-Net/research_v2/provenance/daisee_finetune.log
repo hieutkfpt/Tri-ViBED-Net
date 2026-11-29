@@ -1,0 +1,84 @@
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+Device: cuda | AMP: True | backbone: resnet18
+batch=8 clip x accum=2 -> batch hiệu dụng 16 | freeze_until=2
+  train:  5683 clip  dist=[38, 317, 3025, 2303]
+  val  :  1264 clip  dist=[11, 55, 637, 561]
+  test :   972 clip  dist=[11, 53, 474, 434]
+  tham số huấn luyện: 10.80M
+  class counts=[38, 317, 3025, 2303]  weights(beta=0.5)=[2.521, 0.873, 0.283, 0.324]
+Epoch 1/25 train_loss=1.0830 val_acc=0.5229 val_macroF1=0.2673 (763s, VRAM đỉnh 0.72GB)
+  --> val_acc tốt nhất 0.5229, lưu lại
+Epoch 2/25 train_loss=1.0250 val_acc=0.5214 val_macroF1=0.2991 (720s, VRAM đỉnh 0.72GB)
+Epoch 3/25 train_loss=1.0095 val_acc=0.5301 val_macroF1=0.2598 (812s, VRAM đỉnh 0.72GB)
+  --> val_acc tốt nhất 0.5301, lưu lại
+Epoch 4/25 train_loss=0.9986 val_acc=0.5301 val_macroF1=0.3319 (869s, VRAM đỉnh 0.72GB)
+Epoch 5/25 train_loss=0.9934 val_acc=0.5214 val_macroF1=0.3030 (815s, VRAM đỉnh 0.72GB)
+Epoch 6/25 train_loss=0.9900 val_acc=0.5309 val_macroF1=0.2826 (790s, VRAM đỉnh 0.72GB)
+  --> val_acc tốt nhất 0.5309, lưu lại
+Epoch 7/25 train_loss=0.9790 val_acc=0.5538 val_macroF1=0.2533 (841s, VRAM đỉnh 0.72GB)
+  --> val_acc tốt nhất 0.5538, lưu lại
+Epoch 8/25 train_loss=0.9720 val_acc=0.5388 val_macroF1=0.3032 (811s, VRAM đỉnh 0.72GB)
+Epoch 9/25 train_loss=0.9863 val_acc=0.5617 val_macroF1=0.2832 (815s, VRAM đỉnh 0.72GB)
+  --> val_acc tốt nhất 0.5617, lưu lại
+Epoch 10/25 train_loss=0.9607 val_acc=0.5498 val_macroF1=0.2922 (835s, VRAM đỉnh 0.72GB)
+Epoch 11/25 train_loss=0.9548 val_acc=0.5467 val_macroF1=0.3031 (782s, VRAM đỉnh 0.72GB)
+Epoch 12/25 train_loss=0.9316 val_acc=0.5388 val_macroF1=0.2922 (877s, VRAM đỉnh 0.72GB)
+Epoch 13/25 train_loss=0.9239 val_acc=0.5641 val_macroF1=0.3134 (904s, VRAM đỉnh 0.72GB)
+  --> val_acc tốt nhất 0.5641, lưu lại
+Epoch 14/25 train_loss=0.9206 val_acc=0.5522 val_macroF1=0.2969 (851s, VRAM đỉnh 0.72GB)
+Epoch 15/25 train_loss=0.9001 val_acc=0.5530 val_macroF1=0.3209 (825s, VRAM đỉnh 0.72GB)
+Epoch 16/25 train_loss=0.9065 val_acc=0.5451 val_macroF1=0.2863 (873s, VRAM đỉnh 0.72GB)
+Epoch 17/25 train_loss=0.8983 val_acc=0.5601 val_macroF1=0.3007 (849s, VRAM đỉnh 0.72GB)
+Epoch 18/25 train_loss=0.8839 val_acc=0.5491 val_macroF1=0.2893 (861s, VRAM đỉnh 0.72GB)
+Epoch 19/25 train_loss=0.8686 val_acc=0.5720 val_macroF1=0.3012 (881s, VRAM đỉnh 0.72GB)
+  --> val_acc tốt nhất 0.5720, lưu lại
+Epoch 20/25 train_loss=0.8657 val_acc=0.5514 val_macroF1=0.2997 (800s, VRAM đỉnh 0.72GB)
+Epoch 21/25 train_loss=0.8529 val_acc=0.5522 val_macroF1=0.2943 (806s, VRAM đỉnh 0.72GB)
+Epoch 22/25 train_loss=0.8532 val_acc=0.5546 val_macroF1=0.2919 (810s, VRAM đỉnh 0.72GB)
+Epoch 23/25 train_loss=0.8470 val_acc=0.5546 val_macroF1=0.2908 (859s, VRAM đỉnh 0.72GB)
+Epoch 24/25 train_loss=0.8443 val_acc=0.5483 val_macroF1=0.2873 (823s, VRAM đỉnh 0.72GB)
+Epoch 25/25 train_loss=0.8501 val_acc=0.5578 val_macroF1=0.2924 (814s, VRAM đỉnh 0.72GB)
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+
+======================================================================
+KẾT QUẢ TEST (split subject-disjoint)
+======================================================================
+              precision    recall  f1-score   support
+
+    Very Low     0.0000    0.0000    0.0000        11
+         Low     0.1667    0.0566    0.0845        53
+        High     0.5278    0.7616    0.6235       474
+   Very High     0.5889    0.3664    0.4517       434
+
+    accuracy                         0.5381       972
+   macro avg     0.3208    0.2961    0.2899       972
+weighted avg     0.5294    0.5381    0.5103       972
+
+Accuracy=0.5381  MacroF1=0.2899  (majority baseline=0.4877)
+Mốc so sánh: LogReg stats-80 = 0.4938
+Đã lưu ../daisee_models/best_daisee_finetuned.pt
+EXIT_CODE=0 

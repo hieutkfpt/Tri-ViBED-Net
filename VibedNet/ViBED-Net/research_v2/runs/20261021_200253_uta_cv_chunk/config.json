@@ -1,0 +1,154 @@
+{
+  "name": "uta_cv_chunk",
+  "started": "20261021_200253",
+  "config": {
+    "grid": "chunk",
+    "protocol": "chunk",
+    "units": [
+      [
+        "tri",
+        "nb_lstm",
+        "L1"
+      ],
+      [
+        "physio",
+        "nb_lstm",
+        "L1"
+      ],
+      [
+        "dual",
+        "nb_lstm",
+        "L1"
+      ],
+      [
+        "tri",
+        "nb_lstm",
+        "L0"
+      ]
+    ],
+    "seeds": [
+      42,
+      7
+    ],
+    "models": {
+      "tri": {
+        "streams": [
+          "full",
+          "face",
+          "eye"
+        ],
+        "enc": "lstm",
+        "hiddens": [
+          128,
+          128,
+          16
+        ]
+      },
+      "dual": {
+        "streams": [
+          "full",
+          "face"
+        ],
+        "enc": "lstm",
+        "hiddens": [
+          128,
+          128
+        ]
+      },
+      "physio": {
+        "streams": [
+          "eye"
+        ],
+        "enc": "lstm",
+        "hiddens": [
+          64
+        ]
+      },
+      "physio_stats": {
+        "streams": [
+          "eye",
+          "stats"
+        ],
+        "enc": "lstm",
+        "hiddens": [
+          64,
+          64
+        ]
+      },
+      "tri_mar0": {
+        "streams": [
+          "full",
+          "face",
+          "eye"
+        ],
+        "enc": "lstm",
+        "hiddens": [
+          128,
+          128,
+          16
+        ],
+        "zero_mar": true
+      },
+      "tri_tf": {
+        "streams": [
+          "full",
+          "face",
+          "eye"
+        ],
+        "enc": "transformer",
+        "hiddens": [
+          256,
+          256,
+          256
+        ]
+      }
+    },
+    "protocols": {
+      "nb_lstm": {
+        "weighted": false,
+        "lr": 0.0005,
+        "wd": 0.1,
+        "epochs": 40,
+        "patience": null,
+        "cosine": false,
+        "clip": null,
+        "batch": 32
+      },
+      "ctrl": {
+        "weighted": true,
+        "lr": 0.0005,
+        "wd": 0.01,
+        "epochs": 80,
+        "patience": 15,
+        "cosine": true,
+        "clip": 1.0,
+        "batch": 32
+      }
+    },
+    "smoke": false
+  },
+  "env": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "hostname": "<HOST>",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060"
+  },
+  "git": {
+    "commit": "b2e95dc2d4c326bbd89bf3f11eae8b0a0e765439",
+    "dirty": true
+  },
+  "scripts": {
+    "uta_cv.py": "211a09d4df91c5145691e7e68d16038cb1271ec5b925243ef086b8807d0e4051",
+    "rv2_common.py": "c9ab65c5b5a8b71676394b5a01a70e7c86a7f26b45f4a5622177242bb759e3f4",
+    "physio_features.py": "161cee09dda2f610206044d8cf86e8239fdf518c99315d45b6191ea465c65e63"
+  },
+  "argv": [
+    "uta_cv.py",
+    "--grid",
+    "chunk"
+  ]
+}

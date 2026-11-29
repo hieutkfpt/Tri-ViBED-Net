@@ -1,0 +1,82 @@
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+
+Quét Mirror: 306 video hợp lệ, 13 bị bỏ
+  Video bị bỏ (tên lệch chuẩn hoặc nhãn kép):
+    - 19-FemaleNoGlasses-TalkingYawning.avi
+    - 23-FemaleNoGlasses-TalkingYawning.avi
+    - 27-FemaleNoGlasses-TalkingYawning.avi
+    - 34-FemaleNoGlasses-TalkingYawning.avi
+    - 35-FemaleNoGlasses-TalkingYawning.avi
+    - 36-FemaleNoGlasses-TalkingYawning.avi
+    - 37-FemaleNoGlasses-TalkingYawning.avi
+    - 39-FemaleNoGlasses-TalkingYawning.avi
+    - 20-MaleGlasses-Talkingyawning.avi
+    - 23-MaleGlassesBeard-TalkingYawning.avi
+    - 30-MaleGlasses-TalkingYawning.avi
+    - 32-MaleGlasses-TalkingYawning.avi
+    - 33-MaleGlasses-TalkingYawning.avi
+  Phân bố nhãn video: Normal=105, Talking=100, Yawning=101
+  Số subject: 90
+
+Device: cuda | AMP: ON | Window: 120 khung (4s) | Stride: 60 khung (2s) | NumFrames: 60
+Lọc: MAR_YAWN_MIN=0.5, MIN_FACE_RATIO=0.5
+  [producer] 10/306 video, 5.0 phút, 87 chunk giữ
+  [producer] 20/306 video, 11.5 phút, 197 chunk giữ
+  [producer] 30/306 video, 16.3 phút, 278 chunk giữ
+  [producer] 40/306 video, 22.2 phút, 384 chunk giữ
+  [flush] đã lưu part 0 (400 chunk tổng)
+  [producer] 50/306 video, 27.0 phút, 466 chunk giữ
+  [producer] 60/306 video, 31.5 phút, 548 chunk giữ
+  [producer] 70/306 video, 35.9 phút, 627 chunk giữ
+  [producer] 80/306 video, 40.8 phút, 712 chunk giữ
+  [flush] đã lưu part 1 (800 chunk tổng)
+  [producer] 90/306 video, 46.2 phút, 806 chunk giữ
+  [producer] 100/306 video, 52.0 phút, 905 chunk giữ
+  [producer] 110/306 video, 58.1 phút, 1005 chunk giữ
+  [producer] 120/306 video, 63.6 phút, 1102 chunk giữ
+  [producer] 130/306 video, 67.7 phút, 1176 chunk giữ
+  [flush] đã lưu part 2 (1200 chunk tổng)
+  [producer] 140/306 video, 73.8 phút, 1286 chunk giữ
+  [producer] 150/306 video, 78.0 phút, 1362 chunk giữ
+  [producer] 160/306 video, 83.0 phút, 1455 chunk giữ
+  [producer] 170/306 video, 87.5 phút, 1537 chunk giữ
+  [flush] đã lưu part 3 (1600 chunk tổng)
+  [producer] 180/306 video, 92.4 phút, 1628 chunk giữ
+  [producer] 190/306 video, 98.4 phút, 1738 chunk giữ
+  [producer] 200/306 video, 104.2 phút, 1843 chunk giữ
+  [producer] 210/306 video, 109.2 phút, 1932 chunk giữ
+  [flush] đã lưu part 4 (2000 chunk tổng)
+  [producer] 220/306 video, 113.4 phút, 2006 chunk giữ
+  [producer] 230/306 video, 118.7 phút, 2098 chunk giữ
+  [producer] 240/306 video, 123.8 phút, 2179 chunk giữ
+  [producer] 250/306 video, 129.1 phút, 2270 chunk giữ
+  [producer] 260/306 video, 134.4 phút, 2363 chunk giữ
+  [flush] đã lưu part 5 (2400 chunk tổng)
+  [producer] 270/306 video, 139.5 phút, 2455 chunk giữ
+  [producer] 280/306 video, 146.8 phút, 2563 chunk giữ
+  [producer] 290/306 video, 153.5 phút, 2657 chunk giữ
+  [producer] 300/306 video, 157.8 phút, 2717 chunk giữ
+  [flush] đã lưu part 6 (2773 chunk tổng)
+
+================================================================
+BÁO CÁO TRÍCH XUẤT YawDD
+================================================================
+Tổng chunk GIỮ LẠI: 2773
+  Normal  : 933
+  Talking : 1367
+  Yawning : 473
+
+Chunk bị loại:
+  Yawning không đạt MAR >= 0.5: 337
+  Mất mặt (face ratio < 0.5): 5
+      trong đó Normal: 3
+      trong đó Talking: 2
+  -> tỉ lệ chunk Yawning bị loại: 41.6%
+  Video lỗi đọc: 0
+  Video không sinh được chunk nào: 1
+
+Thời gian: 162.2 phút (0.28 chunk/s)
+Đã lưu vào: ..\yawndd_features
+EXIT_CODE=0 

@@ -1,0 +1,14 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261108_194828_bcn_daisee_net
+DaiseeNet nạp xong (test_acc lưu trong checkpoint = 0.5380658436213992) | cuda
+  val: 400/1264
+  val: 800/1264
+  val: 1200/1264
+  test: 400/972
+  test: 800/972
+  DaiseeNet|4lop|argmax                          acc=0.538 mF1=0.290 balAcc=0.296 | recall: Rất thấp=0.00 Thấp=0.06 Cao=0.76 Rất cao=0.37
+  DaiseeNet|4lop|chinh_nguong                    acc=0.513 mF1=0.320 balAcc=0.340 | recall: Rất thấp=0.18 Thấp=0.11 Cao=0.70 Rất cao=0.37
+  DaiseeNet|3lop|argmax                          acc=0.536 mF1=0.405 balAcc=0.408 | recall: Thấp (gộp)=0.11 Cao=0.75 Rất cao=0.37
+  DaiseeNet|3lop|chinh_nguong                    acc=0.459 mF1=0.406 balAcc=0.477 | recall: Thấp (gộp)=0.53 Cao=0.53 Rất cao=0.37
+  DaiseeNet|2lop|argmax                          acc=0.926 mF1=0.552 balAcc=0.539 AUC=0.686 | recall: Không tập trung=0.09 Tập trung=0.98
+  DaiseeNet|2lop|chinh_nguong                    acc=0.762 mF1=0.541 balAcc=0.648 AUC=0.686 | recall: Không tập trung=0.52 Tập trung=0.78
+[run] xong sau 89.2s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261108_194828_bcn_daisee_net\metrics.json

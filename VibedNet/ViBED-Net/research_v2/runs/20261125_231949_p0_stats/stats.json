@@ -1,0 +1,224 @@
+{
+  "sources": {
+    "fusion": "<PROJECT_ROOT>\\VibedNet\\ViBED-Net\\research_v2\\runs\\20261125_224056_p0_fusion",
+    "gated": "<PROJECT_ROOT>\\VibedNet\\ViBED-Net\\research_v2\\runs\\20261125_224439_p0_gated"
+  },
+  "yawdd": {
+    "blocks": 15,
+    "mean_macro_f1": {
+      "anchored": 0.9121550856915842,
+      "physio_hgb": 0.913438009426232,
+      "early_fusion": 0.9123575400550564,
+      "appearance_lr": 0.3479152380692601,
+      "gated_E_quad_gated_feature": 0.8953923937772396,
+      "gated_I_quad_gated_logit": 0.8813236827988473
+    },
+    "anchored_vs": {
+      "physio_hgb": {
+        "diff_mean": -0.0012829237346477192,
+        "wilcoxon": {
+          "stat": 8.0,
+          "p": 0.08583095844428565,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": -0.7020829836262236,
+          "p": 0.49413531406394795
+        }
+      },
+      "early_fusion": {
+        "diff_mean": -0.0002024543634719711,
+        "wilcoxon": {
+          "stat": 56.0,
+          "p": 0.846923828125,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": -0.06440803582212501,
+          "p": 0.9495559650382537
+        }
+      },
+      "appearance_lr": {
+        "diff_mean": 0.5642398476223243,
+        "wilcoxon": {
+          "stat": 0.0,
+          "p": 6.103515625e-05,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": 27.655305270377532,
+          "p": 1.2806286162195035e-13
+        }
+      },
+      "gated_E_quad_gated_feature": {
+        "diff_mean": 0.016762691914344763,
+        "wilcoxon": {
+          "stat": 6.0,
+          "p": 0.0008544921875,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": 1.987947860129202,
+          "p": 0.06673684554788964
+        }
+      },
+      "gated_I_quad_gated_logit": {
+        "diff_mean": 0.03083140289273695,
+        "wilcoxon": {
+          "stat": 0.0,
+          "p": 6.103515625e-05,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": 3.2964089040554385,
+          "p": 0.005300020459334466
+        }
+      }
+    },
+    "friedman_nemenyi": {
+      "avg_rank": {
+        "anchored": 2.3333333333333335,
+        "physio_hgb": 1.9333333333333333,
+        "early_fusion": 2.1333333333333333,
+        "appearance_lr": 6.0,
+        "gated_E_quad_gated_feature": 3.8,
+        "gated_I_quad_gated_logit": 4.8
+      },
+      "friedman_p": 1.5783008092422887e-11,
+      "cd": 1.9469206455323236,
+      "n_blocks": 15
+    }
+  },
+  "uta": {
+    "blocks": 15,
+    "mean_macro_f1": {
+      "anchored": 0.5552266574553409,
+      "physio_hgb": 0.5741308581655999,
+      "early_fusion": 0.5668168465795633,
+      "appearance_lr": 0.44971515951783786,
+      "gated_E_quad_gated_feature": 0.4516365934018726,
+      "gated_I_quad_gated_logit": 0.438172815684264
+    },
+    "anchored_vs": {
+      "physio_hgb": {
+        "diff_mean": -0.01890420071025903,
+        "wilcoxon": {
+          "stat": 18.0,
+          "p": 0.5939546753269146,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": -0.5435457947959993,
+          "p": 0.5953039329764753
+        }
+      },
+      "early_fusion": {
+        "diff_mean": -0.011590189124222475,
+        "wilcoxon": {
+          "stat": 57.0,
+          "p": 0.890380859375,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": -0.28332747861126023,
+          "p": 0.7810723239408521
+        }
+      },
+      "appearance_lr": {
+        "diff_mean": 0.1055114979375031,
+        "wilcoxon": {
+          "stat": 5.0,
+          "p": 0.0006103515625,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": 1.8943051841429734,
+          "p": 0.07903076164609649
+        }
+      },
+      "gated_E_quad_gated_feature": {
+        "diff_mean": 0.1035900640534683,
+        "wilcoxon": {
+          "stat": 6.0,
+          "p": 0.0008544921875,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": 2.022198218293128,
+          "p": 0.06269436698581793
+        }
+      },
+      "gated_I_quad_gated_logit": {
+        "diff_mean": 0.1170538417710769,
+        "wilcoxon": {
+          "stat": 0.0,
+          "p": 6.103515625e-05,
+          "n": 15
+        },
+        "nb_ttest": {
+          "t": 2.3342010211857027,
+          "p": 0.035000884264002136
+        }
+      }
+    },
+    "friedman_nemenyi": {
+      "avg_rank": {
+        "anchored": 2.3333333333333335,
+        "physio_hgb": 2.1333333333333333,
+        "early_fusion": 2.1333333333333333,
+        "appearance_lr": 4.733333333333333,
+        "gated_E_quad_gated_feature": 4.866666666666666,
+        "gated_I_quad_gated_logit": 4.8
+      },
+      "friedman_p": 2.1963505459985026e-08,
+      "cd": 1.9469206455323236,
+      "n_blocks": 15
+    }
+  },
+  "selection": {
+    "rule": {
+      "written": "2026-11-23, trước khi chạy E10/E11",
+      "candidates": {
+        "anchored": "Tri-ViBED-Net, hợp nhất neo sinh lý: p = (1-w) p_sinh_lý + w p_hình_ảnh, w chọn trên tập kiểm định theo người",
+        "symmetric": "mạng 4 đường có cổng đặc trưng + modality dropout (E_quad_gated_feature)"
+      },
+      "metric": "macro_f1 (mức đoạn), trung bình qua các cặp (cách chia x fold)",
+      "test": "Wilcoxon có cặp, hai phía, alpha = 0.05 (kèm t-test hiệu chỉnh Nadeau-Bengio để tham khảo)",
+      "choose_anchored_if": [
+        "macro-F1 trung bình của anchored >= symmetric trên ít nhất 2/3 bộ dữ liệu có kết quả",
+        "VÀ không có bộ nào mà anchored kém hơn có ý nghĩa (p < 0.05)"
+      ],
+      "otherwise": "chọn symmetric",
+      "report_both": true,
+      "datasets": [
+        "yawdd",
+        "uta",
+        "daisee"
+      ],
+      "note": "DAiSEE vào quy tắc khi E11 có kết quả; trước đó quy tắc áp trên các bộ đã có và ghi rõ."
+    },
+    "per_dataset": {
+      "yawdd": {
+        "anchored_mean": 0.9121550856915842,
+        "symmetric_mean": 0.8953923937772396,
+        "p": 0.0008544921875
+      },
+      "uta": {
+        "anchored_mean": 0.5552266574553409,
+        "symmetric_mean": 0.4516365934018726,
+        "p": 0.0008544921875
+      }
+    },
+    "datasets_available": [
+      "uta",
+      "yawdd"
+    ],
+    "datasets_missing": [
+      "daisee"
+    ],
+    "anchored_not_worse_count": 2,
+    "required": 2,
+    "significantly_worse_on": [],
+    "choice": "anchored"
+  }
+}

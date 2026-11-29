@@ -1,0 +1,32 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261129_095144_p1_robust
+robust: 13 cấu hình có sẵn: ['clean', 'noise_1', 'noise_2', 'noise_3', 'compress_1', 'compress_2', 'compress_3', 'blur_1', 'blur_2', 'blur_3', 'drop_1', 'drop_2', 'drop_3']
+  seed=42 fold=0 w=0.3
+  seed=42 fold=1 w=0.3
+  seed=42 fold=2 w=0.2
+  seed=42 fold=3 w=0.0
+  seed=42 fold=4 w=0.0
+  seed=7 fold=0 w=0.3
+  seed=7 fold=1 w=0.1
+  seed=7 fold=2 w=0.2
+  seed=7 fold=3 w=0.0
+  seed=7 fold=4 w=0.0
+  seed=2024 fold=0 w=0.3
+  seed=2024 fold=1 w=0.1
+  seed=2024 fold=2 w=0.2
+  seed=2024 fold=3 w=0.0
+  seed=2024 fold=4 w=0.0
+  clean        anchored=0.911 physio_hgb=0.911 appearance_lr=0.361
+  noise_1      anchored=0.897 physio_hgb=0.897 appearance_lr=0.344
+  noise_2      anchored=0.813 physio_hgb=0.813 appearance_lr=0.347
+  noise_3      anchored=0.304 physio_hgb=0.305 appearance_lr=0.288
+  compress_1   anchored=0.902 physio_hgb=0.902 appearance_lr=0.354
+  compress_2   anchored=0.815 physio_hgb=0.814 appearance_lr=0.351
+  compress_3   anchored=0.502 physio_hgb=0.500 appearance_lr=0.349
+  blur_1       anchored=0.905 physio_hgb=0.904 appearance_lr=0.376
+  blur_2       anchored=0.875 physio_hgb=0.877 appearance_lr=0.363
+  blur_3       anchored=0.762 physio_hgb=0.762 appearance_lr=0.362
+  drop_1       anchored=0.908 physio_hgb=0.909 appearance_lr=0.362
+  drop_2       anchored=0.912 physio_hgb=0.912 appearance_lr=0.360
+  drop_3       anchored=0.897 physio_hgb=0.898 appearance_lr=0.364
+  trung bình các cấu hình nhiễu: {'anchored': 0.79096524602213, 'physio_hgb': 0.7911066123559736, 'appearance_lr': 0.35166685370510925}
+[run] xong sau 97.7s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261129_095144_p1_robust\metrics.json

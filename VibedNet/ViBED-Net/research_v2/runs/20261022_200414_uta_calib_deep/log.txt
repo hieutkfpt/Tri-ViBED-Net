@@ -1,0 +1,149 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261022_200414_uta_calib_deep
+index: 8777 đoạn, dùng 8777 đoạn có đặc trưng
+nạp đặc trưng vào RAM trong 1s
+series: thiếu 0/8777 đoạn
+hiệu chỉnh: 989 đoạn (11.3%) bị loại khỏi train/val/test
+fold 0: train=4962 val=1296 test=1530
+fold 1: train=4904 val=1265 test=1619
+fold 2: train=5102 val=1203 test=1483
+fold 3: train=5192 val=978 test=1618
+fold 4: train=4914 val=1336 test=1538
+hiệu chỉnh chuỗi eye: (8777, 60, 8), giá trị không hữu hạn (64 mẫu đầu) = 0
+hiệu chỉnh chuỗi full: (8777, 60, 1280), giá trị không hữu hạn (64 mẫu đầu) = 0
+hiệu chỉnh chuỗi face: (8777, 60, 1280), giá trị không hữu hạn (64 mẫu đầu) = 0
+stats hiệu chỉnh: không hữu hạn = 0
+  ('3class', 'physio_stats_cal', 'lstm', 0, 42)  đoạn=0.571 (mF1 0.569)  1 phút=0.591  video=0.630
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 0, 42)  đoạn=0.642 (mF1 0.637)  1 phút=0.646  video=0.667
+  ('3class', 'physio_stats_cal', 'lstm', 0, 7)  đoạn=0.567 (mF1 0.567)  1 phút=0.576  video=0.556
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 0, 7)  đoạn=0.604 (mF1 0.590)  1 phút=0.599  video=0.556
+  ('3class', 'physio_stats_cal', 'lstm', 1, 42)  đoạn=0.698 (mF1 0.714)  1 phút=0.710  video=0.700
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 1, 42)  đoạn=0.710 (mF1 0.708)  1 phút=0.714  video=0.650
+  ('3class', 'physio_stats_cal', 'lstm', 1, 7)  đoạn=0.558 (mF1 0.564)  1 phút=0.566  video=0.567
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 1, 7)  đoạn=0.606 (mF1 0.592)  1 phút=0.606  video=0.600
+  ('3class', 'physio_stats_cal', 'lstm', 2, 42)  đoạn=0.438 (mF1 0.419)  1 phút=0.454  video=0.481
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 2, 42)  đoạn=0.497 (mF1 0.455)  1 phút=0.497  video=0.444
+  ('3class', 'physio_stats_cal', 'lstm', 2, 7)  đoạn=0.408 (mF1 0.424)  1 phút=0.434  video=0.444
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 2, 7)  đoạn=0.456 (mF1 0.455)  1 phút=0.465  video=0.500
+  ('3class', 'physio_stats_cal', 'lstm', 3, 42)  đoạn=0.618 (mF1 0.626)  1 phút=0.630  video=0.690
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 3, 42)  đoạn=0.601 (mF1 0.599)  1 phút=0.616  video=0.684
+  ('3class', 'physio_stats_cal', 'lstm', 3, 7)  đoạn=0.521 (mF1 0.532)  1 phút=0.537  video=0.621
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 3, 7)  đoạn=0.480 (mF1 0.478)  1 phút=0.490  video=0.579
+  ('3class', 'physio_stats_cal', 'lstm', 4, 42)  đoạn=0.557 (mF1 0.545)  1 phút=0.605  video=0.643
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 4, 42)  đoạn=0.541 (mF1 0.508)  1 phút=0.557  video=0.526
+  ('3class', 'physio_stats_cal', 'lstm', 4, 7)  đoạn=0.583 (mF1 0.581)  1 phút=0.609  video=0.643
+  ('lowvig_vs_drowsy_from3', 'physio_stats_cal', 'lstm', 4, 7)  đoạn=0.553 (mF1 0.537)  1 phút=0.582  video=0.579
+  ('3class', 'physio_cal', 'lstm', 0, 42)  đoạn=0.629 (mF1 0.629)  1 phút=0.650  video=0.704
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 0, 42)  đoạn=0.692 (mF1 0.687)  1 phút=0.703  video=0.722
+  ('3class', 'physio_cal', 'lstm', 0, 7)  đoạn=0.589 (mF1 0.587)  1 phút=0.603  video=0.667
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 0, 7)  đoạn=0.637 (mF1 0.637)  1 phút=0.661  video=0.667
+  ('3class', 'physio_cal', 'lstm', 1, 42)  đoạn=0.515 (mF1 0.448)  1 phút=0.489  video=0.433
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 1, 42)  đoạn=0.640 (mF1 0.631)  1 phút=0.640  video=0.650
+  ('3class', 'physio_cal', 'lstm', 1, 7)  đoạn=0.536 (mF1 0.511)  1 phút=0.518  video=0.433
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 1, 7)  đoạn=0.618 (mF1 0.604)  1 phút=0.611  video=0.600
+  ('3class', 'physio_cal', 'lstm', 2, 42)  đoạn=0.411 (mF1 0.402)  1 phút=0.426  video=0.407
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 2, 42)  đoạn=0.460 (mF1 0.408)  1 phút=0.449  video=0.444
+  ('3class', 'physio_cal', 'lstm', 2, 7)  đoạn=0.403 (mF1 0.421)  1 phút=0.410  video=0.444
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 2, 7)  đoạn=0.388 (mF1 0.386)  1 phút=0.378  video=0.389
+  ('3class', 'physio_cal', 'lstm', 3, 42)  đoạn=0.563 (mF1 0.572)  1 phút=0.578  video=0.655
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 3, 42)  đoạn=0.511 (mF1 0.511)  1 phút=0.500  video=0.579
+  ('3class', 'physio_cal', 'lstm', 3, 7)  đoạn=0.545 (mF1 0.562)  1 phút=0.541  video=0.586
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 3, 7)  đoạn=0.575 (mF1 0.575)  1 phút=0.556  video=0.632
+  ('3class', 'physio_cal', 'lstm', 4, 42)  đoạn=0.583 (mF1 0.578)  1 phút=0.609  video=0.714
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 4, 42)  đoạn=0.607 (mF1 0.585)  1 phút=0.613  video=0.684
+  ('3class', 'physio_cal', 'lstm', 4, 7)  đoạn=0.575 (mF1 0.575)  1 phút=0.609  video=0.607
+  ('lowvig_vs_drowsy_from3', 'physio_cal', 'lstm', 4, 7)  đoạn=0.552 (mF1 0.533)  1 phút=0.582  video=0.474
+  ('3class', 'tri_cal', 'lstm', 0, 42)  đoạn=0.458 (mF1 0.450)  1 phút=0.482  video=0.593
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 0, 42)  đoạn=0.502 (mF1 0.491)  1 phút=0.484  video=0.500
+  ('3class', 'tri_cal', 'lstm', 0, 7)  đoạn=0.517 (mF1 0.504)  1 phút=0.537  video=0.481
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 0, 7)  đoạn=0.580 (mF1 0.561)  1 phút=0.599  video=0.611
+  ('3class', 'tri_cal', 'lstm', 1, 42)  đoạn=0.300 (mF1 0.288)  1 phút=0.294  video=0.400
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 1, 42)  đoạn=0.556 (mF1 0.553)  1 phút=0.542  video=0.400
+  ('3class', 'tri_cal', 'lstm', 1, 7)  đoạn=0.416 (mF1 0.411)  1 phút=0.404  video=0.467
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 1, 7)  đoạn=0.533 (mF1 0.533)  1 phút=0.567  video=0.600
+  ('3class', 'tri_cal', 'lstm', 2, 42)  đoạn=0.338 (mF1 0.357)  1 phút=0.329  video=0.296
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 2, 42)  đoạn=0.346 (mF1 0.345)  1 phút=0.330  video=0.333
+  ('3class', 'tri_cal', 'lstm', 2, 7)  đoạn=0.417 (mF1 0.412)  1 phút=0.426  video=0.370
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 2, 7)  đoạn=0.478 (mF1 0.466)  1 phút=0.492  video=0.444
+  ('3class', 'tri_cal', 'lstm', 3, 42)  đoạn=0.544 (mF1 0.569)  1 phút=0.548  video=0.586
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 3, 42)  đoạn=0.534 (mF1 0.527)  1 phút=0.530  video=0.526
+  ('3class', 'tri_cal', 'lstm', 3, 7)  đoạn=0.488 (mF1 0.496)  1 phút=0.489  video=0.483
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 3, 7)  đoạn=0.564 (mF1 0.555)  1 phút=0.571  video=0.579
+  ('3class', 'tri_cal', 'lstm', 4, 42)  đoạn=0.434 (mF1 0.435)  1 phút=0.430  video=0.500
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 4, 42)  đoạn=0.571 (mF1 0.554)  1 phút=0.557  video=0.579
+  ('3class', 'tri_cal', 'lstm', 4, 7)  đoạn=0.420 (mF1 0.429)  1 phút=0.426  video=0.464
+  ('lowvig_vs_drowsy_from3', 'tri_cal', 'lstm', 4, 7)  đoạn=0.483 (mF1 0.480)  1 phút=0.495  video=0.474
+  ('3class', 'dual_cal', 'lstm', 0, 42)  đoạn=0.354 (mF1 0.356)  1 phút=0.342  video=0.370
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 0, 42)  đoạn=0.493 (mF1 0.492)  1 phút=0.453  video=0.444
+  ('3class', 'dual_cal', 'lstm', 0, 7)  đoạn=0.369 (mF1 0.361)  1 phút=0.409  video=0.481
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 0, 7)  đoạn=0.351 (mF1 0.339)  1 phút=0.328  video=0.389
+  ('3class', 'dual_cal', 'lstm', 1, 42)  đoạn=0.395 (mF1 0.384)  1 phút=0.412  video=0.433
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 1, 42)  đoạn=0.575 (mF1 0.568)  1 phút=0.562  video=0.550
+  ('3class', 'dual_cal', 'lstm', 1, 7)  đoạn=0.433 (mF1 0.433)  1 phút=0.456  video=0.433
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 1, 7)  đoạn=0.532 (mF1 0.530)  1 phút=0.562  video=0.550
+  ('3class', 'dual_cal', 'lstm', 2, 42)  đoạn=0.419 (mF1 0.429)  1 phút=0.438  video=0.407
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 2, 42)  đoạn=0.426 (mF1 0.426)  1 phút=0.411  video=0.389
+  ('3class', 'dual_cal', 'lstm', 2, 7)  đoạn=0.392 (mF1 0.384)  1 phút=0.390  video=0.407
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 2, 7)  đoạn=0.443 (mF1 0.433)  1 phút=0.405  video=0.444
+  ('3class', 'dual_cal', 'lstm', 3, 42)  đoạn=0.357 (mF1 0.356)  1 phút=0.370  video=0.379
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 3, 42)  đoạn=0.472 (mF1 0.465)  1 phút=0.475  video=0.421
+  ('3class', 'dual_cal', 'lstm', 3, 7)  đoạn=0.467 (mF1 0.468)  1 phút=0.470  video=0.483
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 3, 7)  đoạn=0.557 (mF1 0.546)  1 phút=0.576  video=0.579
+  ('3class', 'dual_cal', 'lstm', 4, 42)  đoạn=0.370 (mF1 0.368)  1 phút=0.383  video=0.393
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 4, 42)  đoạn=0.456 (mF1 0.450)  1 phút=0.464  video=0.474
+  ('3class', 'dual_cal', 'lstm', 4, 7)  đoạn=0.394 (mF1 0.396)  1 phút=0.434  video=0.500
+  ('lowvig_vs_drowsy_from3', 'dual_cal', 'lstm', 4, 7)  đoạn=0.476 (mF1 0.470)  1 phút=0.500  video=0.526
+  ('3class', 'physio_stats', 'lstm', 0, 42)  đoạn=0.380 (mF1 0.230)  1 phút=0.377  video=0.333
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 0, 42)  đoạn=0.504 (mF1 0.407)  1 phút=0.505  video=0.500
+  ('3class', 'physio_stats', 'lstm', 0, 7)  đoạn=0.437 (mF1 0.322)  1 phút=0.428  video=0.333
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 0, 7)  đoạn=0.580 (mF1 0.562)  1 phút=0.573  video=0.500
+  ('3class', 'physio_stats', 'lstm', 1, 42)  đoạn=0.484 (mF1 0.346)  1 phút=0.482  video=0.433
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 1, 42)  đoạn=0.643 (mF1 0.602)  1 phút=0.645  video=0.650
+  ('3class', 'physio_stats', 'lstm', 1, 7)  đoạn=0.405 (mF1 0.307)  1 phút=0.401  video=0.367
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 1, 7)  đoạn=0.538 (mF1 0.536)  1 phút=0.537  video=0.550
+  ('3class', 'physio_stats', 'lstm', 2, 42)  đoạn=0.322 (mF1 0.244)  1 phút=0.305  video=0.259
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 2, 42)  đoạn=0.431 (mF1 0.428)  1 phút=0.411  video=0.389
+  ('3class', 'physio_stats', 'lstm', 2, 7)  đoạn=0.407 (mF1 0.299)  1 phút=0.418  video=0.370
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 2, 7)  đoạn=0.542 (mF1 0.520)  1 phút=0.562  video=0.556
+  ('3class', 'physio_stats', 'lstm', 3, 42)  đoạn=0.385 (mF1 0.373)  1 phút=0.374  video=0.379
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 3, 42)  đoạn=0.544 (mF1 0.543)  1 phút=0.515  video=0.526
+  ('3class', 'physio_stats', 'lstm', 3, 7)  đoạn=0.413 (mF1 0.380)  1 phút=0.407  video=0.448
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 3, 7)  đoạn=0.570 (mF1 0.569)  1 phút=0.566  video=0.632
+  ('3class', 'physio_stats', 'lstm', 4, 42)  đoạn=0.387 (mF1 0.313)  1 phút=0.391  video=0.357
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 4, 42)  đoạn=0.518 (mF1 0.510)  1 phút=0.526  video=0.526
+  ('3class', 'physio_stats', 'lstm', 4, 7)  đoạn=0.381 (mF1 0.288)  1 phút=0.375  video=0.321
+  ('lowvig_vs_drowsy_from3', 'physio_stats', 'lstm', 4, 7)  đoạn=0.500 (mF1 0.500)  1 phút=0.495  video=0.474
+  ('3class', 'tri', 'lstm', 0, 42)  đoạn=0.301 (mF1 0.292)  1 phút=0.311  video=0.407
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 0, 42)  đoạn=0.402 (mF1 0.390)  1 phút=0.401  video=0.444
+  ('3class', 'tri', 'lstm', 0, 7)  đoạn=0.275 (mF1 0.257)  1 phút=0.300  video=0.333
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 0, 7)  đoạn=0.341 (mF1 0.326)  1 phút=0.380  video=0.444
+  ('3class', 'tri', 'lstm', 1, 42)  đoạn=0.329 (mF1 0.315)  1 phút=0.324  video=0.367
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 1, 42)  đoạn=0.581 (mF1 0.571)  1 phút=0.611  video=0.650
+  ('3class', 'tri', 'lstm', 1, 7)  đoạn=0.423 (mF1 0.416)  1 phút=0.419  video=0.467
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 1, 7)  đoạn=0.629 (mF1 0.629)  1 phút=0.650  video=0.700
+  ('3class', 'tri', 'lstm', 2, 42)  đoạn=0.351 (mF1 0.351)  1 phút=0.382  video=0.407
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 2, 42)  đoạn=0.503 (mF1 0.475)  1 phút=0.514  video=0.500
+  ('3class', 'tri', 'lstm', 2, 7)  đoạn=0.372 (mF1 0.370)  1 phút=0.361  video=0.407
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 2, 7)  đoạn=0.484 (mF1 0.478)  1 phút=0.470  video=0.444
+  ('3class', 'tri', 'lstm', 3, 42)  đoạn=0.389 (mF1 0.357)  1 phút=0.393  video=0.414
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 3, 42)  đoạn=0.490 (mF1 0.480)  1 phút=0.500  video=0.526
+  ('3class', 'tri', 'lstm', 3, 7)  đoạn=0.307 (mF1 0.252)  1 phút=0.293  video=0.310
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 3, 7)  đoạn=0.468 (mF1 0.441)  1 phút=0.455  video=0.526
+  ('3class', 'tri', 'lstm', 4, 42)  đoạn=0.393 (mF1 0.380)  1 phút=0.391  video=0.357
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 4, 42)  đoạn=0.493 (mF1 0.488)  1 phút=0.469  video=0.474
+  ('3class', 'tri', 'lstm', 4, 7)  đoạn=0.444 (mF1 0.423)  1 phút=0.453  video=0.464
+  ('lowvig_vs_drowsy_from3', 'tri', 'lstm', 4, 7)  đoạn=0.541 (mF1 0.525)  1 phút=0.546  video=0.579
+
+=== TỔNG HỢP (so với L0, mean ± std qua fold × seed) ===
+3class|physio_stats_cal|lstm             đoạn=0.552±0.079 1phút=0.571±0.077 video=0.597±0.080
+lowvig_vs_drowsy_from3|physio_cal|lstm   đoạn=0.568±0.088 1phút=0.569±0.096 video=0.584±0.106
+lowvig_vs_drowsy_from3|physio_stats_cal|lstm đoạn=0.569±0.075 1phút=0.577±0.073 video=0.579±0.072
+3class|physio_cal|lstm                   đoạn=0.535±0.070 1phút=0.543±0.078 video=0.565±0.117
+lowvig_vs_drowsy_from3|physio_stats|lstm đoạn=0.537±0.053 1phút=0.533±0.058 video=0.530±0.071
+lowvig_vs_drowsy_from3|tri|lstm          đoạn=0.493±0.078 1phút=0.500±0.081 video=0.529±0.085
+lowvig_vs_drowsy_from3|tri_cal|lstm      đoạn=0.515±0.066 1phút=0.517±0.072 video=0.505±0.088
+lowvig_vs_drowsy_from3|dual_cal|lstm     đoạn=0.478±0.063 1phút=0.474±0.075 video=0.477±0.067
+3class|tri_cal|lstm                      đoạn=0.433±0.071 1phút=0.437±0.078 video=0.464±0.086
+3class|dual_cal|lstm                     đoạn=0.395±0.034 1phút=0.410±0.038 video=0.429±0.043
+3class|tri|lstm                          đoạn=0.358±0.053 1phút=0.363±0.051 video=0.393±0.049
+3class|physio_stats|lstm                 đoạn=0.400±0.040 1phút=0.396±0.043 video=0.360±0.052
+[run] xong sau 4394.6s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261022_200414_uta_calib_deep\metrics.json

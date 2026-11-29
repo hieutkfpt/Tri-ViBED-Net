@@ -1,0 +1,2085 @@
+{
+  "rows": [
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 0,
+      "sec": 45.7,
+      "best_epoch": 17,
+      "stopped_epoch": 29,
+      "best_val_loss": 0.17357409695391599,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.9133064516129032,
+        "macro_f1": 0.9220135793194956,
+        "balanced_acc": 0.9158202865991122
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 0,
+      "sec": 27.1,
+      "best_epoch": 13,
+      "stopped_epoch": 25,
+      "best_val_loss": 0.16501866828782757,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9153225806451613,
+        "macro_f1": 0.9173099411781139,
+        "balanced_acc": 0.918624651892069
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 0,
+      "sec": 28.5,
+      "best_epoch": 14,
+      "stopped_epoch": 26,
+      "best_val_loss": 0.17105290187677377,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.9173387096774194,
+        "macro_f1": 0.9162476912828899,
+        "balanced_acc": 0.9222831979905299
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 0,
+      "sec": 27.0,
+      "best_epoch": 13,
+      "stopped_epoch": 25,
+      "best_val_loss": 0.21539095915824527,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.907258064516129,
+        "macro_f1": 0.9097349910938076,
+        "balanced_acc": 0.9132265412308005
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 0,
+      "sec": 40.1,
+      "best_epoch": 25,
+      "stopped_epoch": 37,
+      "best_val_loss": 0.16017621296196588,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8991935483870968,
+        "macro_f1": 0.9008873198995193,
+        "balanced_acc": 0.9136009766523913
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 0,
+      "sec": 41.8,
+      "best_epoch": 26,
+      "stopped_epoch": 38,
+      "best_val_loss": 0.1647774952909221,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.9092741935483871,
+        "macro_f1": 0.9137479124442484,
+        "balanced_acc": 0.9105352866381159
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 1,
+      "sec": 33.3,
+      "best_epoch": 19,
+      "stopped_epoch": 31,
+      "best_val_loss": 0.23729888759483275,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.9011925042589438,
+        "macro_f1": 0.9082529255296113,
+        "balanced_acc": 0.901875009811015
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 1,
+      "sec": 40.2,
+      "best_epoch": 26,
+      "stopped_epoch": 38,
+      "best_val_loss": 0.1947746694003795,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9114139693356048,
+        "macro_f1": 0.9191802064399818,
+        "balanced_acc": 0.9152824930109897
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 1,
+      "sec": 31.9,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.24136109519644647,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.838160136286201,
+        "macro_f1": 0.8448274759400056,
+        "balanced_acc": 0.8687104972864517
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 1,
+      "sec": 35.3,
+      "best_epoch": 21,
+      "stopped_epoch": 33,
+      "best_val_loss": 0.2593643881675214,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8858603066439523,
+        "macro_f1": 0.893002116784427,
+        "balanced_acc": 0.889810957797652
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 1,
+      "sec": 42.0,
+      "best_epoch": 27,
+      "stopped_epoch": 39,
+      "best_val_loss": 0.19166683747999635,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9114139693356048,
+        "macro_f1": 0.9199896292455275,
+        "balanced_acc": 0.9192531356003556
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 1,
+      "sec": 30.4,
+      "best_epoch": 16,
+      "stopped_epoch": 28,
+      "best_val_loss": 0.2408558268612163,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8824531516183987,
+        "macro_f1": 0.8871095434208013,
+        "balanced_acc": 0.8901174895789183
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 2,
+      "sec": 25.3,
+      "best_epoch": 12,
+      "stopped_epoch": 24,
+      "best_val_loss": 0.43099576908609144,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.893687707641196,
+        "macro_f1": 0.8996647518651483,
+        "balanced_acc": 0.9004412861341405
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 2,
+      "sec": 28.5,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.3916751364003057,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8970099667774086,
+        "macro_f1": 0.9033609456336847,
+        "balanced_acc": 0.9048931877001359
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 2,
+      "sec": 30.3,
+      "best_epoch": 16,
+      "stopped_epoch": 28,
+      "best_val_loss": 0.40734411840853485,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8887043189368771,
+        "macro_f1": 0.8957012645661776,
+        "balanced_acc": 0.8970855814361539
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 2,
+      "sec": 28.2,
+      "best_epoch": 14,
+      "stopped_epoch": 26,
+      "best_val_loss": 0.44022202491760254,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8754152823920266,
+        "macro_f1": 0.8845010872768694,
+        "balanced_acc": 0.8964806772820985
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 2,
+      "sec": 26.7,
+      "best_epoch": 12,
+      "stopped_epoch": 24,
+      "best_val_loss": 0.39188032694484876,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8920265780730897,
+        "macro_f1": 0.8989330576342276,
+        "balanced_acc": 0.910396543404834
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 2,
+      "sec": 26.0,
+      "best_epoch": 12,
+      "stopped_epoch": 24,
+      "best_val_loss": 0.4240819363490395,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8770764119601329,
+        "macro_f1": 0.8849895129854309,
+        "balanced_acc": 0.898114664210203
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 3,
+      "sec": 25.6,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.22501404786084986,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8657718120805369,
+        "macro_f1": 0.8686059511026382,
+        "balanced_acc": 0.8759533881694548
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 3,
+      "sec": 25.1,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.19538621330111594,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8758389261744967,
+        "macro_f1": 0.8801389044471827,
+        "balanced_acc": 0.8837068074331405
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 3,
+      "sec": 32.5,
+      "best_epoch": 19,
+      "stopped_epoch": 31,
+      "best_val_loss": 0.19622637236405116,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8624161073825504,
+        "macro_f1": 0.8638859899717866,
+        "balanced_acc": 0.8806363289868026
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 3,
+      "sec": 27.2,
+      "best_epoch": 14,
+      "stopped_epoch": 26,
+      "best_val_loss": 0.21062893171066022,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.825503355704698,
+        "macro_f1": 0.8240188346074313,
+        "balanced_acc": 0.8509089015896284
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 3,
+      "sec": 41.6,
+      "best_epoch": 33,
+      "stopped_epoch": 40,
+      "best_val_loss": 0.18688416731968585,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8758389261744967,
+        "macro_f1": 0.8784793633578517,
+        "balanced_acc": 0.8918234880737637
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 3,
+      "sec": 40.3,
+      "best_epoch": 25,
+      "stopped_epoch": 37,
+      "best_val_loss": 0.19909402880833238,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8674496644295302,
+        "macro_f1": 0.8657783358880579,
+        "balanced_acc": 0.8756820054282697
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 4,
+      "sec": 30.9,
+      "best_epoch": 16,
+      "stopped_epoch": 28,
+      "best_val_loss": 0.21734723582784965,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8739837398373984,
+        "macro_f1": 0.8646683886192692,
+        "balanced_acc": 0.8718163286375402
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 4,
+      "sec": 36.0,
+      "best_epoch": 20,
+      "stopped_epoch": 32,
+      "best_val_loss": 0.17837127503106204,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8760162601626016,
+        "macro_f1": 0.8694793950272842,
+        "balanced_acc": 0.8924175201023076
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 4,
+      "sec": 36.1,
+      "best_epoch": 20,
+      "stopped_epoch": 32,
+      "best_val_loss": 0.20374748357152814,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8617886178861789,
+        "macro_f1": 0.8554734158153225,
+        "balanced_acc": 0.8731438001916448
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 42,
+      "fold": 4,
+      "sec": 39.9,
+      "best_epoch": 24,
+      "stopped_epoch": 36,
+      "best_val_loss": 0.17715891395454053,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8373983739837398,
+        "macro_f1": 0.8366312360099338,
+        "balanced_acc": 0.8623392440604705
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 42,
+      "fold": 4,
+      "sec": 34.1,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.1713822537629062,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8821138211382114,
+        "macro_f1": 0.8752547502388652,
+        "balanced_acc": 0.901568000294115
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 42,
+      "fold": 4,
+      "sec": 34.2,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.2062910879375758,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8739837398373984,
+        "macro_f1": 0.8738418801027229,
+        "balanced_acc": 0.8936189881975691
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 0,
+      "sec": 24.8,
+      "best_epoch": 10,
+      "stopped_epoch": 22,
+      "best_val_loss": 0.2758979291255985,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8976660682226212,
+        "macro_f1": 0.9023361010787482,
+        "balanced_acc": 0.9152064119455424
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 0,
+      "sec": 25.7,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.2530222877799594,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8904847396768402,
+        "macro_f1": 0.8937784110832712,
+        "balanced_acc": 0.9222349351639969
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 0,
+      "sec": 23.9,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.24795315172704688,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8868940754039497,
+        "macro_f1": 0.8889760247671755,
+        "balanced_acc": 0.9160437325197051
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 0,
+      "sec": 25.2,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.27548049795501806,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.9174147217235189,
+        "macro_f1": 0.9210297423836341,
+        "balanced_acc": 0.9352847698957539
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 0,
+      "sec": 25.5,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.2303607866168022,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9012567324955116,
+        "macro_f1": 0.9013821540628181,
+        "balanced_acc": 0.9240661766405474
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 0,
+      "sec": 29.7,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.27585028100081466,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8797127468581688,
+        "macro_f1": 0.89134724857685,
+        "balanced_acc": 0.9139333841851004
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 1,
+      "sec": 32.9,
+      "best_epoch": 21,
+      "stopped_epoch": 33,
+      "best_val_loss": 0.20548928911427417,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8775834658187599,
+        "macro_f1": 0.8760745487838076,
+        "balanced_acc": 0.8980384349949567
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 1,
+      "sec": 39.1,
+      "best_epoch": 37,
+      "stopped_epoch": 40,
+      "best_val_loss": 0.13250141991190165,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9014308426073132,
+        "macro_f1": 0.9051455798410694,
+        "balanced_acc": 0.9178412167542603
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 1,
+      "sec": 30.3,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.17575157033391745,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8887122416534181,
+        "macro_f1": 0.888443478257884,
+        "balanced_acc": 0.8984724212985081
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 1,
+      "sec": 26.8,
+      "best_epoch": 13,
+      "stopped_epoch": 25,
+      "best_val_loss": 0.2066694714577801,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8855325914149443,
+        "macro_f1": 0.8832291784374426,
+        "balanced_acc": 0.8938618145139885
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 1,
+      "sec": 40.2,
+      "best_epoch": 34,
+      "stopped_epoch": 40,
+      "best_val_loss": 0.14274428361151592,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9062003179650239,
+        "macro_f1": 0.9093322649886374,
+        "balanced_acc": 0.9245115995115994
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 1,
+      "sec": 29.1,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.1576638444001416,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.9030206677265501,
+        "macro_f1": 0.9039275371660901,
+        "balanced_acc": 0.9175386207994904
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 2,
+      "sec": 22.3,
+      "best_epoch": 9,
+      "stopped_epoch": 21,
+      "best_val_loss": 0.38431756249789534,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8297161936560935,
+        "macro_f1": 0.8229283773013018,
+        "balanced_acc": 0.8713200741452342
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 2,
+      "sec": 24.2,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.3155894867063294,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8898163606010017,
+        "macro_f1": 0.8860135837451266,
+        "balanced_acc": 0.892472162994551
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 2,
+      "sec": 19.5,
+      "best_epoch": 8,
+      "stopped_epoch": 20,
+      "best_val_loss": 0.34209315240020444,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8614357262103506,
+        "macro_f1": 0.8603999739430656,
+        "balanced_acc": 0.8814831520055401
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 2,
+      "sec": 22.5,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.3391134547897091,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8898163606010017,
+        "macro_f1": 0.8842213314151449,
+        "balanced_acc": 0.9012551059459376
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 2,
+      "sec": 21.7,
+      "best_epoch": 10,
+      "stopped_epoch": 22,
+      "best_val_loss": 0.3302602105401834,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8848080133555927,
+        "macro_f1": 0.8856142614763304,
+        "balanced_acc": 0.8937650835305421
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 2,
+      "sec": 22.4,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.2991960556463586,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8981636060100167,
+        "macro_f1": 0.8947482342219185,
+        "balanced_acc": 0.9095469799094532
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 3,
+      "sec": 24.6,
+      "best_epoch": 12,
+      "stopped_epoch": 24,
+      "best_val_loss": 0.3176355017472206,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.874251497005988,
+        "macro_f1": 0.8755483691035243,
+        "balanced_acc": 0.8641804174552822
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 3,
+      "sec": 23.2,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.2723478201596222,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.872255489021956,
+        "macro_f1": 0.8730764862656049,
+        "balanced_acc": 0.8566608020330729
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 3,
+      "sec": 22.5,
+      "best_epoch": 10,
+      "stopped_epoch": 22,
+      "best_val_loss": 0.28400823820201837,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.872255489021956,
+        "macro_f1": 0.8711017343647756,
+        "balanced_acc": 0.8555178649179395
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 3,
+      "sec": 20.5,
+      "best_epoch": 8,
+      "stopped_epoch": 20,
+      "best_val_loss": 0.3779708126042908,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8662674650698603,
+        "macro_f1": 0.8602783479800555,
+        "balanced_acc": 0.8564305114967552
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 3,
+      "sec": 21.6,
+      "best_epoch": 9,
+      "stopped_epoch": 21,
+      "best_val_loss": 0.30488588185037285,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.874251497005988,
+        "macro_f1": 0.8728674166565155,
+        "balanced_acc": 0.8570776945473716
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 3,
+      "sec": 24.6,
+      "best_epoch": 12,
+      "stopped_epoch": 24,
+      "best_val_loss": 0.32697297685619625,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8542914171656687,
+        "macro_f1": 0.8565674498955307,
+        "balanced_acc": 0.8540650352322307
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 4,
+      "sec": 27.9,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.23414342164209015,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.86652977412731,
+        "macro_f1": 0.8708070440186116,
+        "balanced_acc": 0.8769615800865801
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 4,
+      "sec": 28.1,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.22411838215637261,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8829568788501027,
+        "macro_f1": 0.8913205425539391,
+        "balanced_acc": 0.8921130952380952
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 4,
+      "sec": 27.7,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.22624788186097308,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8726899383983573,
+        "macro_f1": 0.8778932032173832,
+        "balanced_acc": 0.8851799242424243
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 7,
+      "fold": 4,
+      "sec": 30.8,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.2450950215623908,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8501026694045175,
+        "macro_f1": 0.8501174223206927,
+        "balanced_acc": 0.8721590909090908
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 7,
+      "fold": 4,
+      "sec": 36.0,
+      "best_epoch": 23,
+      "stopped_epoch": 35,
+      "best_val_loss": 0.2136450070691736,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8850102669404517,
+        "macro_f1": 0.8905756813017914,
+        "balanced_acc": 0.8986066017316018
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 7,
+      "fold": 4,
+      "sec": 27.6,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.21974183635219283,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8521560574948666,
+        "macro_f1": 0.8551818936540952,
+        "balanced_acc": 0.8570413961038961
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 0,
+      "sec": 30.6,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.16262331410895947,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8472505091649695,
+        "macro_f1": 0.8573357538156214,
+        "balanced_acc": 0.8470090612800402
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 0,
+      "sec": 21.6,
+      "best_epoch": 9,
+      "stopped_epoch": 21,
+      "best_val_loss": 0.16553515791893006,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8289205702647657,
+        "macro_f1": 0.8362763812162255,
+        "balanced_acc": 0.8179184126643029
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 0,
+      "sec": 30.5,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.15578213677156802,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.845213849287169,
+        "macro_f1": 0.8560450943741014,
+        "balanced_acc": 0.8485337201389634
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 0,
+      "sec": 20.7,
+      "best_epoch": 8,
+      "stopped_epoch": 20,
+      "best_val_loss": 0.1882589107336,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8228105906313645,
+        "macro_f1": 0.8385576348993456,
+        "balanced_acc": 0.8333365567135848
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 0,
+      "sec": 29.7,
+      "best_epoch": 17,
+      "stopped_epoch": 29,
+      "best_val_loss": 0.14890525739553362,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8370672097759674,
+        "macro_f1": 0.8482610909582394,
+        "balanced_acc": 0.8396669173740196
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 0,
+      "sec": 30.8,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.15402523488845937,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8391038696537678,
+        "macro_f1": 0.854679062346588,
+        "balanced_acc": 0.8514154220837362
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 1,
+      "sec": 34.7,
+      "best_epoch": 22,
+      "stopped_epoch": 34,
+      "best_val_loss": 0.3020137220449831,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8635477582846004,
+        "macro_f1": 0.8754239332730638,
+        "balanced_acc": 0.9068126117266798
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 1,
+      "sec": 32.9,
+      "best_epoch": 20,
+      "stopped_epoch": 32,
+      "best_val_loss": 0.2533223547127055,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8869395711500975,
+        "macro_f1": 0.9005675761948367,
+        "balanced_acc": 0.9222184106510545
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 1,
+      "sec": 22.5,
+      "best_epoch": 10,
+      "stopped_epoch": 22,
+      "best_val_loss": 0.2771407287011201,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.898635477582846,
+        "macro_f1": 0.9006510654351185,
+        "balanced_acc": 0.9328176277543366
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 1,
+      "sec": 25.8,
+      "best_epoch": 13,
+      "stopped_epoch": 25,
+      "best_val_loss": 0.3149772211738016,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8538011695906432,
+        "macro_f1": 0.8697574901130366,
+        "balanced_acc": 0.8952610735671351
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 1,
+      "sec": 30.6,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.25780789334883636,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8888888888888888,
+        "macro_f1": 0.9030960945697334,
+        "balanced_acc": 0.9158873909414199
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 1,
+      "sec": 23.8,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.25825792142543297,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.9220272904483431,
+        "macro_f1": 0.9248764124293786,
+        "balanced_acc": 0.9370820135768166
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 2,
+      "sec": 29.7,
+      "best_epoch": 20,
+      "stopped_epoch": 32,
+      "best_val_loss": 0.25212113876585607,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.9071729957805907,
+        "macro_f1": 0.9058974912284907,
+        "balanced_acc": 0.9124314656839253
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 2,
+      "sec": 27.6,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.23986590612265798,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9156118143459916,
+        "macro_f1": 0.9171866916130579,
+        "balanced_acc": 0.9179172725117897
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 2,
+      "sec": 24.2,
+      "best_epoch": 14,
+      "stopped_epoch": 26,
+      "best_val_loss": 0.2384766732101087,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.90014064697609,
+        "macro_f1": 0.8997388998900387,
+        "balanced_acc": 0.9039142561446507
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 2,
+      "sec": 25.1,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.2514160214750855,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8874824191279888,
+        "macro_f1": 0.8917902402095216,
+        "balanced_acc": 0.899057630192409
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 2,
+      "sec": 21.4,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.2264083891555115,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8931082981715893,
+        "macro_f1": 0.8942627516511498,
+        "balanced_acc": 0.9021955745616076
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 2,
+      "sec": 21.5,
+      "best_epoch": 11,
+      "stopped_epoch": 23,
+      "best_val_loss": 0.22695130302950187,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8931082981715893,
+        "macro_f1": 0.8927429389774569,
+        "balanced_acc": 0.8992974509738288
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 3,
+      "sec": 27.0,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.1527275125979073,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.871268656716418,
+        "macro_f1": 0.8638405014099106,
+        "balanced_acc": 0.8851556446970119
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 3,
+      "sec": 25.8,
+      "best_epoch": 13,
+      "stopped_epoch": 25,
+      "best_val_loss": 0.15281704152145584,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.8899253731343284,
+        "macro_f1": 0.890244729160127,
+        "balanced_acc": 0.9063112151094769
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 3,
+      "sec": 27.3,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.15888210906111178,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.9029850746268657,
+        "macro_f1": 0.9031220664592557,
+        "balanced_acc": 0.9078223113636786
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 3,
+      "sec": 29.2,
+      "best_epoch": 16,
+      "stopped_epoch": 28,
+      "best_val_loss": 0.1678168686836371,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.9029850746268657,
+        "macro_f1": 0.9017182356381127,
+        "balanced_acc": 0.9073167307370884
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 3,
+      "sec": 28.3,
+      "best_epoch": 16,
+      "stopped_epoch": 28,
+      "best_val_loss": 0.1339863701937496,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9104477611940298,
+        "macro_f1": 0.9100625934452561,
+        "balanced_acc": 0.9187269857187959
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 3,
+      "sec": 27.6,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.15075482822204705,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8936567164179104,
+        "macro_f1": 0.8946183283296284,
+        "balanced_acc": 0.9047580738016974
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 4,
+      "sec": 34.2,
+      "best_epoch": 22,
+      "stopped_epoch": 34,
+      "best_val_loss": 0.18341005590136192,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.896551724137931,
+        "macro_f1": 0.8951419215281388,
+        "balanced_acc": 0.9155685474918785
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 4,
+      "sec": 27.3,
+      "best_epoch": 15,
+      "stopped_epoch": 27,
+      "best_val_loss": 0.16587201097648438,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9157088122605364,
+        "macro_f1": 0.9196181123180818,
+        "balanced_acc": 0.9310731277023412
+      }
+    },
+    {
+      "model": "E_quad_gated_feature",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 4,
+      "sec": 30.9,
+      "best_epoch": 17,
+      "stopped_epoch": 29,
+      "best_val_loss": 0.18116806576785432,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.9003831417624522,
+        "macro_f1": 0.9011645639637823,
+        "balanced_acc": 0.9178506142815462
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "app_heavy",
+      "rep": 2024,
+      "fold": 4,
+      "sec": 32.9,
+      "best_epoch": 18,
+      "stopped_epoch": 30,
+      "best_val_loss": 0.22040156339673692,
+      "alphas": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "chunk": {
+        "acc": 0.8888888888888888,
+        "macro_f1": 0.8936663041773518,
+        "balanced_acc": 0.901053588760132
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "physio_heavy",
+      "rep": 2024,
+      "fold": 4,
+      "sec": 24.1,
+      "best_epoch": 9,
+      "stopped_epoch": 21,
+      "best_val_loss": 0.1852141900421822,
+      "alphas": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "chunk": {
+        "acc": 0.9022988505747126,
+        "macro_f1": 0.9051878653194315,
+        "balanced_acc": 0.9200152092419112
+      }
+    },
+    {
+      "model": "I_quad_gated_logit",
+      "setting": "uniform",
+      "rep": 2024,
+      "fold": 4,
+      "sec": 42.8,
+      "best_epoch": 26,
+      "stopped_epoch": 38,
+      "best_val_loss": 0.18537254697860103,
+      "alphas": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "chunk": {
+        "acc": 0.8984674329501916,
+        "macro_f1": 0.9071559831970087,
+        "balanced_acc": 0.9083644025481434
+      }
+    }
+  ],
+  "summary": {
+    "E_quad_gated_feature|app_heavy": {
+      "macro_f1": {
+        "mean": 0.8805693091984919,
+        "std": 0.024333236401936978,
+        "n": 15
+      },
+      "acc": {
+        "mean": 0.878632057223084,
+        "std": 0.02228455233732214,
+        "n": 15
+      },
+      "alphas_after": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "vs_learned": {
+        "diff_mean": -0.014823084578747474,
+        "p": 0.063720703125,
+        "n": 15
+      },
+      "learned_macro_f1": {
+        "mean": 0.8953923937772397,
+        "std": 0.022549402934558233,
+        "n": 15
+      }
+    },
+    "E_quad_gated_feature|physio_heavy": {
+      "macro_f1": {
+        "mean": 0.8935131657811726,
+        "std": 0.022016734280746054,
+        "n": 15
+      },
+      "acc": {
+        "mean": 0.8899768103338804,
+        "std": 0.02175222043760854,
+        "n": 15
+      },
+      "alphas_after": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "vs_learned": {
+        "diff_mean": -0.0018792279960670789,
+        "p": 0.33026123046875,
+        "n": 15
+      },
+      "learned_macro_f1": {
+        "mean": 0.8953923937772397,
+        "std": 0.022549402934558233,
+        "n": 15
+      }
+    },
+    "E_quad_gated_feature|uniform": {
+      "macro_f1": {
+        "mean": 0.8815781294832508,
+        "std": 0.020997659447857683,
+        "n": 15
+      },
+      "acc": {
+        "mean": 0.8798502367395122,
+        "std": 0.02213488516605276,
+        "n": 15
+      },
+      "alphas_after": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "vs_learned": {
+        "diff_mean": -0.013814264293988724,
+        "p": 0.0301513671875,
+        "n": 15
+      },
+      "learned_macro_f1": {
+        "mean": 0.8953923937772397,
+        "std": 0.022549402934558233,
+        "n": 15
+      }
+    },
+    "I_quad_gated_logit|app_heavy": {
+      "macro_f1": {
+        "mean": 0.8761502795564537,
+        "std": 0.027663883682486984,
+        "n": 15
+      },
+      "acc": {
+        "mean": 0.873102488954676,
+        "std": 0.028400818607086046,
+        "n": 15
+      },
+      "alphas_after": [
+        0.4000000059604645,
+        0.4000000059604645,
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "vs_learned": {
+        "diff_mean": -0.005173403242393556,
+        "p": 0.45428466796875,
+        "n": 15
+      },
+      "learned_macro_f1": {
+        "mean": 0.8813236827988473,
+        "std": 0.02096696944343054,
+        "n": 15
+      }
+    },
+    "I_quad_gated_logit|physio_heavy": {
+      "macro_f1": {
+        "mean": 0.8929457529870596,
+        "std": 0.01769947696068909,
+        "n": 15
+      },
+      "acc": {
+        "mean": 0.8895949786317503,
+        "std": 0.01803447900326712,
+        "n": 15
+      },
+      "alphas_after": [
+        0.10000000149011612,
+        0.10000000149011612,
+        0.4000000059604645,
+        0.4000000059604645
+      ],
+      "vs_learned": {
+        "diff_mean": 0.011622070188212241,
+        "p": 0.041259765625,
+        "n": 15
+      },
+      "learned_macro_f1": {
+        "mean": 0.8813236827988473,
+        "std": 0.02096696944343054,
+        "n": 15
+      }
+    },
+    "I_quad_gated_logit|uniform": {
+      "macro_f1": {
+        "mean": 0.8867541515757205,
+        "std": 0.021012139636036983,
+        "n": 15
+      },
+      "acc": {
+        "mean": 0.8829296842860612,
+        "std": 0.022167298702387626,
+        "n": 15
+      },
+      "alphas_after": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "vs_learned": {
+        "diff_mean": 0.0054304687768730545,
+        "p": 0.359130859375,
+        "n": 15
+      },
+      "learned_macro_f1": {
+        "mean": 0.8813236827988473,
+        "std": 0.02096696944343054,
+        "n": 15
+      }
+    }
+  },
+  "learned_source": "<PROJECT_ROOT>\\VibedNet\\ViBED-Net\\research_v2\\runs\\20261125_224439_p0_gated",
+  "fixed": {
+    "app_heavy": [
+      0.4,
+      0.4,
+      0.1,
+      0.1
+    ],
+    "physio_heavy": [
+      0.1,
+      0.1,
+      0.4,
+      0.4
+    ],
+    "uniform": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  }
+}

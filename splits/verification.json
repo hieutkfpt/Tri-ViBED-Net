@@ -1,0 +1,43 @@
+{
+  "yawdd": {
+    "rep42_fold0": "KHỚP",
+    "rep42_fold1": "KHỚP",
+    "rep42_fold2": "KHỚP",
+    "rep42_fold3": "KHỚP",
+    "rep42_fold4": "KHỚP",
+    "rep7_fold0": "KHỚP",
+    "rep7_fold1": "KHỚP",
+    "rep7_fold2": "KHỚP",
+    "rep7_fold3": "KHỚP",
+    "rep7_fold4": "KHỚP",
+    "rep2024_fold0": "KHỚP",
+    "rep2024_fold1": "KHỚP",
+    "rep2024_fold2": "KHỚP",
+    "rep2024_fold3": "KHỚP",
+    "rep2024_fold4": "KHỚP"
+  },
+  "uta": {
+    "rep42_fold0": "KHỚP",
+    "rep42_fold1": "KHỚP",
+    "rep42_fold2": "KHỚP",
+    "rep42_fold3": "KHỚP",
+    "rep42_fold4": "KHỚP",
+    "rep7_fold0": "KHỚP",
+    "rep7_fold1": "KHỚP",
+    "rep7_fold2": "KHỚP",
+    "rep7_fold3": "KHỚP",
+    "rep7_fold4": "KHỚP",
+    "rep2024_fold0": "KHỚP",
+    "rep2024_fold1": "KHỚP",
+    "rep2024_fold2": "KHỚP",
+    "rep2024_fold3": "KHỚP",
+    "rep2024_fold4": "KHỚP"
+  },
+  "daisee": {
+    "train": 73,
+    "val": 14,
+    "test": 14,
+    "overlap": 0
+  },
+  "sklearn": "1.7.2"
+}

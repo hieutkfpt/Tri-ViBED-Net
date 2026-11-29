@@ -1,0 +1,57 @@
+Tìm thấy 7919 clip có nhãn
+  phân bố nhãn: [60, 425, 4136, 3298]
+  số subject: 101
+
+Memmap: (7919, 16, 224, 224, 3) uint8 = 19.1 GB -> ..\daisee_frames\frames.dat
+  200/7919 clip | 0.3 phút | 10.99 clip/s | còn ~12 phút | lỗi 0
+  400/7919 clip | 0.6 phút | 10.53 clip/s | còn ~12 phút | lỗi 0
+  600/7919 clip | 0.9 phút | 10.93 clip/s | còn ~11 phút | lỗi 0
+  800/7919 clip | 1.3 phút | 10.54 clip/s | còn ~11 phút | lỗi 0
+  1000/7919 clip | 1.6 phút | 10.46 clip/s | còn ~11 phút | lỗi 0
+  1200/7919 clip | 1.9 phút | 10.50 clip/s | còn ~11 phút | lỗi 0
+  1400/7919 clip | 2.2 phút | 10.69 clip/s | còn ~10 phút | lỗi 0
+  1600/7919 clip | 2.5 phút | 10.84 clip/s | còn ~10 phút | lỗi 0
+  1800/7919 clip | 2.8 phút | 10.72 clip/s | còn ~10 phút | lỗi 0
+  2000/7919 clip | 3.5 phút | 9.41 clip/s | còn ~10 phút | lỗi 0
+  2200/7919 clip | 4.5 phút | 8.17 clip/s | còn ~12 phút | lỗi 0
+  2400/7919 clip | 4.8 phút | 8.27 clip/s | còn ~11 phút | lỗi 0
+  2600/7919 clip | 5.2 phút | 8.34 clip/s | còn ~11 phút | lỗi 0
+  2800/7919 clip | 5.5 phút | 8.42 clip/s | còn ~10 phút | lỗi 0
+  3000/7919 clip | 5.9 phút | 8.49 clip/s | còn ~10 phút | lỗi 0
+  3200/7919 clip | 6.2 phút | 8.54 clip/s | còn ~9 phút | lỗi 0
+  3400/7919 clip | 6.6 phút | 8.57 clip/s | còn ~9 phút | lỗi 0
+  3600/7919 clip | 7.0 phút | 8.56 clip/s | còn ~8 phút | lỗi 0
+  3800/7919 clip | 7.4 phút | 8.54 clip/s | còn ~8 phút | lỗi 0
+  4000/7919 clip | 7.8 phút | 8.59 clip/s | còn ~8 phút | lỗi 0
+  4200/7919 clip | 8.1 phút | 8.64 clip/s | còn ~7 phút | lỗi 0
+  4400/7919 clip | 8.4 phút | 8.69 clip/s | còn ~7 phút | lỗi 0
+  4600/7919 clip | 8.8 phút | 8.74 clip/s | còn ~6 phút | lỗi 0
+  4800/7919 clip | 9.1 phút | 8.82 clip/s | còn ~6 phút | lỗi 0
+  5000/7919 clip | 9.4 phút | 8.82 clip/s | còn ~6 phút | lỗi 0
+  5200/7919 clip | 9.8 phút | 8.83 clip/s | còn ~5 phút | lỗi 0
+  5400/7919 clip | 10.1 phút | 8.93 clip/s | còn ~5 phút | lỗi 0
+  5600/7919 clip | 10.6 phút | 8.84 clip/s | còn ~4 phút | lỗi 0
+  5800/7919 clip | 11.2 phút | 8.63 clip/s | còn ~4 phút | lỗi 0
+  6000/7919 clip | 12.4 phút | 8.04 clip/s | còn ~4 phút | lỗi 0
+  6200/7919 clip | 13.0 phút | 7.96 clip/s | còn ~4 phút | lỗi 0
+  6400/7919 clip | 13.3 phút | 8.00 clip/s | còn ~3 phút | lỗi 0
+  6600/7919 clip | 13.7 phút | 8.03 clip/s | còn ~3 phút | lỗi 0
+  6800/7919 clip | 14.1 phút | 8.06 clip/s | còn ~2 phút | lỗi 0
+  7000/7919 clip | 14.4 phút | 8.09 clip/s | còn ~2 phút | lỗi 0
+  7200/7919 clip | 14.7 phút | 8.14 clip/s | còn ~1 phút | lỗi 0
+  7400/7919 clip | 15.1 phút | 8.17 clip/s | còn ~1 phút | lỗi 0
+  7600/7919 clip | 15.4 phút | 8.21 clip/s | còn ~1 phút | lỗi 0
+  7800/7919 clip | 15.8 phút | 8.23 clip/s | còn ~0 phút | lỗi 0
+
+============================================================
+HOÀN TẤT
+============================================================
+  7919 clip trong 16.0 phút (8.25 clip/s)
+  clip lỗi đọc: 0
+  tỉ lệ khung crop được mặt: 92.0%
+  memmap: ..\daisee_frames\frames.dat (19.1 GB)
+[mpeg4 @ 0000027636c177c0] I cbpy damaged at 16 8
+[mpeg4 @ 0000027636c177c0] Error at MB: 344
+[mpeg4 @ 0000027636245600] I cbpy damaged at 16 8
+[mpeg4 @ 0000027636245600] Error at MB: 344
+EXIT_CODE=0 

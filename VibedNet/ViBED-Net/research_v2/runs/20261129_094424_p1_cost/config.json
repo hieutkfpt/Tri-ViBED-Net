@@ -1,0 +1,36 @@
+{
+  "name": "p1_cost",
+  "started": "20261129_094424",
+  "config": {
+    "part": "cost",
+    "smoke": false
+  },
+  "env": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "hostname": "<HOST>",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060"
+  },
+  "git": {
+    "commit": "b2e95dc2d4c326bbd89bf3f11eae8b0a0e765439",
+    "dirty": true
+  },
+  "scripts": {
+    "paper_p1.py": "f1a3dbb72c957538fb0219e2bc574c386a7320fd71b9132d5690486b4bae54b3",
+    "rv2_common.py": "c9ab65c5b5a8b71676394b5a01a70e7c86a7f26b45f4a5622177242bb759e3f4",
+    "paper_p0.py": "4e9de7a1515d7e9729bc1cb282a6a1038d78bd0fbeefd6abbee3b8126fe9500a",
+    "uta_calib.py": "9d20acca11c3e67141afcd7cce34f839d499894b9a8a1fb8f9f88e532f00db37",
+    "uta_cv.py": "d0c0e72629cb859ac99d38f82d00f10e7da82e6c046418af12ebf96a0b61807c",
+    "yawdd_data.py": "3acab5ae2b79e2a57d585384ac5135f580b2eb671bb4b24eb869737866b33d63",
+    "yawdd_deep.py": "3e6c3ea343d9b1601cf340f319d93175278dc2a6c1c9db1ec1899941ad6e30bb"
+  },
+  "argv": [
+    "paper_p1.py",
+    "--part",
+    "cost"
+  ]
+}

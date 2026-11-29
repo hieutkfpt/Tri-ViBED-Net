@@ -1,0 +1,31 @@
+{
+  "name": "latency",
+  "started": "20261021_100426",
+  "config": {
+    "iters_gpu": 200,
+    "iters_cpu": 30,
+    "smoke": false
+  },
+  "env": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "hostname": "<HOST>",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060"
+  },
+  "git": {
+    "commit": "b2e95dc2d4c326bbd89bf3f11eae8b0a0e765439",
+    "dirty": true
+  },
+  "scripts": {
+    "latency_bench.py": "2366f97c3288d1998d2c6988d9c25d5017a89f078b8727fa17b58f1f15dd53bc",
+    "rv2_common.py": "c9ab65c5b5a8b71676394b5a01a70e7c86a7f26b45f4a5622177242bb759e3f4",
+    "optimized_uta_feature_extractor.py": "950b8094b909f382e83c97938b45a41d5284ca9cc899f3d8a707ae73d24a8119"
+  },
+  "argv": [
+    "latency_bench.py"
+  ]
+}

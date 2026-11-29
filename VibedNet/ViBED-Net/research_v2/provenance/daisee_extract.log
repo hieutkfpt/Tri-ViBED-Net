@@ -1,0 +1,38 @@
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\cuda\__init__.py:61: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Device: cuda | AMP: ON | Batch: 60 | NumFrames: 60 | Prefetch: 2
+
+============================================================
+TRÍCH XUẤT TRAIN: 4852 clips có nhãn
+============================================================
+  Saved ..\daisee_features_cleaned\daisee_train_video_features_60.pkl (5086 samples, 234 augmented)
+  Saved ..\daisee_features_cleaned\daisee_train_face_deep_features_60.pkl
+  Saved ..\daisee_features_cleaned\daisee_train_eye_features.pkl
+  Saved ..\daisee_features_cleaned\daisee_train_labels.pkl
+  Saved ..\daisee_features_cleaned\daisee_train_clip_ids.pkl
+[Train] 5086 samples trong 28760.4s (0.18 videos/s, 234 augment)
+
+============================================================
+TRÍCH XUẤT VALIDATION: 1429 clips có nhãn
+============================================================
+  Saved ..\daisee_features_cleaned\daisee_val_video_features_60.pkl (1595 samples, 166 augmented)
+  Saved ..\daisee_features_cleaned\daisee_val_face_deep_features_60.pkl
+  Saved ..\daisee_features_cleaned\daisee_val_eye_features.pkl
+  Saved ..\daisee_features_cleaned\daisee_val_labels.pkl
+  Saved ..\daisee_features_cleaned\daisee_val_clip_ids.pkl
+[Validation] 1595 samples trong 10810.7s (0.15 videos/s, 166 augment)
+
+============================================================
+TRÍCH XUẤT TEST: 1638 clips có nhãn
+============================================================
+  Saved ..\daisee_features_cleaned\daisee_test_video_features_60.pkl (1723 samples, 85 augmented)
+  Saved ..\daisee_features_cleaned\daisee_test_face_deep_features_60.pkl
+  Saved ..\daisee_features_cleaned\daisee_test_eye_features.pkl
+  Saved ..\daisee_features_cleaned\daisee_test_labels.pkl
+  Saved ..\daisee_features_cleaned\daisee_test_clip_ids.pkl
+[Test] 1723 samples trong 8121.8s (0.21 videos/s, 85 augment)
+
+=== HOÀN TẤT: 8404 samples, tổng 47708.1s (0.18 videos/s) ===
+[mpeg4 @ 000002870af213c0] I cbpy damaged at 16 8
+[mpeg4 @ 000002870af213c0] Error at MB: 344

@@ -1,0 +1,32 @@
+{
+  "name": "export_app_models",
+  "started": "20261025_162100",
+  "config": {
+    "out": "<PROJECT_ROOT>\\FatigueMonitor\\models",
+    "skip_lstm": false,
+    "smoke": false
+  },
+  "env": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "hostname": "<HOST>",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060"
+  },
+  "git": {
+    "commit": "b2e95dc2d4c326bbd89bf3f11eae8b0a0e765439",
+    "dirty": true
+  },
+  "scripts": {
+    "export_app_models.py": "1af6e6abf31b03219fe772c53778b564a7f7b58affab16c269dca2e7ee77d04a",
+    "rv2_common.py": "c9ab65c5b5a8b71676394b5a01a70e7c86a7f26b45f4a5622177242bb759e3f4",
+    "uta_calib.py": "9d20acca11c3e67141afcd7cce34f839d499894b9a8a1fb8f9f88e532f00db37",
+    "uta_cv.py": "d0c0e72629cb859ac99d38f82d00f10e7da82e6c046418af12ebf96a0b61807c"
+  },
+  "argv": [
+    "export_app_models.py"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "created": "2026-11-29 09:37:22",
+  "machine": {
+    "cpu": "Intel(R) Core(TM) i5-14400F",
+    "logical_cpus": 16,
+    "ram_gb": 15.8,
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.10.11",
+    "numpy": "1.26.4",
+    "opencv": "4.11.0",
+    "mediapipe": "0.10.21"
+  },
+  "video": {
+    "path": "<PROJECT_ROOT>\\VibedNet\\ViBED-Net\\dataset_yawndd\\archive\\Mirror\\Mirror\\Female_mirror\\1-FemaleNoGlasses-Normal.avi",
+    "frames_loaded": 419,
+    "size": [
+      640,
+      480
+    ]
+  },
+  "config": {
+    "seconds": 200.0,
+    "fps": 30.0
+  },
+  "max": {
+    "mode": "max",
+    "frames_processed": 6000,
+    "media_seconds": 200.0,
+    "wall_seconds": 39.70364010002231,
+    "throughput_fps": 151.11964507245844,
+    "cpu_seconds": 60.6875,
+    "cpu_percent_of_one_core": 152.85122433891368,
+    "cpu_percent_of_machine": 9.553201521182105,
+    "frame_ms_p50": 6.012550002196804,
+    "frame_ms_p95": 10.62358498456888,
+    "mediapipe_ms_p50": 4.806999990250915,
+    "mediapipe_ms_p95": 5.570729984901846,
+    "heads_ms_p50": 4.363900050520897,
+    "heads_ms_p95": 5.891449982300401,
+    "n_head_calls": 611,
+    "face_found_ratio": 0.9905,
+    "spoof_ratio": 0.0,
+    "alerts": 0,
+    "frames_dropped": 0,
+    "rss_mb_before": {
+      "working_set_mb": 462.6171875,
+      "peak_working_set_mb": 463.03125
+    },
+    "rss_mb_after": {
+      "working_set_mb": 494.64453125,
+      "peak_working_set_mb": 513.1796875
+    },
+    "load_seconds": 0.01,
+    "heads": [
+      "drowsy",
+      "yawn"
+    ],
+    "model_errors": {},
+    "frames_with_minute_drowsiness_verdict": 2265,
+    "drowsiness_segments": 16
+  },
+  "realtime": {
+    "mode": "realtime",
+    "frames_processed": 5997,
+    "media_seconds": 200.0,
+    "wall_seconds": 200.03984199999832,
+    "throughput_fps": 29.979027877856705,
+    "cpu_seconds": 56.828125,
+    "cpu_percent_of_one_core": 28.408403261986418,
+    "cpu_percent_of_machine": 1.7755252038741511,
+    "frame_ms_p50": 42.438600037712604,
+    "frame_ms_p95": 54.46389997377992,
+    "mediapipe_ms_p50": 4.816500004380941,
+    "mediapipe_ms_p95": 5.932340025901793,
+    "heads_ms_p50": 5.500699975527823,
+    "heads_ms_p95": 7.1112999867182225,
+    "n_head_calls": 611,
+    "face_found_ratio": 0.9904952476238119,
+    "spoof_ratio": 0.0,
+    "alerts": 0,
+    "frames_dropped": 3,
+    "rss_mb_before": {
+      "working_set_mb": 494.671875,
+      "peak_working_set_mb": 513.1796875
+    },
+    "rss_mb_after": {
+      "working_set_mb": 498.55859375,
+      "peak_working_set_mb": 517.55078125
+    },
+    "load_seconds": 0.01,
+    "heads": [
+      "drowsy",
+      "yawn"
+    ],
+    "model_errors": {},
+    "frames_with_minute_drowsiness_verdict": 2262,
+    "drowsiness_segments": 16
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "uta_build_features",
+  "started": "20261020_212428",
+  "config": {
+    "step": "features",
+    "workers": 6,
+    "smoke": false
+  },
+  "env": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "hostname": "<HOST>",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060"
+  },
+  "git": {
+    "commit": "b2e95dc2d4c326bbd89bf3f11eae8b0a0e765439",
+    "dirty": true
+  },
+  "scripts": {
+    "uta_build.py": "fb5cfadb87578f78e551a3eefa666ebb17a1b3e4b21010fcd4a3f85ff8d2aa67",
+    "rv2_common.py": "c9ab65c5b5a8b71676394b5a01a70e7c86a7f26b45f4a5622177242bb759e3f4",
+    "optimized_uta_feature_extractor.py": "950b8094b909f382e83c97938b45a41d5284ca9cc899f3d8a707ae73d24a8119",
+    "clean_uta_labels.py": "52585864bfd468b48688704ee105866905622e5027a6d05363f8196c00ebd6db"
+  },
+  "argv": [
+    "uta_build.py",
+    "features"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "export_id": "20261025_162119",
+  "created": "20261025_162119",
+  "run_dir": "<PROJECT_ROOT>\\VibedNet\\ViBED-Net\\research_v2\\runs\\20261025_162100_export_app_models",
+  "numpy": "2.2.6",
+  "sklearn": "1.7.2",
+  "research": {
+    "drowsy_hgb": {
+      "run": "runs/20261022_200228_uta_calib_shallow",
+      "feature": "stats80_cal",
+      "chunk_acc": "0.558 ± 0.052",
+      "minute_acc": 0.58,
+      "video_acc": 0.643,
+      "majority": 0.344
+    },
+    "drowsy_lstm": {
+      "run": "runs/20261022_200414_uta_calib_deep",
+      "model": "physio_stats_cal",
+      "chunk_acc": 0.552,
+      "minute_acc": 0.571,
+      "video_acc": 0.597
+    },
+    "yawn": {
+      "run": "runs/20261020_210806_yawdd_subject_deep",
+      "variant": "F_eye_stats_concat",
+      "subject_cv_acc": "0.8999 ± 0.0105"
+    }
+  },
+  "selfcheck": {
+    "drowsy_hgb": 0.0,
+    "drowsy_lstm": 2.1022543666981974e-07,
+    "yawn": 3.1023217961223537e-07
+  },
+  "drowsy_hgb_cv_rerun": {
+    "chunk_acc_mean": 0.5584842596721822,
+    "chunk_acc_std": 0.05236244262244613,
+    "minute_acc_mean": 0.5799588590176172,
+    "matches_research": true
+  },
+  "drowsy_hgb": {
+    "n_train": 7788,
+    "n_iter": 100,
+    "classes": [
+      "Alert",
+      "Low Vigilance",
+      "Drowsy"
+    ]
+  },
+  "selfcheck_gpu_vs_cpu_lstm": 0.0021915584802627563,
+  "drowsy_lstm": {
+    "n_train": 6065,
+    "n_val": 1723,
+    "val_acc": 0.6494486360998258,
+    "info": {
+      "best_val_loss": 0.7392747173873893,
+      "best_epoch": 4,
+      "stopped_epoch": 40,
+      "n_params": 46275
+    },
+    "keys": [
+      "encoders.0.lstm.bias_hh_l0",
+      "encoders.0.lstm.bias_ih_l0",
+      "encoders.0.lstm.weight_hh_l0",
+      "encoders.0.lstm.weight_ih_l0",
+      "encoders.1.net.0.bias",
+      "encoders.1.net.0.weight",
+      "encoders.1.net.2.bias",
+      "encoders.1.net.2.weight",
+      "encoders.1.net.4.bias",
+      "encoders.1.net.4.weight",
+      "mlp.0.bias",
+      "mlp.0.weight",
+      "mlp.3.bias",
+      "mlp.3.weight"
+    ],
+    "sec": 32.4
+  },
+  "yawn": {
+    "checkpoint": "runs\\20261020_210806_yawdd_subject_deep\\ckpt_F_eye_stats_concat_seed42.pt",
+    "fold0_test_acc": 0.9092741935483871,
+    "fold0_test_subjects": [
+      "F12",
+      "F13",
+      "F15",
+      "F2",
+      "F23",
+      "F29",
+      "F33",
+      "F38",
+      "F9",
+      "M12",
+      "M13",
+      "M14",
+      "M20",
+      "M29",
+      "M36",
+      "M37",
+      "M45"
+    ],
+    "keys": [
+      "encoders.0.lstm.bias_hh_l0",
+      "encoders.0.lstm.bias_ih_l0",
+      "encoders.0.lstm.weight_hh_l0",
+      "encoders.0.lstm.weight_ih_l0",
+      "encoders.1.net.0.bias",
+      "encoders.1.net.0.weight",
+      "encoders.1.net.2.bias",
+      "encoders.1.net.2.weight",
+      "encoders.1.net.4.bias",
+      "encoders.1.net.4.weight",
+      "mlp.0.bias",
+      "mlp.0.weight",
+      "mlp.3.bias",
+      "mlp.3.weight"
+    ],
+    "note": "YawDD biến thể F · CV theo người 0,8999 ± 0,0105 · checkpoint này: 0.909 trên người chưa thấy (fold 0)"
+  },
+  "drowsy": {
+    "note": "HGB stats-80 hiệu chỉnh theo người · CV theo người: đoạn 10 s 0,558 · 1 phút 0,580 · cả video 0,643 (đa số 0,344)"
+  },
+  "ok": true
+}

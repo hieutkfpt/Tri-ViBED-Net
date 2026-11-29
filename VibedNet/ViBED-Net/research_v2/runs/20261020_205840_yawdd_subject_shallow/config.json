@@ -1,0 +1,41 @@
+{
+  "name": "yawdd_subject_shallow",
+  "started": "20261020_205840",
+  "config": {
+    "dataset": "yawdd",
+    "protocol": "subject",
+    "seeds": [
+      42,
+      7,
+      2024,
+      1,
+      2
+    ]
+  },
+  "env": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "hostname": "<HOST>",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060"
+  },
+  "git": {
+    "commit": "b2e95dc2d4c326bbd89bf3f11eae8b0a0e765439",
+    "dirty": true
+  },
+  "scripts": {
+    "shallow_baselines.py": "427ce9ca52eb541f0fb4e397a17a4ed97d18384f12aa3fedf09bc0fc21710dcf",
+    "rv2_common.py": "c9ab65c5b5a8b71676394b5a01a70e7c86a7f26b45f4a5622177242bb759e3f4",
+    "physio_features.py": "161cee09dda2f610206044d8cf86e8239fdf518c99315d45b6191ea465c65e63"
+  },
+  "argv": [
+    "shallow_baselines.py",
+    "--dataset",
+    "yawdd",
+    "--protocol",
+    "subject"
+  ]
+}

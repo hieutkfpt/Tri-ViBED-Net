@@ -1,0 +1,38 @@
+{
+ "employees": 100,
+ "calendar_days": 92,
+ "minute_records": 3237161,
+ "events": 25214,
+ "db_bytes": 393773056,
+ "bytes_per_record": 121.64148029708748,
+ "seed_seconds": 87.2,
+ "q_1d": {
+  "overview_by_user": 19.9,
+  "by_department": 38.1,
+  "daily_company": 55.4,
+  "hourly_one_employee": 0.2,
+  "heatmap_one_employee": 0.3,
+  "export_all_rows": 175.2
+ },
+ "q_14d": {
+  "overview_by_user": 197.0,
+  "by_department": 398.9,
+  "daily_company": 611.1,
+  "hourly_one_employee": 2.0,
+  "heatmap_one_employee": 2.8,
+  "export_all_rows": 1996.8
+ },
+ "q_90d": {
+  "overview_by_user": 1335.3,
+  "by_department": 2792.0,
+  "daily_company": 3999.9,
+  "hourly_one_employee": 14.2,
+  "heatmap_one_employee": 28.3,
+  "export_all_rows": 12666.6
+ },
+ "minutes_one_employee_1d": 0.6,
+ "live_status": 0.3,
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+ "ncpu": 2,
+ "sqlite": "3.53.1"
+}

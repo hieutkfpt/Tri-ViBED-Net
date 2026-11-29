@@ -1,0 +1,51 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261125_224056_p0_fusion
+
+===== yawdd: N=2773 physio (2773, 80) appearance (2773, 2560) (nạp 13s) =====
+  yawdd rep=42 fold=0 w=0.3 | physio_hgb=0.939 appearance_lr=0.336 early_fusion=0.927 anchored=0.931
+  yawdd rep=42 fold=1 w=0.3 | physio_hgb=0.912 appearance_lr=0.337 early_fusion=0.915 anchored=0.919
+  yawdd rep=42 fold=2 w=0.2 | physio_hgb=0.937 appearance_lr=0.376 early_fusion=0.939 anchored=0.935
+  yawdd rep=42 fold=3 w=0.0 | physio_hgb=0.887 appearance_lr=0.373 early_fusion=0.892 anchored=0.887
+  yawdd rep=42 fold=4 w=0.0 | physio_hgb=0.889 appearance_lr=0.380 early_fusion=0.882 anchored=0.889
+  yawdd rep=7 fold=0 w=0.0 | physio_hgb=0.926 appearance_lr=0.346 early_fusion=0.933 anchored=0.926
+  yawdd rep=7 fold=1 w=0.0 | physio_hgb=0.923 appearance_lr=0.328 early_fusion=0.923 anchored=0.923
+  yawdd rep=7 fold=2 w=0.0 | physio_hgb=0.909 appearance_lr=0.389 early_fusion=0.915 anchored=0.909
+  yawdd rep=7 fold=3 w=0.3 | physio_hgb=0.907 appearance_lr=0.344 early_fusion=0.893 anchored=0.905
+  yawdd rep=7 fold=4 w=0.4 | physio_hgb=0.897 appearance_lr=0.342 early_fusion=0.891 anchored=0.895
+  yawdd rep=2024 fold=0 w=0.4 | physio_hgb=0.875 appearance_lr=0.338 early_fusion=0.867 anchored=0.868
+  yawdd rep=2024 fold=1 w=0.3 | physio_hgb=0.934 appearance_lr=0.363 early_fusion=0.930 anchored=0.932
+  yawdd rep=2024 fold=2 w=0.0 | physio_hgb=0.908 appearance_lr=0.357 early_fusion=0.915 anchored=0.908
+  yawdd rep=2024 fold=3 w=0.2 | physio_hgb=0.922 appearance_lr=0.290 early_fusion=0.922 anchored=0.919
+  yawdd rep=2024 fold=4 w=0.2 | physio_hgb=0.938 appearance_lr=0.320 early_fusion=0.940 anchored=0.936
+--- yawdd: tổng hợp 3 lần lặp x 5 fold ---
+  anchored       acc=0.9077±0.0207 mF1=0.9122±0.0195 | rep42 acc=0.9072
+  physio_hgb     acc=0.9091±0.0205 mF1=0.9134±0.0195 | rep42 acc=0.9081
+  early_fusion   acc=0.9089±0.0228 mF1=0.9124±0.0214 | rep42 acc=0.9065
+  appearance_lr  acc=0.3941±0.0249 mF1=0.3479±0.0250 | rep42 acc=0.4036
+  KIỂM TRA TÁI LẬP: anchored rep42 = 0.9072 (bản 08/11: 0.9072) -> KHỚP
+index: 8777 đoạn, dùng 8777 đoạn có đặc trưng
+nạp đặc trưng vào RAM trong 32s
+series: thiếu 0/8777 đoạn
+
+===== uta: N=8777 physio (8777, 80) appearance (8777, 2560) (nạp 62s) =====
+  uta rep=42 fold=0 w=0.0 | physio_hgb=0.523 appearance_lr=0.410 early_fusion=0.465 anchored=0.523
+  uta rep=42 fold=1 w=0.3 | physio_hgb=0.663 appearance_lr=0.485 early_fusion=0.623 anchored=0.678
+  uta rep=42 fold=2 w=0.0 | physio_hgb=0.482 appearance_lr=0.537 early_fusion=0.473 anchored=0.482
+  uta rep=42 fold=3 w=0.0 | physio_hgb=0.612 appearance_lr=0.445 early_fusion=0.572 anchored=0.612
+  uta rep=42 fold=4 w=0.3 | physio_hgb=0.538 appearance_lr=0.482 early_fusion=0.597 anchored=0.552
+  uta rep=7 fold=0 w=0.4 | physio_hgb=0.564 appearance_lr=0.304 early_fusion=0.584 anchored=0.551
+  uta rep=7 fold=1 w=0.6 | physio_hgb=0.702 appearance_lr=0.439 early_fusion=0.705 anchored=0.473
+  uta rep=7 fold=2 w=0.0 | physio_hgb=0.516 appearance_lr=0.451 early_fusion=0.541 anchored=0.516
+  uta rep=7 fold=3 w=0.3 | physio_hgb=0.487 appearance_lr=0.427 early_fusion=0.486 anchored=0.479
+  uta rep=7 fold=4 w=0.5 | physio_hgb=0.594 appearance_lr=0.412 early_fusion=0.579 anchored=0.521
+  uta rep=2024 fold=0 w=0.0 | physio_hgb=0.537 appearance_lr=0.436 early_fusion=0.545 anchored=0.537
+  uta rep=2024 fold=1 w=0.3 | physio_hgb=0.456 appearance_lr=0.460 early_fusion=0.501 anchored=0.472
+  uta rep=2024 fold=2 w=0.1 | physio_hgb=0.613 appearance_lr=0.519 early_fusion=0.582 anchored=0.613
+  uta rep=2024 fold=3 w=0.1 | physio_hgb=0.744 appearance_lr=0.396 early_fusion=0.666 anchored=0.738
+  uta rep=2024 fold=4 w=0.0 | physio_hgb=0.581 appearance_lr=0.543 early_fusion=0.583 anchored=0.581
+--- uta: tổng hợp 3 lần lặp x 5 fold ---
+  anchored       acc=0.5533±0.0665 mF1=0.5552±0.0752 | rep42 acc=0.5643
+  physio_hgb     acc=0.5682±0.0716 mF1=0.5741±0.0797 | rep42 acc=0.5585
+  early_fusion   acc=0.5629±0.0622 mF1=0.5668±0.0660 | rep42 acc=0.5462
+  appearance_lr  acc=0.4661±0.0497 mF1=0.4497±0.0584 | rep42 acc=0.4811
+  KIỂM TRA TÁI LẬP: anchored rep42 = 0.5643 (bản 08/11: 0.5643) -> KHỚP
+[run] xong sau 200.6s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261125_224056_p0_fusion\metrics.json

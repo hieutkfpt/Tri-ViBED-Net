@@ -1,0 +1,63 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261108_194704_bcn_daisee_shallow
+DAiSEE: N=7919 phân bố=[60, 425, 4136, 3298] người=101
+
+--- split | 4lop (1 phần) phân bố=[60, 425, 4136, 3298]
+  split|4lop|logreg|argmax                       acc=0.494 mF1=0.236 balAcc=0.265 | recall: Rất thấp=0.00 Thấp=0.04 Cao=0.85 Rất cao=0.17
+  split|4lop|logreg|chinh_nguong                 acc=0.488 mF1=0.352 balAcc=0.389 | recall: Rất thấp=0.36 Thấp=0.19 Cao=0.61 Rất cao=0.39
+  split|4lop|logreg_bal|argmax                   acc=0.404 mF1=0.294 balAcc=0.406 | recall: Rất thấp=0.45 Thấp=0.36 Cao=0.41 Rất cao=0.41
+  split|4lop|logreg_bal|chinh_nguong             acc=0.490 mF1=0.359 balAcc=0.377 | recall: Rất thấp=0.27 Thấp=0.23 Cao=0.57 Rất cao=0.44
+  split|4lop|hgb|argmax                          acc=0.494 mF1=0.235 balAcc=0.262 | recall: Rất thấp=0.00 Thấp=0.02 Cao=0.82 Rất cao=0.20
+  split|4lop|hgb|chinh_nguong                    acc=0.478 mF1=0.353 balAcc=0.331 | recall: Rất thấp=0.18 Thấp=0.15 Cao=0.61 Rất cao=0.39
+  split|4lop|hgb_bal|argmax                      acc=0.455 mF1=0.239 balAcc=0.251 | recall: Rất thấp=0.00 Thấp=0.06 Cao=0.71 Rất cao=0.24
+  split|4lop|hgb_bal|chinh_nguong                acc=0.457 mF1=0.270 balAcc=0.272 | recall: Rất thấp=0.09 Thấp=0.04 Cao=0.61 Rất cao=0.35
+
+--- split | 3lop (1 phần) phân bố=[485, 4136, 3298]
+  split|3lop|logreg|argmax                       acc=0.496 mF1=0.322 balAcc=0.357 | recall: Thấp (gộp)=0.05 Cao=0.85 Rất cao=0.18
+  split|3lop|logreg|chinh_nguong                 acc=0.498 mF1=0.441 balAcc=0.446 | recall: Thấp (gộp)=0.33 Cao=0.62 Rất cao=0.39
+  split|3lop|logreg_bal|argmax                   acc=0.445 mF1=0.400 balAcc=0.470 | recall: Thấp (gộp)=0.53 Cao=0.45 Rất cao=0.43
+  split|3lop|logreg_bal|chinh_nguong             acc=0.505 mF1=0.418 balAcc=0.437 | recall: Thấp (gộp)=0.30 Cao=0.81 Rất cao=0.21
+  split|3lop|hgb|argmax                          acc=0.479 mF1=0.310 balAcc=0.342 | recall: Thấp (gộp)=0.03 Cao=0.81 Rất cao=0.19
+  split|3lop|hgb|chinh_nguong                    acc=0.464 mF1=0.349 balAcc=0.376 | recall: Thấp (gộp)=0.19 Cao=0.76 Rất cao=0.18
+  split|3lop|hgb_bal|argmax                      acc=0.481 mF1=0.368 balAcc=0.373 | recall: Thấp (gộp)=0.12 Cao=0.72 Rất cao=0.27
+  split|3lop|hgb_bal|chinh_nguong                acc=0.441 mF1=0.371 balAcc=0.393 | recall: Thấp (gộp)=0.28 Cao=0.52 Rất cao=0.38
+
+--- split | 2lop (1 phần) phân bố=[485, 7434]
+  split|2lop|logreg|argmax                       acc=0.927 mF1=0.495 balAcc=0.503 AUC=0.690 | recall: Không tập trung=0.02 Tập trung=0.99
+  split|2lop|logreg|chinh_nguong                 acc=0.928 mF1=0.644 balAcc=0.620 AUC=0.690 | recall: Không tập trung=0.27 Tập trung=0.97
+  split|2lop|logreg_bal|argmax                   acc=0.744 mF1=0.542 balAcc=0.681 AUC=0.707 | recall: Không tập trung=0.61 Tập trung=0.75
+  split|2lop|logreg_bal|chinh_nguong             acc=0.905 mF1=0.655 balAcc=0.673 AUC=0.707 | recall: Không tập trung=0.41 Tập trung=0.94
+  split|2lop|hgb|argmax                          acc=0.934 mF1=0.512 balAcc=0.515 AUC=0.657 | recall: Không tập trung=0.03 Tập trung=1.00
+  split|2lop|hgb|chinh_nguong                    acc=0.898 mF1=0.577 balAcc=0.575 AUC=0.657 | recall: Không tập trung=0.20 Tập trung=0.95
+  split|2lop|hgb_bal|argmax                      acc=0.917 mF1=0.561 balAcc=0.549 AUC=0.616 | recall: Không tập trung=0.12 Tập trung=0.97
+  split|2lop|hgb_bal|chinh_nguong                acc=0.843 mF1=0.552 balAcc=0.582 AUC=0.616 | recall: Không tập trung=0.28 Tập trung=0.88
+
+--- cv7 | 4lop (7 phần) phân bố=[60, 425, 4136, 3298]
+  cv7|4lop|logreg|argmax                         acc=0.535 mF1=0.301 balAcc=0.297 | recall: Rất thấp=0.05 Thấp=0.04 Cao=0.71 Rất cao=0.39
+  cv7|4lop|logreg|chinh_nguong                   acc=0.505 mF1=0.328 balAcc=0.357 | recall: Rất thấp=0.25 Thấp=0.11 Cao=0.51 Rất cao=0.56
+  cv7|4lop|logreg_bal|argmax                     acc=0.411 mF1=0.283 balAcc=0.384 | recall: Rất thấp=0.37 Thấp=0.31 Cao=0.31 Rất cao=0.55
+  cv7|4lop|logreg_bal|chinh_nguong               acc=0.498 mF1=0.322 balAcc=0.337 | recall: Rất thấp=0.13 Thấp=0.18 Cao=0.52 Rất cao=0.51
+  cv7|4lop|hgb|argmax                            acc=0.516 mF1=0.269 balAcc=0.273 | recall: Rất thấp=0.00 Thấp=0.03 Cao=0.68 Rất cao=0.39
+  cv7|4lop|hgb|chinh_nguong                      acc=0.496 mF1=0.314 balAcc=0.312 | recall: Rất thấp=0.03 Thấp=0.19 Cao=0.56 Rất cao=0.46
+  cv7|4lop|hgb_bal|argmax                        acc=0.514 mF1=0.294 balAcc=0.288 | recall: Rất thấp=0.02 Thấp=0.07 Cao=0.63 Rất cao=0.44
+  cv7|4lop|hgb_bal|chinh_nguong                  acc=0.493 mF1=0.307 balAcc=0.312 | recall: Rất thấp=0.08 Thấp=0.16 Cao=0.63 Rất cao=0.37
+
+--- cv7 | 3lop (7 phần) phân bố=[485, 4136, 3298]
+  cv7|3lop|logreg|argmax                         acc=0.535 mF1=0.392 balAcc=0.388 | recall: Thấp (gộp)=0.07 Cao=0.71 Rất cao=0.38
+  cv7|3lop|logreg|chinh_nguong                   acc=0.505 mF1=0.421 balAcc=0.426 | recall: Thấp (gộp)=0.24 Cao=0.53 Rất cao=0.52
+  cv7|3lop|logreg_bal|argmax                     acc=0.440 mF1=0.386 balAcc=0.456 | recall: Thấp (gộp)=0.47 Cao=0.34 Rất cao=0.56
+  cv7|3lop|logreg_bal|chinh_nguong               acc=0.505 mF1=0.429 balAcc=0.439 | recall: Thấp (gộp)=0.27 Cao=0.50 Rất cao=0.54
+  cv7|3lop|hgb|argmax                            acc=0.526 mF1=0.381 balAcc=0.380 | recall: Thấp (gộp)=0.06 Cao=0.69 Rất cao=0.40
+  cv7|3lop|hgb|chinh_nguong                      acc=0.504 mF1=0.419 balAcc=0.427 | recall: Thấp (gộp)=0.26 Cao=0.58 Rất cao=0.45
+  cv7|3lop|hgb_bal|argmax                        acc=0.509 mF1=0.398 balAcc=0.389 | recall: Thấp (gộp)=0.12 Cao=0.60 Rất cao=0.45
+  cv7|3lop|hgb_bal|chinh_nguong                  acc=0.500 mF1=0.403 balAcc=0.398 | recall: Thấp (gộp)=0.16 Cao=0.57 Rất cao=0.47
+
+--- cv7 | 2lop (7 phần) phân bố=[485, 7434]
+  cv7|2lop|logreg|argmax                         acc=0.936 mF1=0.529 balAcc=0.523 AUC=0.672 | recall: Không tập trung=0.05 Tập trung=0.99
+  cv7|2lop|logreg|chinh_nguong                   acc=0.897 mF1=0.591 balAcc=0.599 AUC=0.672 | recall: Không tập trung=0.26 Tập trung=0.94
+  cv7|2lop|logreg_bal|argmax                     acc=0.751 mF1=0.527 balAcc=0.639 AUC=0.687 | recall: Không tập trung=0.51 Tập trung=0.77
+  cv7|2lop|logreg_bal|chinh_nguong               acc=0.881 mF1=0.584 balAcc=0.607 AUC=0.687 | recall: Không tập trung=0.29 Tập trung=0.92
+  cv7|2lop|hgb|argmax                            acc=0.936 mF1=0.510 balAcc=0.512 AUC=0.685 | recall: Không tập trung=0.03 Tập trung=1.00
+  cv7|2lop|hgb|chinh_nguong                      acc=0.899 mF1=0.585 balAcc=0.590 AUC=0.685 | recall: Không tập trung=0.24 Tập trung=0.94
+  cv7|2lop|hgb_bal|argmax                        acc=0.919 mF1=0.564 balAcc=0.553 AUC=0.683 | recall: Không tập trung=0.14 Tập trung=0.97
+  cv7|2lop|hgb_bal|chinh_nguong                  acc=0.892 mF1=0.575 balAcc=0.583 AUC=0.683 | recall: Không tập trung=0.23 Tập trung=0.93
+[run] xong sau 58.2s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261108_194704_bcn_daisee_shallow\metrics.json

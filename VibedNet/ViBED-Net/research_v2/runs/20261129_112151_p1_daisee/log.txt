@@ -1,0 +1,21 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261129_112151_p1_daisee
+  seed=42 w=1.0 anchored acc=0.5381 mF1=0.2899 | physio acc=0.4938 | DaiseeNet acc=0.5381
+  seed=7 w=1.0 anchored acc=0.5381 mF1=0.2899 | physio acc=0.4938 | DaiseeNet acc=0.5381
+  seed=2024 w=1.0 anchored acc=0.5381 mF1=0.2899 | physio acc=0.4938 | DaiseeNet acc=0.5381
+  majority   {"acc": 0.4876543209876543, "macro_f1": 0.16390041493775934, "balanced_acc": 0.25}
+  daiseenet  {"acc": 0.5380658436213992, "macro_f1": 0.2899250903639769, "balanced_acc": 0.296141649029235}
+  physio     {"acc": {"mean": 0.49382716049382713, "std": 0.0, "n": 3}, "macro_f1": {"mean": 0.23534600437661415, "std": 0.0, "n": 3}, "balanced_acc": {"mean": 0.26163185406368994, "std": 0.0, "n": 3}}
+  anchored   {"acc": {"mean": 0.5380658436213992, "std": 0.0, "n": 3}, "macro_f1": {"mean": 0.2899250903639769, "std": 0.0, "n": 3}, "balanced_acc": {"mean": 0.296141649029235, "std": 0.0, "n": 3}}
+  boot anchored                     {'acc': [0.46630938316129833, 0.6111168384879725], 'macro_f1': [0.22972527559697656, 0.3344302489166338]}
+  boot physio                       {'acc': [0.42621351640831867, 0.5641032064128256], 'macro_f1': [0.20421591628033126, 0.26501158195404406]}
+  boot daiseenet                    {'acc': [0.46630938316129833, 0.6111168384879725], 'macro_f1': [0.22972527559697656, 0.3344302489166338]}
+  boot majority                     {'acc': [0.40806340753790304, 0.5694939362708418], 'macro_f1': [0.14490235453333514, 0.18142597462871285]}
+  boot anchored-daiseenet|acc       {'ci': [0.0, 0.0], 'p_le0': 1.0}
+  boot anchored-daiseenet|macro_f1  {'ci': [0.0, 0.0], 'p_le0': 1.0}
+  boot anchored-physio|acc          {'ci': [-0.03500368480725616, 0.14369946757773872], 'p_le0': 0.188}
+  boot anchored-physio|macro_f1     {'ci': [-0.011401098586425847, 0.10997555062131471], 'p_le0': 0.0755}
+  boot daiseenet-physio|acc         {'ci': [-0.03500368480725616, 0.14369946757773872], 'p_le0': 0.188}
+  boot daiseenet-physio|macro_f1    {'ci': [-0.011401098586425847, 0.10997555062131471], 'p_le0': 0.0755}
+  boot anchored-majority|acc        {'ci': [-0.02919724178024672, 0.16263878608438195], 'p_le0': 0.1905}
+  boot anchored-majority|macro_f1   {'ci': [0.05956757743970495, 0.17859078550974042], 'p_le0': 0.0}
+[run] xong sau 28.4s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261129_112151_p1_daisee\metrics.json

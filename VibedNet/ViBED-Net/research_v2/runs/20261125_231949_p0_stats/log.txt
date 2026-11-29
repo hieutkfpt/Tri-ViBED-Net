@@ -1,0 +1,18 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261125_231949_p0_stats
+fusion: <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261125_224056_p0_fusion
+gated : <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261125_224439_p0_gated
+  yawdd: anchored - physio_hgb             = -0.0013 | Wilcoxon p=0.0858 | NB t-test p=0.4941 (n=15)
+  yawdd: anchored - early_fusion           = -0.0002 | Wilcoxon p=0.8469 | NB t-test p=0.9496 (n=15)
+  yawdd: anchored - appearance_lr          = +0.5642 | Wilcoxon p=0.0001 | NB t-test p=0.0000 (n=15)
+  yawdd: anchored - gated_E_quad_gated_feature = +0.0168 | Wilcoxon p=0.0009 | NB t-test p=0.0667 (n=15)
+  yawdd: anchored - gated_I_quad_gated_logit = +0.0308 | Wilcoxon p=0.0001 | NB t-test p=0.0053 (n=15)
+  yawdd: Friedman p=1.58e-11, CD=1.95, hạng: physio_hgb=1.93, early_fusion=2.13, anchored=2.33, gated_E_quad_gated_feature=3.80, gated_I_quad_gated_logit=4.80, appearance_lr=6.00
+  uta: anchored - physio_hgb             = -0.0189 | Wilcoxon p=0.5940 | NB t-test p=0.5953 (n=15)
+  uta: anchored - early_fusion           = -0.0116 | Wilcoxon p=0.8904 | NB t-test p=0.7811 (n=15)
+  uta: anchored - appearance_lr          = +0.1055 | Wilcoxon p=0.0006 | NB t-test p=0.0790 (n=15)
+  uta: anchored - gated_E_quad_gated_feature = +0.1036 | Wilcoxon p=0.0009 | NB t-test p=0.0627 (n=15)
+  uta: anchored - gated_I_quad_gated_logit = +0.1171 | Wilcoxon p=0.0001 | NB t-test p=0.0350 (n=15)
+  uta: Friedman p=2.20e-08, CD=1.95, hạng: physio_hgb=2.13, early_fusion=2.13, anchored=2.33, appearance_lr=4.73, gated_I_quad_gated_logit=4.80, gated_E_quad_gated_feature=4.87
+
+QUY TẮC CHỌN: có 2 bộ ['uta', 'yawdd']; anchored không thua ở 2/2 (cần 2); kém có ý nghĩa ở [] -> CHỌN: anchored (thiếu ['daisee'])
+[run] xong sau 18.2s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261125_231949_p0_stats\metrics.json

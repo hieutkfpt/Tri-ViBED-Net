@@ -1,0 +1,16 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261125_223844_p0_identity
+
+YawDD: đoán người từ từng luồng (train: 2 điều kiện, test: điều kiện còn lại)
+    physio_stats80         nhận đúng người 0.394 (ngẫu nhiên 0.011; theo trạng thái [0.371, 0.478, 0.332])
+    full_frame_mean        nhận đúng người 0.926 (ngẫu nhiên 0.011; theo trạng thái [0.89, 0.944, 0.943])
+    face_mean              nhận đúng người 0.879 (ngẫu nhiên 0.011; theo trạng thái [0.834, 0.905, 0.899])
+index: 8777 đoạn, dùng 8777 đoạn có đặc trưng
+nạp đặc trưng vào RAM trong 40s
+series: thiếu 0/8777 đoạn
+
+UTA-RLDD: đoán người từ từng luồng (train: 2 trạng thái, test: trạng thái còn lại)
+    physio_stats80         nhận đúng người 0.414 (ngẫu nhiên 0.021; theo trạng thái [0.439, 0.423, 0.381])
+    physio_stats80_calibrated nhận đúng người 0.279 (ngẫu nhiên 0.021; theo trạng thái [0.085, 0.351, 0.4])
+    full_frame_mean        nhận đúng người 0.213 (ngẫu nhiên 0.021; theo trạng thái [0.177, 0.257, 0.205])
+    face_mean              nhận đúng người 0.299 (ngẫu nhiên 0.021; theo trạng thái [0.292, 0.333, 0.273])
+[run] xong sau 119.7s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261125_223844_p0_identity\metrics.json

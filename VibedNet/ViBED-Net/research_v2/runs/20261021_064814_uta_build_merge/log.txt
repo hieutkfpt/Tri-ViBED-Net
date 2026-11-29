@@ -1,0 +1,5 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261021_064814_uta_build_merge
+
+===== merge =====
+index.csv: 8777 đoạn, feat_ok=8777, đổi nhãn=2156 {'0->1': 420, '1->0': 1069, '2->0': 663, '0->2': 4}
+[run] xong sau 1.2s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261021_064814_uta_build_merge\metrics.json

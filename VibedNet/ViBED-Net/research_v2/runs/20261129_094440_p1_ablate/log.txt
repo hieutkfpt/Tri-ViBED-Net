@@ -1,0 +1,70 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261129_094440_p1_ablate
+
+===== ablate yawdd: N=2773 (nạp 26s) =====
+  yawdd rep=42 fold=0 | A:full=0.931 A:no_deriv=0.903 A:no_iris=0.926 A:no_ear=0.936 A:no_mar=0.544 A:no_pitch=0.925 A:app_full_only=0.939 A:app_face_only=0.934
+  yawdd rep=42 fold=1 | A:full=0.919 A:no_deriv=0.901 A:no_iris=0.912 A:no_ear=0.917 A:no_mar=0.571 A:no_pitch=0.916 A:app_full_only=0.912 A:app_face_only=0.912
+  yawdd rep=42 fold=2 | A:full=0.935 A:no_deriv=0.907 A:no_iris=0.933 A:no_ear=0.916 A:no_mar=0.597 A:no_pitch=0.928 A:app_full_only=0.937 A:app_face_only=0.937
+  yawdd rep=42 fold=3 | A:full=0.887 A:no_deriv=0.876 A:no_iris=0.900 A:no_ear=0.899 A:no_mar=0.532 A:no_pitch=0.889 A:app_full_only=0.887 A:app_face_only=0.887
+  yawdd rep=42 fold=4 | A:full=0.889 A:no_deriv=0.858 A:no_iris=0.888 A:no_ear=0.879 A:no_mar=0.578 A:no_pitch=0.882 A:app_full_only=0.889 A:app_face_only=0.889
+  yawdd rep=7 fold=0 | A:full=0.926 A:no_deriv=0.930 A:no_iris=0.932 A:no_ear=0.939 A:no_mar=0.588 A:no_pitch=0.934 A:app_full_only=0.926 A:app_face_only=0.926
+  yawdd rep=7 fold=1 | A:full=0.923 A:no_deriv=0.903 A:no_iris=0.916 A:no_ear=0.919 A:no_mar=0.556 A:no_pitch=0.918 A:app_full_only=0.923 A:app_face_only=0.923
+  yawdd rep=7 fold=2 | A:full=0.909 A:no_deriv=0.892 A:no_iris=0.917 A:no_ear=0.914 A:no_mar=0.572 A:no_pitch=0.918 A:app_full_only=0.912 A:app_face_only=0.914
+  yawdd rep=7 fold=3 | A:full=0.905 A:no_deriv=0.886 A:no_iris=0.890 A:no_ear=0.899 A:no_mar=0.578 A:no_pitch=0.902 A:app_full_only=0.907 A:app_face_only=0.907
+  yawdd rep=7 fold=4 | A:full=0.895 A:no_deriv=0.848 A:no_iris=0.893 A:no_ear=0.892 A:no_mar=0.598 A:no_pitch=0.902 A:app_full_only=0.900 A:app_face_only=0.897
+  yawdd rep=2024 fold=0 | A:full=0.868 A:no_deriv=0.849 A:no_iris=0.874 A:no_ear=0.847 A:no_mar=0.609 A:no_pitch=0.870 A:app_full_only=0.870 A:app_face_only=0.871
+  yawdd rep=2024 fold=1 | A:full=0.932 A:no_deriv=0.897 A:no_iris=0.933 A:no_ear=0.911 A:no_mar=0.598 A:no_pitch=0.927 A:app_full_only=0.935 A:app_face_only=0.931
+  yawdd rep=2024 fold=2 | A:full=0.908 A:no_deriv=0.892 A:no_iris=0.914 A:no_ear=0.910 A:no_mar=0.603 A:no_pitch=0.908 A:app_full_only=0.908 A:app_face_only=0.908
+  yawdd rep=2024 fold=3 | A:full=0.919 A:no_deriv=0.882 A:no_iris=0.928 A:no_ear=0.919 A:no_mar=0.548 A:no_pitch=0.918 A:app_full_only=0.919 A:app_face_only=0.922
+  yawdd rep=2024 fold=4 | A:full=0.936 A:no_deriv=0.915 A:no_iris=0.944 A:no_ear=0.932 A:no_mar=0.601 A:no_pitch=0.942 A:app_full_only=0.935 A:app_face_only=0.934
+--- yawdd: macro-F1 mức đoạn (3 x 5), so với bản đầy đủ ---
+  anchored_full                0.9122±0.0195  Δ=+0.0000 p=None
+  anchored_no_deriv            0.8892±0.0227  Δ=-0.0229 p=0.0001220703125
+  anchored_no_iris             0.9133±0.0196  Δ=+0.0012 p=0.48870849609375
+  anchored_no_ear              0.9085±0.0227  Δ=-0.0036 p=0.33026123046875
+  anchored_no_mar              0.5782±0.0234  Δ=-0.3340 p=6.103515625e-05
+  anchored_no_pitch            0.9120±0.0192  Δ=-0.0002 p=0.93408203125
+  anchored_app_full_only       0.9132±0.0197  Δ=+0.0010 p=0.10974463874701328
+  anchored_app_face_only       0.9127±0.0191  Δ=+0.0006 p=0.1688069535565081
+  physio_full                  0.9134±0.0195  Δ=+0.0013 p=0.08583095844428565
+  physio_no_deriv              0.8900±0.0228  Δ=-0.0222 p=0.0001220703125
+  physio_no_iris               0.9137±0.0199  Δ=+0.0016 p=0.389404296875
+  physio_no_ear                0.9081±0.0224  Δ=-0.0040 p=0.1876220703125
+  physio_no_mar                0.5827±0.0220  Δ=-0.3295 p=6.103515625e-05
+  physio_no_pitch              0.9111±0.0190  Δ=-0.0010 p=0.5614013671875
+index: 8777 đoạn, dùng 8777 đoạn có đặc trưng
+nạp đặc trưng vào RAM trong 63s
+series: thiếu 0/8777 đoạn
+
+===== ablate uta: N=8777 (nạp 121s) =====
+  uta rep=42 fold=0 | A:full=0.523 A:no_deriv=0.541 A:no_iris=0.583 A:no_ear=0.457 A:no_mar=0.519 A:no_pitch=0.558 A:app_full_only=0.523 A:app_face_only=0.529 A:no_calib=0.318
+  uta rep=42 fold=1 | A:full=0.678 A:no_deriv=0.640 A:no_iris=0.526 A:no_ear=0.650 A:no_mar=0.636 A:no_pitch=0.646 A:app_full_only=0.663 A:app_face_only=0.684 A:no_calib=0.369
+  uta rep=42 fold=2 | A:full=0.482 A:no_deriv=0.481 A:no_iris=0.565 A:no_ear=0.502 A:no_mar=0.486 A:no_pitch=0.495 A:app_full_only=0.393 A:app_face_only=0.491 A:no_calib=0.350
+  uta rep=42 fold=3 | A:full=0.612 A:no_deriv=0.592 A:no_iris=0.572 A:no_ear=0.550 A:no_mar=0.584 A:no_pitch=0.631 A:app_full_only=0.614 A:app_face_only=0.612 A:no_calib=0.390
+  uta rep=42 fold=4 | A:full=0.552 A:no_deriv=0.573 A:no_iris=0.508 A:no_ear=0.543 A:no_mar=0.516 A:no_pitch=0.523 A:app_full_only=0.548 A:app_face_only=0.545 A:no_calib=0.384
+  uta rep=7 fold=0 | A:full=0.551 A:no_deriv=0.556 A:no_iris=0.411 A:no_ear=0.493 A:no_mar=0.544 A:no_pitch=0.555 A:app_full_only=0.537 A:app_face_only=0.571 A:no_calib=0.345
+  uta rep=7 fold=1 | A:full=0.473 A:no_deriv=0.478 A:no_iris=0.485 A:no_ear=0.449 A:no_mar=0.465 A:no_pitch=0.473 A:app_full_only=0.537 A:app_face_only=0.674 A:no_calib=0.350
+  uta rep=7 fold=2 | A:full=0.516 A:no_deriv=0.485 A:no_iris=0.439 A:no_ear=0.454 A:no_mar=0.508 A:no_pitch=0.495 A:app_full_only=0.516 A:app_face_only=0.516 A:no_calib=0.326
+  uta rep=7 fold=3 | A:full=0.479 A:no_deriv=0.456 A:no_iris=0.487 A:no_ear=0.473 A:no_mar=0.464 A:no_pitch=0.494 A:app_full_only=0.490 A:app_face_only=0.487 A:no_calib=0.287
+  uta rep=7 fold=4 | A:full=0.521 A:no_deriv=0.544 A:no_iris=0.420 A:no_ear=0.499 A:no_mar=0.470 A:no_pitch=0.543 A:app_full_only=0.605 A:app_face_only=0.533 A:no_calib=0.427
+  uta rep=2024 fold=0 | A:full=0.537 A:no_deriv=0.517 A:no_iris=0.443 A:no_ear=0.540 A:no_mar=0.509 A:no_pitch=0.517 A:app_full_only=0.537 A:app_face_only=0.568 A:no_calib=0.261
+  uta rep=2024 fold=1 | A:full=0.472 A:no_deriv=0.442 A:no_iris=0.543 A:no_ear=0.392 A:no_mar=0.457 A:no_pitch=0.471 A:app_full_only=0.456 A:app_face_only=0.462 A:no_calib=0.289
+  uta rep=2024 fold=2 | A:full=0.613 A:no_deriv=0.607 A:no_iris=0.543 A:no_ear=0.628 A:no_mar=0.601 A:no_pitch=0.604 A:app_full_only=0.609 A:app_face_only=0.623 A:no_calib=0.338
+  uta rep=2024 fold=3 | A:full=0.738 A:no_deriv=0.742 A:no_iris=0.585 A:no_ear=0.713 A:no_mar=0.719 A:no_pitch=0.743 A:app_full_only=0.720 A:app_face_only=0.729 A:no_calib=0.407
+  uta rep=2024 fold=4 | A:full=0.581 A:no_deriv=0.566 A:no_iris=0.483 A:no_ear=0.558 A:no_mar=0.551 A:no_pitch=0.564 A:app_full_only=0.581 A:app_face_only=0.570 A:no_calib=0.401
+--- uta: macro-F1 mức đoạn (3 x 5), so với bản đầy đủ ---
+  anchored_full                0.5552±0.0752  Δ=+0.0000 p=None
+  anchored_no_deriv            0.5478±0.0761  Δ=-0.0074 p=0.1688232421875
+  anchored_no_iris             0.5063±0.0573  Δ=-0.0490 p=0.041259765625
+  anchored_no_ear              0.5267±0.0823  Δ=-0.0285 p=0.00262451171875
+  anchored_no_mar              0.5352±0.0712  Δ=-0.0200 p=0.0001220703125
+  anchored_no_pitch            0.5542±0.0727  Δ=-0.0011 p=0.93408203125
+  anchored_app_full_only       0.5553±0.0784  Δ=+0.0000 p=0.4235963177660037
+  anchored_app_face_only       0.5729±0.0753  Δ=+0.0177 p=0.17295491798842066
+  physio_full                  0.5741±0.0797  Δ=+0.0189 p=0.5939546753269146
+  physio_no_deriv              0.5658±0.0835  Δ=+0.0105 p=0.5614013671875
+  physio_no_iris               0.5269±0.0465  Δ=-0.0283 p=0.1688232421875
+  physio_no_ear                0.5369±0.0844  Δ=-0.0183 p=0.05535888671875
+  physio_no_mar                0.5598±0.0781  Δ=+0.0046 p=0.0946044921875
+  physio_no_pitch              0.5707±0.0761  Δ=+0.0155 p=0.638671875
+  anchored_no_calib            0.3493±0.0465  Δ=-0.2059 p=6.103515625e-05
+[run] xong sau 408.2s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261129_094440_p1_ablate\metrics.json

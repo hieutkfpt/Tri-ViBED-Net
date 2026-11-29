@@ -1,0 +1,20 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261020_205900_daisee_subject_shallow
+N=7919  K=4  folds=1  phân bố lớp=[60, 425, 4136, 3298]
+
+--- fold 0: train=5683 val=1264 test=972 ---
+  logreg_mar5          seed=42    acc=0.4805 macroF1=0.1654 balAcc=0.2465
+  logreg_stats80       seed=42    acc=0.4938 macroF1=0.2365 balAcc=0.2652
+  logreg_bal_stats80   seed=42    acc=0.4043 macroF1=0.2944 balAcc=0.4064
+  hgb_stats80          seed=42    acc=0.4938 macroF1=0.2353 balAcc=0.2616
+  hgb_stats80          seed=7     acc=0.4938 macroF1=0.2353 balAcc=0.2616
+  hgb_stats80          seed=2024  acc=0.4938 macroF1=0.2353 balAcc=0.2616
+  hgb_stats80          seed=1     acc=0.4938 macroF1=0.2353 balAcc=0.2616
+  hgb_stats80          seed=2     acc=0.4938 macroF1=0.2353 balAcc=0.2616
+
+=== TỔNG HỢP (mean ± std qua fold x seed) ===
+majority             acc=0.4877±0.0000 macroF1=0.1639±0.0000 balAcc=0.2500±0.0000
+logreg_mar5          acc=0.4805±0.0000 macroF1=0.1654±0.0000 balAcc=0.2465±0.0000
+logreg_stats80       acc=0.4938±0.0000 macroF1=0.2365±0.0000 balAcc=0.2652±0.0000
+logreg_bal_stats80   acc=0.4043±0.0000 macroF1=0.2944±0.0000 balAcc=0.4064±0.0000
+hgb_stats80          acc=0.4938±0.0000 macroF1=0.2353±0.0000 balAcc=0.2616±0.0000
+[run] xong sau 7.5s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261020_205900_daisee_subject_shallow\metrics.json

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Tri-ViBED-Net and FatigueMonitor: code, fold assignments and logged results"
+version: "1.0.1"
+date-released: "2026-11-29"
+license: MIT
+authors:
+  - family-names: "Tu"
+    given-names: "Khac Hieu"
+    email: "hieutk.fpt@gmail.com"
+  - family-names: "Tran"
+    given-names: "Tien Cong"
+    email: "congtt@ptit.edu.vn"
+repository-code: "https://github.com/hieutkfpt/Tri-ViBED-Net"
+preferred-citation:
+  type: article
+  title: "Tri-ViBED-Net: Physiology-Anchored Three-Stream Fusion for Subject-Independent Drowsiness, Yawning and Engagement Recognition from Facial Video"
+  authors:
+    - family-names: "Tu"
+      given-names: "Khac Hieu"
+    - family-names: "Tran"
+      given-names: "Tien Cong"
+  journal: "Applied Intelligence"
+  year: 2026
+  notes: "Submitted"

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Datasets and derived data (never commit; see DATASETS.md)
+VibedNet/DaiSEE/
+VibedNet/ViBED-Net/dataset_*/
+VibedNet/ViBED-Net/uta_v2/
+VibedNet/ViBED-Net/uta_v2_smoke/
+VibedNet/ViBED-Net/yawndd_features/
+VibedNet/ViBED-Net/daisee_features_cleaned/
+VibedNet/ViBED-Net/daisee_frames/
+VibedNet/ViBED-Net/daisee_models/
+VibedNet/ViBED-Net/research_v2/robust_work/*
+!VibedNet/ViBED-Net/research_v2/robust_work/report/
+VibedNet/ViBED-Net/research_v2/robust_work_SMOKE/
+VibedNet/ViBED-Net/research_v2/_stages_paper/
+*.npy
+*.pkl
+*.dat
+
+# FatigueMonitor: local database, logs, personal baselines, credentials
+FatigueMonitor/data/
+FatigueMonitor/logs/
+FatigueMonitor/profiles/
+FatigueMonitor/pass.txt
+*.db
+*.db-wal
+*.db-shm
+*.onnx

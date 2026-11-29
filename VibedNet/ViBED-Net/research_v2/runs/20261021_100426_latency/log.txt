@@ -1,0 +1,22 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261021_100426_latency
+<PROJECT_ROOT>\.venv\lib\site-packages\torch\nn\modules\transformer.py:379: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True
+  warnings.warn(
+cpu_threads                      10
+frame_source                     <PROJECT_ROOT>\VibedNet\ViBED-Net\dataset_uta\Validation\0\sub_41_chunk_0.mp4
+mediapipe_facemesh_cpu           {'p50_ms': 2.7628999669104815, 'p95_ms': 3.1398449849803, 'mean_ms': 2.8177995001897216, 'n': 200}
+stats80_numpy                    {'p50_ms': 0.12005001190118492, 'p95_ms': 0.12381001142784953, 'mean_ms': 0.12174100003903732, 'n': 200}
+efficientnet_v2_l_params         117234272
+backbone_1img_cpu                {'p50_ms': 465.3219500032719, 'p95_ms': 485.5135400168365, 'mean_ms': 469.6128499985207, 'n': 30}
+backbone_2img_cpu                {'p50_ms': 1032.024049985921, 'p95_ms': 1048.582890004036, 'mean_ms': 1033.1863366649486, 'n': 30}
+tri_lstm_params                  382211
+tri_lstm_cpu                     {'p50_ms': 4.598699975758791, 'p95_ms': 4.805825013318099, 'mean_ms': 4.626278000650927, 'n': 50}
+physio_lstm_params               23299
+physio_lstm_cpu                  {'p50_ms': 1.5139500319492072, 'p95_ms': 1.6691049822838977, 'mean_ms': 1.5089539997279644, 'n': 50}
+tri_transformer_params           2387459
+tri_transformer_cpu              {'p50_ms': 2.2107499826233834, 'p95_ms': 2.6580199890304352, 'mean_ms': 2.278301997575909, 'n': 50}
+backbone_1img_cuda               {'p50_ms': 21.178450027946383, 'p95_ms': 30.069950042525303, 'mean_ms': 23.307642501895316, 'n': 200}
+backbone_2img_cuda               {'p50_ms': 38.875199999893084, 'p95_ms': 39.637654955731705, 'mean_ms': 38.95422599918675, 'n': 200}
+tri_lstm_cuda                    {'p50_ms': 0.713149958755821, 'p95_ms': 0.8414999902015545, 'mean_ms': 0.7303004994173534, 'n': 200}
+physio_lstm_cuda                 {'p50_ms': 0.2229000092484057, 'p95_ms': 0.26609998894855375, 'mean_ms': 0.2312660007737577, 'n': 200}
+tri_transformer_cuda             {'p50_ms': 0.8090500195976347, 'p95_ms': 1.1067299870774148, 'mean_ms': 0.9071744998800568, 'n': 200}
+[run] xong sau 76.5s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261021_100426_latency\metrics.json

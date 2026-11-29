@@ -1,0 +1,46 @@
+{
+  "rule": {
+    "written": "2026-11-23, trước khi chạy E10/E11",
+    "candidates": {
+      "anchored": "Tri-ViBED-Net, hợp nhất neo sinh lý: p = (1-w) p_sinh_lý + w p_hình_ảnh, w chọn trên tập kiểm định theo người",
+      "symmetric": "mạng 4 đường có cổng đặc trưng + modality dropout (E_quad_gated_feature)"
+    },
+    "metric": "macro_f1 (mức đoạn), trung bình qua các cặp (cách chia x fold)",
+    "test": "Wilcoxon có cặp, hai phía, alpha = 0.05 (kèm t-test hiệu chỉnh Nadeau-Bengio để tham khảo)",
+    "choose_anchored_if": [
+      "macro-F1 trung bình của anchored >= symmetric trên ít nhất 2/3 bộ dữ liệu có kết quả",
+      "VÀ không có bộ nào mà anchored kém hơn có ý nghĩa (p < 0.05)"
+    ],
+    "otherwise": "chọn symmetric",
+    "report_both": true,
+    "datasets": [
+      "yawdd",
+      "uta",
+      "daisee"
+    ],
+    "note": "DAiSEE vào quy tắc khi E11 có kết quả; trước đó quy tắc áp trên các bộ đã có và ghi rõ."
+  },
+  "per_dataset": {
+    "yawdd": {
+      "anchored_mean": 0.9121550856915842,
+      "symmetric_mean": 0.8953923937772396,
+      "p": 0.0008544921875
+    },
+    "uta": {
+      "anchored_mean": 0.5552266574553409,
+      "symmetric_mean": 0.4516365934018726,
+      "p": 0.0008544921875
+    }
+  },
+  "datasets_available": [
+    "uta",
+    "yawdd"
+  ],
+  "datasets_missing": [
+    "daisee"
+  ],
+  "anchored_not_worse_count": 2,
+  "required": 2,
+  "significantly_worse_on": [],
+  "choice": "anchored"
+}

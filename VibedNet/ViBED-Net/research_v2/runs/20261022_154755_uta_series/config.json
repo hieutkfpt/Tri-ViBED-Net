@@ -1,0 +1,31 @@
+{
+  "name": "uta_series",
+  "started": "20261022_154755",
+  "config": {
+    "workers": 6,
+    "smoke": false
+  },
+  "env": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "hostname": "<HOST>",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060"
+  },
+  "git": {
+    "commit": "b2e95dc2d4c326bbd89bf3f11eae8b0a0e765439",
+    "dirty": true
+  },
+  "scripts": {
+    "uta_series.py": "b7cfa311912e5a9d037c9aa3b535a40cffe8fa6f6498c616a0b529bd9e656f1a",
+    "rv2_common.py": "c9ab65c5b5a8b71676394b5a01a70e7c86a7f26b45f4a5622177242bb759e3f4"
+  },
+  "argv": [
+    "uta_series.py",
+    "--workers",
+    "6"
+  ]
+}

@@ -1,0 +1,2157 @@
+{
+  "rows": [
+    {
+      "rep": 42,
+      "fold": 0,
+      "w": {
+        "anchored_full": 0.3,
+        "anchored_no_deriv": 0.4,
+        "anchored_no_iris": 0.0,
+        "anchored_no_ear": 0.0,
+        "anchored_no_mar": 0.0,
+        "anchored_no_pitch": 0.3,
+        "anchored_app_full_only": 0.0,
+        "anchored_app_face_only": 0.2
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.9233870967741935,
+          "macro_f1": 0.9305685149424562,
+          "balanced_acc": 0.9240227625533376
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.9012096774193549,
+          "macro_f1": 0.9031889623402618,
+          "balanced_acc": 0.8892275709282099
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9213709677419355,
+          "macro_f1": 0.9255633794027206,
+          "balanced_acc": 0.918909378827237
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.9294354838709677,
+          "macro_f1": 0.9356898669009693,
+          "balanced_acc": 0.9322622920128244
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.5826612903225806,
+          "macro_f1": 0.5436685306656862,
+          "balanced_acc": 0.5472373686550748
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.9213709677419355,
+          "macro_f1": 0.9253790960284235,
+          "balanced_acc": 0.9177548696106652
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.9314516129032258,
+          "macro_f1": 0.9385039369089454,
+          "balanced_acc": 0.9336118196781417
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9274193548387096,
+          "macro_f1": 0.9339117866578208,
+          "balanced_acc": 0.9272990724922577
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9314516129032258,
+          "macro_f1": 0.9385039369089454,
+          "balanced_acc": 0.9336118196781417
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.905241935483871,
+          "macro_f1": 0.9066728314061279,
+          "balanced_acc": 0.8949630635058076
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.9213709677419355,
+          "macro_f1": 0.9255633794027206,
+          "balanced_acc": 0.918909378827237
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.9294354838709677,
+          "macro_f1": 0.9356898669009693,
+          "balanced_acc": 0.9322622920128244
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.5826612903225806,
+          "macro_f1": 0.5436685306656862,
+          "balanced_acc": 0.5472373686550748
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.9213709677419355,
+          "macro_f1": 0.9253790960284235,
+          "balanced_acc": 0.9177548696106652
+        }
+      }
+    },
+    {
+      "rep": 42,
+      "fold": 1,
+      "w": {
+        "anchored_full": 0.3,
+        "anchored_no_deriv": 0.3,
+        "anchored_no_iris": 0.3,
+        "anchored_no_ear": 0.4,
+        "anchored_no_mar": 0.3,
+        "anchored_no_pitch": 0.0,
+        "anchored_app_full_only": 0.0,
+        "anchored_app_face_only": 0.1
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.9114139693356048,
+          "macro_f1": 0.9187903466652864,
+          "balanced_acc": 0.9199552475015805
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8943781942078365,
+          "macro_f1": 0.9009887608479158,
+          "balanced_acc": 0.9046851698839661
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9028960817717206,
+          "macro_f1": 0.9118029999909708,
+          "balanced_acc": 0.9103348873980903
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.9114139693356048,
+          "macro_f1": 0.917017077307351,
+          "balanced_acc": 0.9133274253185547
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6098807495741057,
+          "macro_f1": 0.5713759812225284,
+          "balanced_acc": 0.5610753157719736
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.9080068143100511,
+          "macro_f1": 0.9160094626145249,
+          "balanced_acc": 0.9176953604959307
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.9063032367972743,
+          "macro_f1": 0.9121508414487645,
+          "balanced_acc": 0.9106094531090573
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9063032367972743,
+          "macro_f1": 0.9121508414487645,
+          "balanced_acc": 0.9106094531090573
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9063032367972743,
+          "macro_f1": 0.9121508414487645,
+          "balanced_acc": 0.9106094531090573
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.8875638841567292,
+          "macro_f1": 0.8928864099186137,
+          "balanced_acc": 0.8942094319886178
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.9028960817717206,
+          "macro_f1": 0.9118282497556084,
+          "balanced_acc": 0.9123202086927732
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.9063032367972743,
+          "macro_f1": 0.911990751019025,
+          "balanced_acc": 0.9079522735153973
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.626916524701874,
+          "macro_f1": 0.5965930283314653,
+          "balanced_acc": 0.5869741117642274
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.9080068143100511,
+          "macro_f1": 0.9160094626145249,
+          "balanced_acc": 0.9176953604959307
+        }
+      }
+    },
+    {
+      "rep": 42,
+      "fold": 2,
+      "w": {
+        "anchored_full": 0.2,
+        "anchored_no_deriv": 0.1,
+        "anchored_no_iris": 0.1,
+        "anchored_no_ear": 0.0,
+        "anchored_no_mar": 0.0,
+        "anchored_no_pitch": 0.3,
+        "anchored_app_full_only": 0.0,
+        "anchored_app_face_only": 0.0
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.9318936877076412,
+          "macro_f1": 0.9351662365124501,
+          "balanced_acc": 0.9339965784971707
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.9053156146179402,
+          "macro_f1": 0.9072984998398382,
+          "balanced_acc": 0.9094551914725622
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9269102990033222,
+          "macro_f1": 0.93306981832372,
+          "balanced_acc": 0.9333710575952976
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.9102990033222591,
+          "macro_f1": 0.9156426392067125,
+          "balanced_acc": 0.9138417335614335
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6146179401993356,
+          "macro_f1": 0.5971586625255111,
+          "balanced_acc": 0.582238452427951
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.925249169435216,
+          "macro_f1": 0.9284936098749482,
+          "balanced_acc": 0.9239088476553933
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.9335548172757475,
+          "macro_f1": 0.9365079365079366,
+          "balanced_acc": 0.9351151467298329
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9335548172757475,
+          "macro_f1": 0.9365079365079366,
+          "balanced_acc": 0.9351151467298329
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9335548172757475,
+          "macro_f1": 0.9365079365079366,
+          "balanced_acc": 0.9351151467298329
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.9086378737541528,
+          "macro_f1": 0.9099763908686523,
+          "balanced_acc": 0.9116923279378866
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.9235880398671097,
+          "macro_f1": 0.9304089351198757,
+          "balanced_acc": 0.9311339211299732
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.9102990033222591,
+          "macro_f1": 0.9156426392067125,
+          "balanced_acc": 0.9138417335614335
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.6146179401993356,
+          "macro_f1": 0.5971586625255111,
+          "balanced_acc": 0.582238452427951
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.920265780730897,
+          "macro_f1": 0.9226755160694072,
+          "balanced_acc": 0.9205531429574066
+        }
+      }
+    },
+    {
+      "rep": 42,
+      "fold": 3,
+      "w": {
+        "anchored_full": 0.0,
+        "anchored_no_deriv": 0.2,
+        "anchored_no_iris": 0.0,
+        "anchored_no_ear": 0.4,
+        "anchored_no_mar": 0.2,
+        "anchored_no_pitch": 0.3,
+        "anchored_app_full_only": 0.0,
+        "anchored_app_face_only": 0.0
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.8791946308724832,
+          "macro_f1": 0.8867520407734593,
+          "balanced_acc": 0.8824452568845692
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8691275167785235,
+          "macro_f1": 0.8758697319986967,
+          "balanced_acc": 0.8765208527608223
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.8926174496644296,
+          "macro_f1": 0.9000982942705642,
+          "balanced_acc": 0.895024636080151
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.889261744966443,
+          "macro_f1": 0.8989163291780454,
+          "balanced_acc": 0.8925463213341782
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.540268456375839,
+          "macro_f1": 0.5317055981895434,
+          "balanced_acc": 0.5163909333977764
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.8808724832214765,
+          "macro_f1": 0.8889366299445336,
+          "balanced_acc": 0.8857135844177114
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.8791946308724832,
+          "macro_f1": 0.8867520407734593,
+          "balanced_acc": 0.8824452568845692
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.8791946308724832,
+          "macro_f1": 0.8867520407734593,
+          "balanced_acc": 0.8824452568845692
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.8791946308724832,
+          "macro_f1": 0.8867520407734593,
+          "balanced_acc": 0.8824452568845692
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.8691275167785235,
+          "macro_f1": 0.8758697319986967,
+          "balanced_acc": 0.8765208527608223
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.8926174496644296,
+          "macro_f1": 0.9000982942705642,
+          "balanced_acc": 0.895024636080151
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.889261744966443,
+          "macro_f1": 0.8971484411645142,
+          "balanced_acc": 0.8935017464114808
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.5369127516778524,
+          "macro_f1": 0.5305060294484142,
+          "balanced_acc": 0.515623313786192
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.87751677852349,
+          "macro_f1": 0.8854335500341378,
+          "balanced_acc": 0.8829167946459711
+        }
+      }
+    },
+    {
+      "rep": 42,
+      "fold": 4,
+      "w": {
+        "anchored_full": 0.0,
+        "anchored_no_deriv": 0.4,
+        "anchored_no_iris": 0.2,
+        "anchored_no_ear": 0.4,
+        "anchored_no_mar": 0.3,
+        "anchored_no_pitch": 0.0,
+        "anchored_app_full_only": 0.0,
+        "anchored_app_face_only": 0.0
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.8902439024390244,
+          "macro_f1": 0.8888645544473087,
+          "balanced_acc": 0.9050420193213853
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8638211382113821,
+          "macro_f1": 0.8581290586296845,
+          "balanced_acc": 0.8719423320963834
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.8882113821138211,
+          "macro_f1": 0.8875137721570535,
+          "balanced_acc": 0.9081617538142498
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.8800813008130082,
+          "macro_f1": 0.8787111276505369,
+          "balanced_acc": 0.8897269882309136
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6097560975609756,
+          "macro_f1": 0.5777954389757143,
+          "balanced_acc": 0.5847756401007771
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.8861788617886179,
+          "macro_f1": 0.8822204755844999,
+          "balanced_acc": 0.8972151632498248
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.8902439024390244,
+          "macro_f1": 0.8888645544473087,
+          "balanced_acc": 0.9050420193213853
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.8902439024390244,
+          "macro_f1": 0.8888645544473087,
+          "balanced_acc": 0.9050420193213853
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.8902439024390244,
+          "macro_f1": 0.8888645544473087,
+          "balanced_acc": 0.9050420193213853
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.8699186991869918,
+          "macro_f1": 0.8631007751937986,
+          "balanced_acc": 0.8752747441830541
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.8902439024390244,
+          "macro_f1": 0.889337329232002,
+          "balanced_acc": 0.9102848960647805
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.8861788617886179,
+          "macro_f1": 0.8855954855954856,
+          "balanced_acc": 0.8983022770609795
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.6036585365853658,
+          "macro_f1": 0.5744021443229886,
+          "balanced_acc": 0.5889236012921394
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.8861788617886179,
+          "macro_f1": 0.8822204755844999,
+          "balanced_acc": 0.8972151632498248
+        }
+      }
+    },
+    {
+      "rep": 7,
+      "fold": 0,
+      "w": {
+        "anchored_full": 0.0,
+        "anchored_no_deriv": 0.0,
+        "anchored_no_iris": 0.0,
+        "anchored_no_ear": 0.0,
+        "anchored_no_mar": 0.0,
+        "anchored_no_pitch": 0.0,
+        "anchored_app_full_only": 0.0,
+        "anchored_app_face_only": 0.0
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.9245960502692998,
+          "macro_f1": 0.9264284796164571,
+          "balanced_acc": 0.935368559739269
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.9245960502692998,
+          "macro_f1": 0.9299516908212561,
+          "balanced_acc": 0.9412471395881007
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9299820466786356,
+          "macro_f1": 0.9316489595574421,
+          "balanced_acc": 0.9369010470841134
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.933572710951526,
+          "macro_f1": 0.9389029325928958,
+          "balanced_acc": 0.9431927975406237
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6355475763016158,
+          "macro_f1": 0.5884641583754803,
+          "balanced_acc": 0.5860764394517255
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.9317773788150808,
+          "macro_f1": 0.934067779320367,
+          "balanced_acc": 0.9400469223123684
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.9245960502692998,
+          "macro_f1": 0.9264284796164571,
+          "balanced_acc": 0.935368559739269
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9245960502692998,
+          "macro_f1": 0.9264284796164571,
+          "balanced_acc": 0.935368559739269
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9245960502692998,
+          "macro_f1": 0.9264284796164571,
+          "balanced_acc": 0.935368559739269
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.9245960502692998,
+          "macro_f1": 0.9299516908212561,
+          "balanced_acc": 0.9412471395881007
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.9299820466786356,
+          "macro_f1": 0.9316489595574421,
+          "balanced_acc": 0.9369010470841134
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.933572710951526,
+          "macro_f1": 0.9389029325928958,
+          "balanced_acc": 0.9431927975406237
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.6355475763016158,
+          "macro_f1": 0.5884641583754803,
+          "balanced_acc": 0.5860764394517255
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.9317773788150808,
+          "macro_f1": 0.934067779320367,
+          "balanced_acc": 0.9400469223123684
+        }
+      }
+    },
+    {
+      "rep": 7,
+      "fold": 1,
+      "w": {
+        "anchored_full": 0.0,
+        "anchored_no_deriv": 0.0,
+        "anchored_no_iris": 0.3,
+        "anchored_no_ear": 0.0,
+        "anchored_no_mar": 0.3,
+        "anchored_no_pitch": 0.0,
+        "anchored_app_full_only": 0.0,
+        "anchored_app_face_only": 0.0
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.9236883942766295,
+          "macro_f1": 0.9226571752983541,
+          "balanced_acc": 0.9253795721187025
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.9062003179650239,
+          "macro_f1": 0.9028907221430673,
+          "balanced_acc": 0.9045747730530339
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9173290937996821,
+          "macro_f1": 0.9160854580546789,
+          "balanced_acc": 0.9187848383500556
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.9220985691573926,
+          "macro_f1": 0.9193952117103166,
+          "balanced_acc": 0.9230742687264426
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.5802861685214626,
+          "macro_f1": 0.5559493746993748,
+          "balanced_acc": 0.541559165472209
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.9173290937996821,
+          "macro_f1": 0.9178531837634307,
+          "balanced_acc": 0.9206933163454902
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.9236883942766295,
+          "macro_f1": 0.9226571752983541,
+          "balanced_acc": 0.9253795721187025
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9236883942766295,
+          "macro_f1": 0.9226571752983541,
+          "balanced_acc": 0.9253795721187025
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9236883942766295,
+          "macro_f1": 0.9226571752983541,
+          "balanced_acc": 0.9253795721187025
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.9062003179650239,
+          "macro_f1": 0.9028907221430673,
+          "balanced_acc": 0.9045747730530339
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.918918918918919,
+          "macro_f1": 0.9169519485671246,
+          "balanced_acc": 0.9208446143228751
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.9220985691573926,
+          "macro_f1": 0.9193952117103166,
+          "balanced_acc": 0.9230742687264426
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.5866454689984102,
+          "macro_f1": 0.5699108321610697,
+          "balanced_acc": 0.5543332271593141
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.9173290937996821,
+          "macro_f1": 0.9178531837634307,
+          "balanced_acc": 0.9206933163454902
+        }
+      }
+    },
+    {
+      "rep": 7,
+      "fold": 2,
+      "w": {
+        "anchored_full": 0.0,
+        "anchored_no_deriv": 0.2,
+        "anchored_no_iris": 0.3,
+        "anchored_no_ear": 0.2,
+        "anchored_no_mar": 0.0,
+        "anchored_no_pitch": 0.3,
+        "anchored_app_full_only": 0.4,
+        "anchored_app_face_only": 0.4
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.9098497495826378,
+          "macro_f1": 0.9094958776390816,
+          "balanced_acc": 0.9138383826550137
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8948247078464107,
+          "macro_f1": 0.8922070422070422,
+          "balanced_acc": 0.9083015716811026
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9148580968280468,
+          "macro_f1": 0.9165348442617031,
+          "balanced_acc": 0.917764331143862
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.9131886477462438,
+          "macro_f1": 0.9135567918452642,
+          "balanced_acc": 0.924418332200848
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.5893155258764607,
+          "macro_f1": 0.5718597718631401,
+          "balanced_acc": 0.5621041183407921
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.9181969949916527,
+          "macro_f1": 0.9181729909096855,
+          "balanced_acc": 0.9246991754987489
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.9115191986644408,
+          "macro_f1": 0.9115971307275655,
+          "balanced_acc": 0.915496757447717
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9131886477462438,
+          "macro_f1": 0.9137128115786651,
+          "balanced_acc": 0.9171551322404201
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9098497495826378,
+          "macro_f1": 0.9094958776390816,
+          "balanced_acc": 0.9138383826550137
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.8998330550918197,
+          "macro_f1": 0.8972096074959836,
+          "balanced_acc": 0.9137742735823758
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.9148580968280468,
+          "macro_f1": 0.9165348442617031,
+          "balanced_acc": 0.917764331143862
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.9081803005008348,
+          "macro_f1": 0.9087442665990474,
+          "balanced_acc": 0.9210169716566305
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.5893155258764607,
+          "macro_f1": 0.5718597718631401,
+          "balanced_acc": 0.5621041183407921
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.9165275459098498,
+          "macro_f1": 0.9161083339884963,
+          "balanced_acc": 0.9235653886506765
+        }
+      }
+    },
+    {
+      "rep": 7,
+      "fold": 3,
+      "w": {
+        "anchored_full": 0.3,
+        "anchored_no_deriv": 0.3,
+        "anchored_no_iris": 0.0,
+        "anchored_no_ear": 0.5,
+        "anchored_no_mar": 0.2,
+        "anchored_no_pitch": 0.1,
+        "anchored_app_full_only": 0.2,
+        "anchored_app_face_only": 0.0
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.8962075848303394,
+          "macro_f1": 0.9051696984014489,
+          "balanced_acc": 0.8900677394799432
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8782435129740519,
+          "macro_f1": 0.8855559535856262,
+          "balanced_acc": 0.8680553704345457
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.8822355289421158,
+          "macro_f1": 0.8898333687621527,
+          "balanced_acc": 0.8738352186056981
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.8922155688622755,
+          "macro_f1": 0.8990252313009951,
+          "balanced_acc": 0.8828931896201909
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6107784431137725,
+          "macro_f1": 0.57765265032053,
+          "balanced_acc": 0.5603701827810803
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.8942115768463074,
+          "macro_f1": 0.9022496843086052,
+          "balanced_acc": 0.8857185064733115
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.8982035928143712,
+          "macro_f1": 0.9067621097191102,
+          "balanced_acc": 0.8914983546444639
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.8982035928143712,
+          "macro_f1": 0.9067621097191102,
+          "balanced_acc": 0.8914983546444639
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.8982035928143712,
+          "macro_f1": 0.9067621097191102,
+          "balanced_acc": 0.8914983546444639
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.8802395209580839,
+          "macro_f1": 0.8883833074467997,
+          "balanced_acc": 0.8720236244027997
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.8822355289421158,
+          "macro_f1": 0.8898333687621527,
+          "balanced_acc": 0.8738352186056981
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.8882235528942116,
+          "macro_f1": 0.8963806205213009,
+          "balanced_acc": 0.8814266609797493
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.5988023952095808,
+          "macro_f1": 0.5681444895143081,
+          "balanced_acc": 0.5506435546788224
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.8942115768463074,
+          "macro_f1": 0.9022496843086052,
+          "balanced_acc": 0.8857185064733115
+        }
+      }
+    },
+    {
+      "rep": 7,
+      "fold": 4,
+      "w": {
+        "anchored_full": 0.4,
+        "anchored_no_deriv": 0.0,
+        "anchored_no_iris": 0.4,
+        "anchored_no_ear": 0.2,
+        "anchored_no_mar": 0.0,
+        "anchored_no_pitch": 0.0,
+        "anchored_app_full_only": 0.4,
+        "anchored_app_face_only": 0.0
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.8891170431211499,
+          "macro_f1": 0.8951519195385367,
+          "balanced_acc": 0.8822037337662337
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8439425051334702,
+          "macro_f1": 0.8479546962693029,
+          "balanced_acc": 0.8306446158008658
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.8850102669404517,
+          "macro_f1": 0.8933314488287124,
+          "balanced_acc": 0.8834889069264068
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.8870636550308009,
+          "macro_f1": 0.8919872994994616,
+          "balanced_acc": 0.8770123106060606
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6078028747433265,
+          "macro_f1": 0.5977597326016313,
+          "balanced_acc": 0.6057224025974026
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.8973305954825462,
+          "macro_f1": 0.9016902952814552,
+          "balanced_acc": 0.8886972402597403
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.893223819301848,
+          "macro_f1": 0.8999443445485727,
+          "balanced_acc": 0.8886972402597402
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.891170431211499,
+          "macro_f1": 0.897058593251535,
+          "balanced_acc": 0.884368235930736
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.891170431211499,
+          "macro_f1": 0.897058593251535,
+          "balanced_acc": 0.884368235930736
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.8439425051334702,
+          "macro_f1": 0.8479546962693029,
+          "balanced_acc": 0.8306446158008658
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.8850102669404517,
+          "macro_f1": 0.8935821706223078,
+          "balanced_acc": 0.8843513257575757
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.8870636550308009,
+          "macro_f1": 0.8919872994994616,
+          "balanced_acc": 0.8770123106060606
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.6078028747433265,
+          "macro_f1": 0.5977597326016313,
+          "balanced_acc": 0.6057224025974026
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.8973305954825462,
+          "macro_f1": 0.9016902952814552,
+          "balanced_acc": 0.8886972402597403
+        }
+      }
+    },
+    {
+      "rep": 2024,
+      "fold": 0,
+      "w": {
+        "anchored_full": 0.4,
+        "anchored_no_deriv": 0.1,
+        "anchored_no_iris": 0.0,
+        "anchored_no_ear": 0.3,
+        "anchored_no_mar": 0.3,
+        "anchored_no_pitch": 0.0,
+        "anchored_app_full_only": 0.3,
+        "anchored_app_face_only": 0.4
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.8574338085539714,
+          "macro_f1": 0.8682688066043681,
+          "balanced_acc": 0.8567339994985853
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8370672097759674,
+          "macro_f1": 0.8489242745930645,
+          "balanced_acc": 0.8463436123348017
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.8655804480651731,
+          "macro_f1": 0.8744136305620901,
+          "balanced_acc": 0.8642999892553992
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.8329938900203666,
+          "macro_f1": 0.8469675827031145,
+          "balanced_acc": 0.8348189534758784
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6374745417515275,
+          "macro_f1": 0.6091111673410977,
+          "balanced_acc": 0.5995566061387486
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.8594704684317719,
+          "macro_f1": 0.8704141165281062,
+          "balanced_acc": 0.8598947029117868
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.8594704684317719,
+          "macro_f1": 0.8704474558418408,
+          "balanced_acc": 0.8587665198237886
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.8594704684317719,
+          "macro_f1": 0.870957335959691,
+          "balanced_acc": 0.8600673328319187
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.8635437881873728,
+          "macro_f1": 0.8747520015477676,
+          "balanced_acc": 0.8641323734823252
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.835030549898167,
+          "macro_f1": 0.8470364062844155,
+          "balanced_acc": 0.8443110920095985
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.8655804480651731,
+          "macro_f1": 0.8744136305620901,
+          "balanced_acc": 0.8642999892553992
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.8329938900203666,
+          "macro_f1": 0.8461586339883184,
+          "balanced_acc": 0.8348189534758784
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.6313645621181263,
+          "macro_f1": 0.6042757354697541,
+          "balanced_acc": 0.5970162243472655
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.8594704684317719,
+          "macro_f1": 0.8704141165281062,
+          "balanced_acc": 0.8598947029117868
+        }
+      }
+    },
+    {
+      "rep": 2024,
+      "fold": 1,
+      "w": {
+        "anchored_full": 0.3,
+        "anchored_no_deriv": 0.3,
+        "anchored_no_iris": 0.0,
+        "anchored_no_ear": 0.0,
+        "anchored_no_mar": 0.2,
+        "anchored_no_pitch": 0.1,
+        "anchored_app_full_only": 0.2,
+        "anchored_app_face_only": 0.3
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.9259259259259259,
+          "macro_f1": 0.9321087439782246,
+          "balanced_acc": 0.9421220541319336
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8927875243664717,
+          "macro_f1": 0.8970330972807993,
+          "balanced_acc": 0.908781097656265
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9239766081871345,
+          "macro_f1": 0.9327964646661724,
+          "balanced_acc": 0.9408874862306992
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.9142300194931774,
+          "macro_f1": 0.9110885489523638,
+          "balanced_acc": 0.9152096935877938
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6276803118908382,
+          "macro_f1": 0.5980174795964269,
+          "balanced_acc": 0.5854013012703967
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.9220272904483431,
+          "macro_f1": 0.9266989568918055,
+          "balanced_acc": 0.9344811879905016
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.9298245614035088,
+          "macro_f1": 0.9353417929229932,
+          "balanced_acc": 0.9453891423583715
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9259259259259259,
+          "macro_f1": 0.9310311880839593,
+          "balanced_acc": 0.9399351651744365
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9278752436647173,
+          "macro_f1": 0.9336804482527197,
+          "balanced_acc": 0.9433566220331683
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.8966861598440545,
+          "macro_f1": 0.9002941274027186,
+          "balanced_acc": 0.9120481858827029
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.9239766081871345,
+          "macro_f1": 0.9327964646661724,
+          "balanced_acc": 0.9408874862306992
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.9142300194931774,
+          "macro_f1": 0.9110885489523638,
+          "balanced_acc": 0.9152096935877938
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.6276803118908382,
+          "macro_f1": 0.5954644798160548,
+          "balanced_acc": 0.5816185074649621
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.9220272904483431,
+          "macro_f1": 0.9266989568918055,
+          "balanced_acc": 0.9344811879905016
+        }
+      }
+    },
+    {
+      "rep": 2024,
+      "fold": 2,
+      "w": {
+        "anchored_full": 0.0,
+        "anchored_no_deriv": 0.1,
+        "anchored_no_iris": 0.0,
+        "anchored_no_ear": 0.0,
+        "anchored_no_mar": 0.2,
+        "anchored_no_pitch": 0.0,
+        "anchored_app_full_only": 0.0,
+        "anchored_app_face_only": 0.0
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.9057665260196905,
+          "macro_f1": 0.9078364772870225,
+          "balanced_acc": 0.9046552173164075
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8945147679324894,
+          "macro_f1": 0.8916699378846106,
+          "balanced_acc": 0.8865150373412862
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9127988748241913,
+          "macro_f1": 0.9144681439202961,
+          "balanced_acc": 0.9092720224872292
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.9071729957805907,
+          "macro_f1": 0.9097121607263595,
+          "balanced_acc": 0.9114835442803729
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6413502109704642,
+          "macro_f1": 0.6032514757929613,
+          "balanced_acc": 0.5909563005035352
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.9043600562587905,
+          "macro_f1": 0.9079354847536539,
+          "balanced_acc": 0.9022284351112319
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.9057665260196905,
+          "macro_f1": 0.9078364772870225,
+          "balanced_acc": 0.9046552173164075
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9057665260196905,
+          "macro_f1": 0.9078364772870225,
+          "balanced_acc": 0.9046552173164075
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9057665260196905,
+          "macro_f1": 0.9078364772870225,
+          "balanced_acc": 0.9046552173164075
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.8945147679324894,
+          "macro_f1": 0.8916699378846106,
+          "balanced_acc": 0.8865150373412862
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.9127988748241913,
+          "macro_f1": 0.9144681439202961,
+          "balanced_acc": 0.9092720224872292
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.9071729957805907,
+          "macro_f1": 0.9097121607263595,
+          "balanced_acc": 0.9114835442803729
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.6357243319268636,
+          "macro_f1": 0.5978410932591689,
+          "balanced_acc": 0.5882651371475518
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.9043600562587905,
+          "macro_f1": 0.9079354847536539,
+          "balanced_acc": 0.9022284351112319
+        }
+      }
+    },
+    {
+      "rep": 2024,
+      "fold": 3,
+      "w": {
+        "anchored_full": 0.2,
+        "anchored_no_deriv": 0.0,
+        "anchored_no_iris": 0.0,
+        "anchored_no_ear": 0.2,
+        "anchored_no_mar": 0.4,
+        "anchored_no_pitch": 0.0,
+        "anchored_app_full_only": 0.2,
+        "anchored_app_face_only": 0.1
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.917910447761194,
+          "macro_f1": 0.9191946676913073,
+          "balanced_acc": 0.9243423031923784
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.8861940298507462,
+          "macro_f1": 0.8824527071102414,
+          "balanced_acc": 0.887776477798206
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9291044776119403,
+          "macro_f1": 0.9284797885061041,
+          "balanced_acc": 0.9324541014355489
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.917910447761194,
+          "macro_f1": 0.9194133528159097,
+          "balanced_acc": 0.9280565305402343
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.5708955223880597,
+          "macro_f1": 0.547774613279723,
+          "balanced_acc": 0.5479927943989452
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.917910447761194,
+          "macro_f1": 0.9178406427463902,
+          "balanced_acc": 0.9255236503426375
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.917910447761194,
+          "macro_f1": 0.9191946676913073,
+          "balanced_acc": 0.9243423031923784
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9197761194029851,
+          "macro_f1": 0.9216203195469544,
+          "balanced_acc": 0.9279265325830593
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9197761194029851,
+          "macro_f1": 0.9216203195469544,
+          "balanced_acc": 0.9279265325830593
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.8861940298507462,
+          "macro_f1": 0.8824527071102414,
+          "balanced_acc": 0.887776477798206
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.9291044776119403,
+          "macro_f1": 0.9284797885061041,
+          "balanced_acc": 0.9324541014355489
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.9197761194029851,
+          "macro_f1": 0.9218396206811188,
+          "balanced_acc": 0.932034542314335
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.6063432835820896,
+          "macro_f1": 0.5925494570388111,
+          "balanced_acc": 0.5943133693613386
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.917910447761194,
+          "macro_f1": 0.9178406427463902,
+          "balanced_acc": 0.9255236503426375
+        }
+      }
+    },
+    {
+      "rep": 2024,
+      "fold": 4,
+      "w": {
+        "anchored_full": 0.2,
+        "anchored_no_deriv": 0.4,
+        "anchored_no_iris": 0.4,
+        "anchored_no_ear": 0.0,
+        "anchored_no_mar": 0.4,
+        "anchored_no_pitch": 0.1,
+        "anchored_app_full_only": 0.4,
+        "anchored_app_face_only": 0.3
+      },
+      "anchored_full": {
+        "chunk": {
+          "acc": 0.9291187739463601,
+          "macro_f1": 0.9358727459780033,
+          "balanced_acc": 0.9289582094605228
+        }
+      },
+      "anchored_no_deriv": {
+        "chunk": {
+          "acc": 0.9080459770114943,
+          "macro_f1": 0.9146327877169629,
+          "balanced_acc": 0.9089446164132218
+        }
+      },
+      "anchored_no_iris": {
+        "chunk": {
+          "acc": 0.9367816091954023,
+          "macro_f1": 0.9440128700979583,
+          "balanced_acc": 0.9382040335113699
+        }
+      },
+      "anchored_no_ear": {
+        "chunk": {
+          "acc": 0.9252873563218391,
+          "macro_f1": 0.9319086817645997,
+          "balanced_acc": 0.9275555226645776
+        }
+      },
+      "anchored_no_mar": {
+        "chunk": {
+          "acc": 0.6168582375478927,
+          "macro_f1": 0.6014163858661,
+          "balanced_acc": 0.5921231778469055
+        }
+      },
+      "anchored_no_pitch": {
+        "chunk": {
+          "acc": 0.9348659003831418,
+          "macro_f1": 0.9419569354459342,
+          "balanced_acc": 0.9404309795585407
+        }
+      },
+      "anchored_app_full_only": {
+        "chunk": {
+          "acc": 0.9291187739463601,
+          "macro_f1": 0.9347725114785727,
+          "balanced_acc": 0.926323642120073
+        }
+      },
+      "anchored_app_face_only": {
+        "chunk": {
+          "acc": 0.9272030651340997,
+          "macro_f1": 0.934326378299302,
+          "balanced_acc": 0.9276712081735216
+        }
+      },
+      "physio_full": {
+        "chunk": {
+          "acc": 0.9310344827586207,
+          "macro_f1": 0.938499349148064,
+          "balanced_acc": 0.9328797780879737
+        }
+      },
+      "physio_no_deriv": {
+        "chunk": {
+          "acc": 0.9080459770114943,
+          "macro_f1": 0.913689186468068,
+          "balanced_acc": 0.9068957069618008
+        }
+      },
+      "physio_no_iris": {
+        "chunk": {
+          "acc": 0.9425287356321839,
+          "macro_f1": 0.9499008592200925,
+          "balanced_acc": 0.945870920490881
+        }
+      },
+      "physio_no_ear": {
+        "chunk": {
+          "acc": 0.9252873563218391,
+          "macro_f1": 0.9319086817645997,
+          "balanced_acc": 0.9275555226645776
+        }
+      },
+      "physio_no_mar": {
+        "chunk": {
+          "acc": 0.6187739463601533,
+          "macro_f1": 0.6114394659397197,
+          "balanced_acc": 0.6004380738022509
+        }
+      },
+      "physio_no_pitch": {
+        "chunk": {
+          "acc": 0.9329501915708812,
+          "macro_f1": 0.9404099645992198,
+          "balanced_acc": 0.9391439782715394
+        }
+      }
+    }
+  ],
+  "summary": {
+    "anchored_full": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9077165060944096,
+          "std": 0.02067403980172134,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9121550856915842,
+          "std": 0.019517929330466595,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9112754424078023,
+          "std": 0.023321743290399523,
+          "n": 15
+        }
+      }
+    },
+    "anchored_no_deriv": {
+      "chunk": {
+        "acc": {
+          "mean": 0.8866845829573641,
+          "std": 0.023448960221022764,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.8892498615512248,
+          "std": 0.02274329373140855,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.8895343619495584,
+          "std": 0.026971758571433375,
+          "n": 15
+        }
+      }
+    },
+    "anchored_no_iris": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9086442154245334,
+          "std": 0.02056779111572223,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9133102160908226,
+          "std": 0.019586315179757167,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9121129125830272,
+          "std": 0.023095361924822214,
+          "n": 15
+        }
+      }
+    },
+    "anchored_no_ear": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9044150242289126,
+          "std": 0.02455447429043994,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9085289889436597,
+          "std": 0.022707692354462763,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9072946602467284,
+          "std": 0.026766400521234683,
+          "n": 15
+        }
+      }
+    },
+    "anchored_no_mar": {
+      "chunk": {
+        "acc": {
+          "mean": 0.6050115964758838,
+          "std": 0.026899041109710243,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.5781974014210299,
+          "std": 0.02341559578563994,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.570905346610353,
+          "std": 0.0242895545313227,
+          "n": 15
+        }
+      }
+    },
+    "anchored_no_pitch": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9079438733143873,
+          "std": 0.02022175064078404,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9119946229330907,
+          "std": 0.019218153546948207,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9109801294822586,
+          "std": 0.022606206344814046,
+          "n": 15
+        }
+      }
+    },
+    "anchored_app_full_only": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9089380022117912,
+          "std": 0.020923058707427573,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9131840970145473,
+          "std": 0.019678463827409905,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9121827336495932,
+          "std": 0.023073013103330868,
+          "n": 15
+        }
+      }
+    },
+    "anchored_app_face_only": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9083803442303836,
+          "std": 0.020481626567045396,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9127052018984227,
+          "std": 0.01910749771140189,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9116357506193359,
+          "std": 0.022592452428870435,
+          "n": 15
+        }
+      }
+    },
+    "physio_full": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9090835052317053,
+          "std": 0.02046645613112758,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9134380094262319,
+          "std": 0.019481743529851384,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9126818216209406,
+          "std": 0.02287453366559237,
+          "n": 15
+        }
+      }
+    },
+    "physio_no_deriv": {
+      "chunk": {
+        "acc": {
+          "mean": 0.8877181895543278,
+          "std": 0.023868944490229905,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.8900025685808235,
+          "std": 0.022753869811712443,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.8901647564531306,
+          "std": 0.027125996969299224,
+          "n": 15
+        }
+      }
+    },
+    "physio_no_iris": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9090473629408675,
+          "std": 0.020881254230238136,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9137230910950837,
+          "std": 0.01992438682380382,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9129436065072531,
+          "std": 0.023561329201320296,
+          "n": 15
+        }
+      }
+    },
+    "physio_no_ear": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9040051666866192,
+          "std": 0.02427714379636202,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9081456773948328,
+          "std": 0.02241615927385454,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9075123725596387,
+          "std": 0.026589109066033408,
+          "n": 15
+        }
+      }
+    },
+    "physio_no_mar": {
+      "chunk": {
+        "acc": {
+          "mean": 0.6068511546996316,
+          "std": 0.025252640406346838,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.5826691740888802,
+          "std": 0.021988176375534227,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.5761018601518006,
+          "std": 0.02400774603526841,
+          "n": 15
+        }
+      }
+    },
+    "physio_no_pitch": {
+      "chunk": {
+        "acc": {
+          "mean": 0.9071489232279627,
+          "std": 0.020064373412970748,
+          "n": 15
+        },
+        "macro_f1": {
+          "mean": 0.9111324361675014,
+          "std": 0.01903161793029955,
+          "n": 15
+        },
+        "balanced_acc": {
+          "mean": 0.9104085773086054,
+          "std": 0.02255419847157784,
+          "n": 15
+        }
+      }
+    }
+  },
+  "vs_anchored_full": {
+    "anchored_no_deriv": {
+      "diff_mean": -0.02290522414035965,
+      "p": 0.0001220703125,
+      "n": 15
+    },
+    "anchored_no_iris": {
+      "diff_mean": 0.0011551303992382912,
+      "p": 0.48870849609375,
+      "n": 15
+    },
+    "anchored_no_ear": {
+      "diff_mean": -0.003626096747924608,
+      "p": 0.33026123046875,
+      "n": 15
+    },
+    "anchored_no_mar": {
+      "diff_mean": -0.33395768427055444,
+      "p": 6.103515625e-05,
+      "n": 15
+    },
+    "anchored_no_pitch": {
+      "diff_mean": -0.0001604627584934182,
+      "p": 0.93408203125,
+      "n": 15
+    },
+    "anchored_app_full_only": {
+      "diff_mean": 0.0010290113229630546,
+      "p": 0.10974463874701328,
+      "n": 15
+    },
+    "anchored_app_face_only": {
+      "diff_mean": 0.0005501162068383951,
+      "p": 0.1688069535565081,
+      "n": 15
+    },
+    "physio_full": {
+      "diff_mean": 0.0012829237346477192,
+      "p": 0.08583095844428565,
+      "n": 15
+    },
+    "physio_no_deriv": {
+      "diff_mean": -0.02215251711076082,
+      "p": 0.0001220703125,
+      "n": 15
+    },
+    "physio_no_iris": {
+      "diff_mean": 0.0015680054034994248,
+      "p": 0.389404296875,
+      "n": 15
+    },
+    "physio_no_ear": {
+      "diff_mean": -0.004009408296751715,
+      "p": 0.1876220703125,
+      "n": 15
+    },
+    "physio_no_mar": {
+      "diff_mean": -0.32948591160270413,
+      "p": 6.103515625e-05,
+      "n": 15
+    },
+    "physio_no_pitch": {
+      "diff_mean": -0.0010226495240827748,
+      "p": 0.5614013671875,
+      "n": 15
+    }
+  },
+  "w_selected": {
+    "anchored_full": [
+      0.3,
+      0.3,
+      0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.4,
+      0.4,
+      0.3,
+      0.0,
+      0.2,
+      0.2
+    ],
+    "anchored_no_deriv": [
+      0.4,
+      0.3,
+      0.1,
+      0.2,
+      0.4,
+      0.0,
+      0.0,
+      0.2,
+      0.3,
+      0.0,
+      0.1,
+      0.3,
+      0.1,
+      0.0,
+      0.4
+    ],
+    "anchored_no_iris": [
+      0.0,
+      0.3,
+      0.1,
+      0.0,
+      0.2,
+      0.0,
+      0.3,
+      0.3,
+      0.0,
+      0.4,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4
+    ],
+    "anchored_no_ear": [
+      0.0,
+      0.4,
+      0.0,
+      0.4,
+      0.4,
+      0.0,
+      0.0,
+      0.2,
+      0.5,
+      0.2,
+      0.3,
+      0.0,
+      0.0,
+      0.2,
+      0.0
+    ],
+    "anchored_no_mar": [
+      0.0,
+      0.3,
+      0.0,
+      0.2,
+      0.3,
+      0.0,
+      0.3,
+      0.0,
+      0.2,
+      0.0,
+      0.3,
+      0.2,
+      0.2,
+      0.4,
+      0.4
+    ],
+    "anchored_no_pitch": [
+      0.3,
+      0.0,
+      0.3,
+      0.3,
+      0.0,
+      0.0,
+      0.0,
+      0.3,
+      0.1,
+      0.0,
+      0.0,
+      0.1,
+      0.0,
+      0.0,
+      0.1
+    ],
+    "anchored_app_full_only": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.2,
+      0.4,
+      0.3,
+      0.2,
+      0.0,
+      0.2,
+      0.4
+    ],
+    "anchored_app_face_only": [
+      0.2,
+      0.1,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.0,
+      0.0,
+      0.4,
+      0.3,
+      0.0,
+      0.1,
+      0.3
+    ]
+  }
+}

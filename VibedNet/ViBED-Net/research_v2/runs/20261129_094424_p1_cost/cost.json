@@ -1,0 +1,43 @@
+{
+  "cpu": "Intel(R) Core(TM) i5-14400F",
+  "logical_cpus": 16,
+  "torch_threads": 10,
+  "platform": "Windows-10-10.0.19045-SP0",
+  "efficientnet_v2_l": {
+    "input": 600,
+    "params": 117234272,
+    "flops": 177767413888
+  },
+  "tri_lstm": {
+    "params": 382211,
+    "flops": 43473280
+  },
+  "physio_lstm": {
+    "params": 23299,
+    "flops": 2220416
+  },
+  "physio_stats_lstm": {
+    "params": 46275,
+    "flops": 2265472
+  },
+  "hgb_sklearn_1clip": {
+    "p50_ms": 2.4081500014290214,
+    "p95_ms": 3.6740500334417443,
+    "n": 500
+  },
+  "hgb_numpy_app_1clip": {
+    "p50_ms": 16.059550020145252,
+    "p95_ms": 18.861390015808865,
+    "n": 500
+  },
+  "yawn_lstm_numpy_app_1clip": {
+    "p50_ms": 0.6965000065974891,
+    "p95_ms": 0.7936649839393789,
+    "n": 500
+  },
+  "stats80_numpy_1clip": {
+    "p50_ms": 0.12119999155402184,
+    "p95_ms": 0.13599998783320189,
+    "n": 2000
+  }
+}

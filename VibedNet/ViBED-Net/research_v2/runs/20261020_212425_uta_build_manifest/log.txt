@@ -1,0 +1,6 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261020_212425_uta_build_manifest
+
+===== manifest =====
+manifest: 8777 đoạn | Train: 40 người (1-40) | Validation: 8 người (41-48)
+phân bố L0: [2928, 2931, 2918]
+[run] xong sau 1.3s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261020_212425_uta_build_manifest\metrics.json

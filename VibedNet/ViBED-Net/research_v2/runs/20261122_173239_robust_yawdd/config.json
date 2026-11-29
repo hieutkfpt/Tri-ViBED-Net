@@ -1,0 +1,72 @@
+{
+  "name": "robust_yawdd",
+  "started": "20261122_173239",
+  "config": {
+    "stage": "yawdd",
+    "work": "<PROJECT_ROOT>\\VibedNet\\ViBED-Net\\research_v2\\robust_work",
+    "levels": {
+      "noise": [
+        [
+          0.85,
+          10.0
+        ],
+        [
+          0.7,
+          25.0
+        ],
+        [
+          0.55,
+          50.0
+        ]
+      ],
+      "compress": [
+        [
+          480,
+          32
+        ],
+        [
+          240,
+          36
+        ],
+        [
+          120,
+          40
+        ]
+      ],
+      "blur": [
+        5,
+        11,
+        21
+      ],
+      "drop": [
+        0.2,
+        0.4,
+        0.6
+      ]
+    }
+  },
+  "env": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.2.6",
+    "hostname": "<HOST>",
+    "sklearn": "1.7.2",
+    "torch": "2.5.1+cu121",
+    "cuda": true,
+    "gpu": "NVIDIA GeForce RTX 4060"
+  },
+  "git": {
+    "commit": "b2e95dc2d4c326bbd89bf3f11eae8b0a0e765439",
+    "dirty": true
+  },
+  "scripts": {
+    "robust_case.py": "023458be964aa838812ad5e8371d8047a50c2835d6cf473a596330d214209140",
+    "rv2_common.py": "c9ab65c5b5a8b71676394b5a01a70e7c86a7f26b45f4a5622177242bb759e3f4",
+    "yawndd_feature_extractor.py": "dd87fdb4c8d384dcb7f7221054c5aba1708c59261f1e0b805a3b111c4e757ca5",
+    "daisee_extract_frames.py": "736b85451987d06aadda67c456b527dbfa267b6780ef4db856e2a550b0b23b00"
+  },
+  "argv": [
+    "robust_case.py",
+    "yawdd"
+  ]
+}

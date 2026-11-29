@@ -1,0 +1,23 @@
+# ===========================================================================
+# ViBED-Net Fatigue Monitor — phụ thuộc (macOS, Apple Silicon M1/M2/M3/M4 hoặc Intel)
+# ===========================================================================
+# KHÔNG cài tay — chạy ./setup_mac.command, script tự tạo môi trường ảo .venv-mac
+# và cài đúng các dòng dưới đây.
+#
+# Python: 3.10, 3.11 hoặc 3.12. mediapipe 0.10.21 KHÔNG có bản cho Python 3.13
+# (PyPI chỉ có cp39–cp312, macOS dạng universal2 — chạy thẳng trên chip Apple).
+# ---------------------------------------------------------------------------
+PySide6>=6.5,<6.9
+pyqtgraph>=0.13
+
+# mediapipe tự kéo opencv-contrib-python; chỉ dùng MỘT bản OpenCV (hai bản cùng cài sẽ
+# đè module cv2 của nhau). <4.12 vì 4.12 trở lên đòi numpy 2.
+opencv-contrib-python>=4.8,<4.12
+
+# Giữ đúng phiên bản như bản Windows — xem giải thích dài trong requirements.txt.
+mediapipe==0.10.21
+numpy>=1.24,<2
+protobuf>=4.25.3,<5
+
+# Tuỳ chọn — mô hình kết cấu MiniFASNet (chống ảnh in / màn hình):
+# onnxruntime>=1.16

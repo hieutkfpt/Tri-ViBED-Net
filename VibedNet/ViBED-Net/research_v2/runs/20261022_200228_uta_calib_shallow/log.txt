@@ -1,0 +1,308 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261022_200228_uta_calib_shallow
+index: 8777 đoạn, dùng 8777 đoạn có đặc trưng
+nạp đặc trưng vào RAM trong 25s
+series: thiếu 0/8777 đoạn
+hiệu chỉnh: 989 đoạn (11.3%) bị loại khỏi train/val/test
+fold 0: train=4962 val=1296 test=1530
+fold 1: train=4904 val=1265 test=1619
+fold 2: train=5102 val=1203 test=1483
+fold 3: train=5192 val=978 test=1618
+fold 4: train=4914 val=1336 test=1538
+<PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\uta_calib.py:55: RuntimeWarning: Mean of empty slice
+  ear = np.nanmean(series[:, :2], axis=1)
+<PROJECT_ROOT>\.venv\lib\site-packages\numpy\lib\_nanfunctions_impl.py:1215: RuntimeWarning: Mean of empty slice
+  return np.nanmean(a, axis, out=out, keepdims=keepdims)
+<PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\uta_calib.py:70: RuntimeWarning: Mean of empty slice
+  ear = np.nanmean(series[:, :2], axis=1)
+tỷ lệ NaN đặc trưng: {'stats80': 0.0, 'blink': 0.0019311837757776005, 'stats80_cal': 0.0, 'blink_cal': 0.00879001936880483, 'stats80+blink': 0.0003862367551555201, 'stats80+blink_cal': 0.001758003873760966, 'stats40_noiris_cal': 0.0, 'stats40_noiris+blink_cal': 0.002930006456268277}
+  ('3class', 'stats80', 'logreg', 0, 42)  đoạn=0.444 (mF1 0.443)  1 phút=0.518  video=0.519
+  ('3class', 'stats80', 'logreg', 1, 42)  đoạn=0.432 (mF1 0.413)  1 phút=0.460  video=0.467
+  ('3class', 'stats80', 'logreg', 2, 42)  đoạn=0.363 (mF1 0.334)  1 phút=0.341  video=0.333
+  ('3class', 'stats80', 'logreg', 3, 42)  đoạn=0.412 (mF1 0.400)  1 phút=0.419  video=0.448
+  ('3class', 'stats80', 'logreg', 4, 42)  đoạn=0.423 (mF1 0.420)  1 phút=0.461  video=0.500
+  ('3class', 'stats80', 'hgb', 0, 42)  đoạn=0.317 (mF1 0.318)  1 phút=0.339  video=0.333
+  ('3class', 'stats80', 'hgb', 1, 42)  đoạn=0.461 (mF1 0.435)  1 phút=0.467  video=0.433
+  ('3class', 'stats80', 'hgb', 2, 42)  đoạn=0.273 (mF1 0.273)  1 phút=0.273  video=0.222
+  ('3class', 'stats80', 'hgb', 3, 42)  đoạn=0.402 (mF1 0.390)  1 phút=0.396  video=0.379
+  ('3class', 'stats80', 'hgb', 4, 42)  đoạn=0.387 (mF1 0.384)  1 phút=0.379  video=0.429
+  ('3class', 'blink', 'logreg', 0, 42)  đoạn=0.414 (mF1 0.398)  1 phút=0.409  video=0.370
+  ('3class', 'blink', 'logreg', 1, 42)  đoạn=0.473 (mF1 0.464)  1 phút=0.537  video=0.600
+  ('3class', 'blink', 'logreg', 2, 42)  đoạn=0.384 (mF1 0.369)  1 phút=0.410  video=0.444
+  ('3class', 'blink', 'logreg', 3, 42)  đoạn=0.400 (mF1 0.395)  1 phút=0.433  video=0.414
+  ('3class', 'blink', 'logreg', 4, 42)  đoạn=0.424 (mF1 0.397)  1 phút=0.500  video=0.500
+  ('3class', 'blink', 'hgb', 0, 42)  đoạn=0.420 (mF1 0.388)  1 phút=0.471  video=0.444
+  ('3class', 'blink', 'hgb', 1, 42)  đoạn=0.461 (mF1 0.444)  1 phút=0.496  video=0.467
+  ('3class', 'blink', 'hgb', 2, 42)  đoạn=0.415 (mF1 0.411)  1 phút=0.434  video=0.370
+  ('3class', 'blink', 'hgb', 3, 42)  đoạn=0.392 (mF1 0.377)  1 phút=0.415  video=0.483
+  ('3class', 'blink', 'hgb', 4, 42)  đoạn=0.417 (mF1 0.403)  1 phút=0.461  video=0.500
+  ('3class', 'stats80_cal', 'logreg', 0, 42)  đoạn=0.473 (mF1 0.473)  1 phút=0.506  video=0.593
+  ('3class', 'stats80_cal', 'logreg', 1, 42)  đoạn=0.481 (mF1 0.489)  1 phút=0.526  video=0.600
+  ('3class', 'stats80_cal', 'logreg', 2, 42)  đoạn=0.350 (mF1 0.352)  1 phút=0.333  video=0.407
+  ('3class', 'stats80_cal', 'logreg', 3, 42)  đoạn=0.407 (mF1 0.403)  1 phút=0.411  video=0.483
+  ('3class', 'stats80_cal', 'logreg', 4, 42)  đoạn=0.463 (mF1 0.453)  1 phút=0.441  video=0.500
+  ('3class', 'stats80_cal', 'hgb', 0, 42)  đoạn=0.520 (mF1 0.523)  1 phút=0.521  video=0.593
+  ('3class', 'stats80_cal', 'hgb', 1, 42)  đoạn=0.636 (mF1 0.663)  1 phút=0.680  video=0.700
+  ('3class', 'stats80_cal', 'hgb', 2, 42)  đoạn=0.498 (mF1 0.482)  1 phút=0.502  video=0.556
+  ('3class', 'stats80_cal', 'hgb', 3, 42)  đoạn=0.604 (mF1 0.612)  1 phút=0.626  video=0.724
+  ('3class', 'stats80_cal', 'hgb', 4, 42)  đoạn=0.535 (mF1 0.538)  1 phút=0.570  video=0.643
+  ('3class', 'blink_cal', 'logreg', 0, 42)  đoạn=0.436 (mF1 0.436)  1 phút=0.482  video=0.556
+  ('3class', 'blink_cal', 'logreg', 1, 42)  đoạn=0.539 (mF1 0.539)  1 phút=0.574  video=0.500
+  ('3class', 'blink_cal', 'logreg', 2, 42)  đoạn=0.415 (mF1 0.410)  1 phút=0.398  video=0.296
+  ('3class', 'blink_cal', 'logreg', 3, 42)  đoạn=0.373 (mF1 0.376)  1 phút=0.419  video=0.345
+  ('3class', 'blink_cal', 'logreg', 4, 42)  đoạn=0.427 (mF1 0.427)  1 phút=0.477  video=0.536
+  ('3class', 'blink_cal', 'hgb', 0, 42)  đoạn=0.465 (mF1 0.467)  1 phút=0.486  video=0.556
+  ('3class', 'blink_cal', 'hgb', 1, 42)  đoạn=0.573 (mF1 0.571)  1 phút=0.691  video=0.767
+  ('3class', 'blink_cal', 'hgb', 2, 42)  đoạn=0.399 (mF1 0.401)  1 phút=0.426  video=0.519
+  ('3class', 'blink_cal', 'hgb', 3, 42)  đoạn=0.436 (mF1 0.433)  1 phút=0.459  video=0.552
+  ('3class', 'blink_cal', 'hgb', 4, 42)  đoạn=0.396 (mF1 0.398)  1 phút=0.434  video=0.464
+  ('3class', 'stats80+blink', 'logreg', 0, 42)  đoạn=0.484 (mF1 0.485)  1 phút=0.518  video=0.593
+  ('3class', 'stats80+blink', 'logreg', 1, 42)  đoạn=0.471 (mF1 0.456)  1 phút=0.478  video=0.500
+  ('3class', 'stats80+blink', 'logreg', 2, 42)  đoạn=0.370 (mF1 0.352)  1 phút=0.390  video=0.407
+  ('3class', 'stats80+blink', 'logreg', 3, 42)  đoạn=0.397 (mF1 0.385)  1 phút=0.404  video=0.379
+  ('3class', 'stats80+blink', 'logreg', 4, 42)  đoạn=0.392 (mF1 0.384)  1 phút=0.426  video=0.429
+  ('3class', 'stats80+blink', 'hgb', 0, 42)  đoạn=0.342 (mF1 0.341)  1 phút=0.354  video=0.370
+  ('3class', 'stats80+blink', 'hgb', 1, 42)  đoạn=0.452 (mF1 0.428)  1 phút=0.478  video=0.467
+  ('3class', 'stats80+blink', 'hgb', 2, 42)  đoạn=0.321 (mF1 0.319)  1 phút=0.317  video=0.259
+  ('3class', 'stats80+blink', 'hgb', 3, 42)  đoạn=0.405 (mF1 0.391)  1 phút=0.411  video=0.414
+  ('3class', 'stats80+blink', 'hgb', 4, 42)  đoạn=0.419 (mF1 0.415)  1 phút=0.418  video=0.500
+  ('3class', 'stats80+blink_cal', 'logreg', 0, 42)  đoạn=0.467 (mF1 0.464)  1 phút=0.525  video=0.519
+  ('3class', 'stats80+blink_cal', 'logreg', 1, 42)  đoạn=0.523 (mF1 0.530)  1 phút=0.555  video=0.633
+  ('3class', 'stats80+blink_cal', 'logreg', 2, 42)  đoạn=0.384 (mF1 0.386)  1 phút=0.341  video=0.407
+  ('3class', 'stats80+blink_cal', 'logreg', 3, 42)  đoạn=0.446 (mF1 0.439)  1 phút=0.493  video=0.586
+  ('3class', 'stats80+blink_cal', 'logreg', 4, 42)  đoạn=0.468 (mF1 0.458)  1 phút=0.488  video=0.607
+  ('3class', 'stats80+blink_cal', 'hgb', 0, 42)  đoạn=0.473 (mF1 0.472)  1 phút=0.459  video=0.444
+  ('3class', 'stats80+blink_cal', 'hgb', 1, 42)  đoạn=0.688 (mF1 0.713)  1 phút=0.735  video=0.800
+  ('3class', 'stats80+blink_cal', 'hgb', 2, 42)  đoạn=0.458 (mF1 0.442)  1 phút=0.474  video=0.481
+  ('3class', 'stats80+blink_cal', 'hgb', 3, 42)  đoạn=0.606 (mF1 0.613)  1 phút=0.656  video=0.690
+  ('3class', 'stats80+blink_cal', 'hgb', 4, 42)  đoạn=0.534 (mF1 0.533)  1 phút=0.543  video=0.571
+  ('3class', 'stats40_noiris_cal', 'logreg', 0, 42)  đoạn=0.444 (mF1 0.445)  1 phút=0.451  video=0.481
+  ('3class', 'stats40_noiris_cal', 'logreg', 1, 42)  đoạn=0.482 (mF1 0.476)  1 phút=0.533  video=0.600
+  ('3class', 'stats40_noiris_cal', 'logreg', 2, 42)  đoạn=0.411 (mF1 0.399)  1 phút=0.442  video=0.407
+  ('3class', 'stats40_noiris_cal', 'logreg', 3, 42)  đoạn=0.459 (mF1 0.457)  1 phút=0.463  video=0.517
+  ('3class', 'stats40_noiris_cal', 'logreg', 4, 42)  đoạn=0.430 (mF1 0.429)  1 phút=0.445  video=0.571
+  ('3class', 'stats40_noiris_cal', 'hgb', 0, 42)  đoạn=0.559 (mF1 0.561)  1 phút=0.595  video=0.667
+  ('3class', 'stats40_noiris_cal', 'hgb', 1, 42)  đoạn=0.498 (mF1 0.499)  1 phút=0.511  video=0.567
+  ('3class', 'stats40_noiris_cal', 'hgb', 2, 42)  đoạn=0.497 (mF1 0.497)  1 phút=0.526  video=0.556
+  ('3class', 'stats40_noiris_cal', 'hgb', 3, 42)  đoạn=0.561 (mF1 0.561)  1 phút=0.574  video=0.655
+  ('3class', 'stats40_noiris_cal', 'hgb', 4, 42)  đoạn=0.493 (mF1 0.493)  1 phút=0.539  video=0.571
+  ('3class', 'stats40_noiris+blink_cal', 'logreg', 0, 42)  đoạn=0.487 (mF1 0.491)  1 phút=0.494  video=0.556
+  ('3class', 'stats40_noiris+blink_cal', 'logreg', 1, 42)  đoạn=0.514 (mF1 0.512)  1 phút=0.559  video=0.567
+  ('3class', 'stats40_noiris+blink_cal', 'logreg', 2, 42)  đoạn=0.441 (mF1 0.435)  1 phút=0.454  video=0.519
+  ('3class', 'stats40_noiris+blink_cal', 'logreg', 3, 42)  đoạn=0.457 (mF1 0.455)  1 phút=0.496  video=0.552
+  ('3class', 'stats40_noiris+blink_cal', 'logreg', 4, 42)  đoạn=0.443 (mF1 0.440)  1 phút=0.523  video=0.536
+  ('3class', 'stats40_noiris+blink_cal', 'hgb', 0, 42)  đoạn=0.571 (mF1 0.573)  1 phút=0.580  video=0.667
+  ('3class', 'stats40_noiris+blink_cal', 'hgb', 1, 42)  đoạn=0.545 (mF1 0.536)  1 phút=0.551  video=0.600
+  ('3class', 'stats40_noiris+blink_cal', 'hgb', 2, 42)  đoạn=0.502 (mF1 0.503)  1 phút=0.562  video=0.593
+  ('3class', 'stats40_noiris+blink_cal', 'hgb', 3, 42)  đoạn=0.556 (mF1 0.556)  1 phút=0.622  video=0.724
+  ('3class', 'stats40_noiris+blink_cal', 'hgb', 4, 42)  đoạn=0.466 (mF1 0.465)  1 phút=0.480  video=0.571
+  ('alert_vs_drowsy', 'stats80', 'logreg', 0, 42)  đoạn=0.597 (mF1 0.597)  1 phút=0.613  video=0.611
+  ('alert_vs_drowsy', 'stats80', 'logreg', 1, 42)  đoạn=0.676 (mF1 0.632)  1 phút=0.698  video=0.650
+  ('alert_vs_drowsy', 'stats80', 'logreg', 2, 42)  đoạn=0.594 (mF1 0.539)  1 phút=0.605  video=0.556
+  ('alert_vs_drowsy', 'stats80', 'logreg', 3, 42)  đoạn=0.538 (mF1 0.532)  1 phút=0.574  video=0.526
+  ('alert_vs_drowsy', 'stats80', 'logreg', 4, 42)  đoạn=0.639 (mF1 0.622)  1 phút=0.685  video=0.737
+  ('alert_vs_drowsy', 'stats80', 'hgb', 0, 42)  đoạn=0.560 (mF1 0.560)  1 phút=0.577  video=0.556
+  ('alert_vs_drowsy', 'stats80', 'hgb', 1, 42)  đoạn=0.712 (mF1 0.679)  1 phút=0.733  video=0.700
+  ('alert_vs_drowsy', 'stats80', 'hgb', 2, 42)  đoạn=0.554 (mF1 0.530)  1 phút=0.535  video=0.556
+  ('alert_vs_drowsy', 'stats80', 'hgb', 3, 42)  đoạn=0.514 (mF1 0.503)  1 phút=0.512  video=0.526
+  ('alert_vs_drowsy', 'stats80', 'hgb', 4, 42)  đoạn=0.601 (mF1 0.594)  1 phút=0.593  video=0.632
+  ('alert_vs_drowsy', 'blink', 'logreg', 0, 42)  đoạn=0.620 (mF1 0.586)  1 phút=0.663  video=0.722
+  ('alert_vs_drowsy', 'blink', 'logreg', 1, 42)  đoạn=0.758 (mF1 0.740)  1 phút=0.802  video=0.800
+  ('alert_vs_drowsy', 'blink', 'logreg', 2, 42)  đoạn=0.571 (mF1 0.554)  1 phút=0.611  video=0.556
+  ('alert_vs_drowsy', 'blink', 'logreg', 3, 42)  đoạn=0.617 (mF1 0.607)  1 phút=0.605  video=0.632
+  ('alert_vs_drowsy', 'blink', 'logreg', 4, 42)  đoạn=0.628 (mF1 0.627)  1 phút=0.728  video=0.842
+  ('alert_vs_drowsy', 'blink', 'hgb', 0, 42)  đoạn=0.625 (mF1 0.578)  1 phút=0.663  video=0.611
+  ('alert_vs_drowsy', 'blink', 'hgb', 1, 42)  đoạn=0.615 (mF1 0.599)  1 phút=0.657  video=0.700
+  ('alert_vs_drowsy', 'blink', 'hgb', 2, 42)  đoạn=0.611 (mF1 0.591)  1 phút=0.624  video=0.667
+  ('alert_vs_drowsy', 'blink', 'hgb', 3, 42)  đoạn=0.558 (mF1 0.538)  1 phút=0.562  video=0.737
+  ('alert_vs_drowsy', 'blink', 'hgb', 4, 42)  đoạn=0.622 (mF1 0.612)  1 phút=0.710  video=0.789
+  ('alert_vs_drowsy', 'stats80_cal', 'logreg', 0, 42)  đoạn=0.654 (mF1 0.654)  1 phút=0.687  video=0.778
+  ('alert_vs_drowsy', 'stats80_cal', 'logreg', 1, 42)  đoạn=0.762 (mF1 0.758)  1 phút=0.855  video=0.900
+  ('alert_vs_drowsy', 'stats80_cal', 'logreg', 2, 42)  đoạn=0.657 (mF1 0.657)  1 phút=0.707  video=0.778
+  ('alert_vs_drowsy', 'stats80_cal', 'logreg', 3, 42)  đoạn=0.632 (mF1 0.632)  1 phút=0.685  video=0.684
+  ('alert_vs_drowsy', 'stats80_cal', 'logreg', 4, 42)  đoạn=0.524 (mF1 0.518)  1 phút=0.525  video=0.632
+  ('alert_vs_drowsy', 'stats80_cal', 'hgb', 0, 42)  đoạn=0.748 (mF1 0.745)  1 phút=0.755  video=0.833
+  ('alert_vs_drowsy', 'stats80_cal', 'hgb', 1, 42)  đoạn=0.969 (mF1 0.967)  1 phút=0.971  video=1.000
+  ('alert_vs_drowsy', 'stats80_cal', 'hgb', 2, 42)  đoạn=0.802 (mF1 0.801)  1 phút=0.815  video=0.833
+  ('alert_vs_drowsy', 'stats80_cal', 'hgb', 3, 42)  đoạn=0.883 (mF1 0.882)  1 phút=0.907  video=0.947
+  ('alert_vs_drowsy', 'stats80_cal', 'hgb', 4, 42)  đoạn=0.766 (mF1 0.765)  1 phút=0.790  video=0.842
+  ('alert_vs_drowsy', 'blink_cal', 'logreg', 0, 42)  đoạn=0.668 (mF1 0.667)  1 phút=0.687  video=0.722
+  ('alert_vs_drowsy', 'blink_cal', 'logreg', 1, 42)  đoạn=0.828 (mF1 0.818)  1 phút=0.907  video=0.900
+  ('alert_vs_drowsy', 'blink_cal', 'logreg', 2, 42)  đoạn=0.726 (mF1 0.723)  1 phút=0.809  video=0.944
+  ('alert_vs_drowsy', 'blink_cal', 'logreg', 3, 42)  đoạn=0.660 (mF1 0.660)  1 phút=0.735  video=0.842
+  ('alert_vs_drowsy', 'blink_cal', 'logreg', 4, 42)  đoạn=0.655 (mF1 0.650)  1 phút=0.691  video=0.684
+  ('alert_vs_drowsy', 'blink_cal', 'hgb', 0, 42)  đoạn=0.715 (mF1 0.711)  1 phút=0.773  video=0.778
+  ('alert_vs_drowsy', 'blink_cal', 'hgb', 1, 42)  đoạn=0.819 (mF1 0.814)  1 phút=0.843  video=0.950
+  ('alert_vs_drowsy', 'blink_cal', 'hgb', 2, 42)  đoạn=0.703 (mF1 0.702)  1 phút=0.758  video=0.833
+  ('alert_vs_drowsy', 'blink_cal', 'hgb', 3, 42)  đoạn=0.754 (mF1 0.754)  1 phút=0.827  video=0.947
+  ('alert_vs_drowsy', 'blink_cal', 'hgb', 4, 42)  đoạn=0.685 (mF1 0.677)  1 phút=0.735  video=0.789
+  ('alert_vs_drowsy', 'stats80+blink', 'logreg', 0, 42)  đoạn=0.654 (mF1 0.651)  1 phút=0.712  video=0.722
+  ('alert_vs_drowsy', 'stats80+blink', 'logreg', 1, 42)  đoạn=0.711 (mF1 0.671)  1 phút=0.756  video=0.700
+  ('alert_vs_drowsy', 'stats80+blink', 'logreg', 2, 42)  đoạn=0.617 (mF1 0.588)  1 phút=0.669  video=0.611
+  ('alert_vs_drowsy', 'stats80+blink', 'logreg', 3, 42)  đoạn=0.498 (mF1 0.497)  1 phút=0.481  video=0.474
+  ('alert_vs_drowsy', 'stats80+blink', 'logreg', 4, 42)  đoạn=0.614 (mF1 0.606)  1 phút=0.642  video=0.737
+  ('alert_vs_drowsy', 'stats80+blink', 'hgb', 0, 42)  đoạn=0.624 (mF1 0.622)  1 phút=0.687  video=0.667
+  ('alert_vs_drowsy', 'stats80+blink', 'hgb', 1, 42)  đoạn=0.661 (mF1 0.623)  1 phút=0.663  video=0.600
+  ('alert_vs_drowsy', 'stats80+blink', 'hgb', 2, 42)  đoạn=0.601 (mF1 0.564)  1 phút=0.573  video=0.500
+  ('alert_vs_drowsy', 'stats80+blink', 'hgb', 3, 42)  đoạn=0.509 (mF1 0.495)  1 phút=0.519  video=0.474
+  ('alert_vs_drowsy', 'stats80+blink', 'hgb', 4, 42)  đoạn=0.580 (mF1 0.572)  1 phút=0.605  video=0.526
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'logreg', 0, 42)  đoạn=0.617 (mF1 0.617)  1 phút=0.644  video=0.722
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'logreg', 1, 42)  đoạn=0.803 (mF1 0.799)  1 phút=0.855  video=0.900
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'logreg', 2, 42)  đoạn=0.668 (mF1 0.668)  1 phút=0.713  video=0.722
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'logreg', 3, 42)  đoạn=0.658 (mF1 0.657)  1 phút=0.667  video=0.789
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'logreg', 4, 42)  đoạn=0.548 (mF1 0.545)  1 phút=0.525  video=0.684
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'hgb', 0, 42)  đoạn=0.772 (mF1 0.769)  1 phút=0.785  video=0.833
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'hgb', 1, 42)  đoạn=0.969 (mF1 0.967)  1 phút=0.977  video=1.000
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'hgb', 2, 42)  đoạn=0.811 (mF1 0.811)  1 phút=0.828  video=0.833
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'hgb', 3, 42)  đoạn=0.898 (mF1 0.897)  1 phút=0.920  video=0.947
+  ('alert_vs_drowsy', 'stats80+blink_cal', 'hgb', 4, 42)  đoạn=0.727 (mF1 0.727)  1 phút=0.716  video=0.789
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'logreg', 0, 42)  đoạn=0.724 (mF1 0.719)  1 phút=0.742  video=0.778
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'logreg', 1, 42)  đoạn=0.759 (mF1 0.752)  1 phút=0.826  video=0.850
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'logreg', 2, 42)  đoạn=0.642 (mF1 0.641)  1 phút=0.688  video=0.778
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'logreg', 3, 42)  đoạn=0.643 (mF1 0.641)  1 phút=0.698  video=0.684
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'logreg', 4, 42)  đoạn=0.593 (mF1 0.592)  1 phút=0.611  video=0.684
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'hgb', 0, 42)  đoạn=0.811 (mF1 0.803)  1 phút=0.822  video=0.778
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'hgb', 1, 42)  đoạn=0.880 (mF1 0.877)  1 phút=0.895  video=0.950
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'hgb', 2, 42)  đoạn=0.693 (mF1 0.693)  1 phút=0.732  video=0.722
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'hgb', 3, 42)  đoạn=0.808 (mF1 0.803)  1 phút=0.833  video=0.895
+  ('alert_vs_drowsy', 'stats40_noiris_cal', 'hgb', 4, 42)  đoạn=0.743 (mF1 0.742)  1 phút=0.765  video=0.789
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 0, 42)  đoạn=0.682 (mF1 0.680)  1 phút=0.718  video=0.778
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 1, 42)  đoạn=0.798 (mF1 0.792)  1 phút=0.860  video=0.900
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 2, 42)  đoạn=0.653 (mF1 0.652)  1 phút=0.726  video=0.833
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 3, 42)  đoạn=0.645 (mF1 0.645)  1 phút=0.654  video=0.737
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 4, 42)  đoạn=0.595 (mF1 0.595)  1 phút=0.623  video=0.737
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 0, 42)  đoạn=0.781 (mF1 0.776)  1 phút=0.773  video=0.778
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 1, 42)  đoạn=0.872 (mF1 0.870)  1 phút=0.872  video=0.950
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 2, 42)  đoạn=0.723 (mF1 0.723)  1 phút=0.783  video=0.778
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 3, 42)  đoạn=0.815 (mF1 0.812)  1 phút=0.864  video=0.895
+  ('alert_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 4, 42)  đoạn=0.751 (mF1 0.750)  1 phút=0.772  video=0.789
+  ('lowvig_vs_drowsy', 'stats80', 'logreg', 0, 42)  đoạn=0.493 (mF1 0.491)  1 phút=0.521  video=0.556
+  ('lowvig_vs_drowsy', 'stats80', 'logreg', 1, 42)  đoạn=0.577 (mF1 0.574)  1 phút=0.591  video=0.650
+  ('lowvig_vs_drowsy', 'stats80', 'logreg', 2, 42)  đoạn=0.488 (mF1 0.488)  1 phút=0.438  video=0.444
+  ('lowvig_vs_drowsy', 'stats80', 'logreg', 3, 42)  đoạn=0.559 (mF1 0.544)  1 phút=0.551  video=0.526
+  ('lowvig_vs_drowsy', 'stats80', 'logreg', 4, 42)  đoạn=0.536 (mF1 0.533)  1 phút=0.541  video=0.526
+  ('lowvig_vs_drowsy', 'stats80', 'hgb', 0, 42)  đoạn=0.507 (mF1 0.507)  1 phút=0.505  video=0.500
+  ('lowvig_vs_drowsy', 'stats80', 'hgb', 1, 42)  đoạn=0.615 (mF1 0.615)  1 phút=0.616  video=0.650
+  ('lowvig_vs_drowsy', 'stats80', 'hgb', 2, 42)  đoạn=0.362 (mF1 0.361)  1 phút=0.341  video=0.333
+  ('lowvig_vs_drowsy', 'stats80', 'hgb', 3, 42)  đoạn=0.534 (mF1 0.533)  1 phút=0.525  video=0.526
+  ('lowvig_vs_drowsy', 'stats80', 'hgb', 4, 42)  đoạn=0.474 (mF1 0.474)  1 phút=0.485  video=0.474
+  ('lowvig_vs_drowsy', 'blink', 'logreg', 0, 42)  đoạn=0.525 (mF1 0.522)  1 phút=0.510  video=0.500
+  ('lowvig_vs_drowsy', 'blink', 'logreg', 1, 42)  đoạn=0.628 (mF1 0.627)  1 phút=0.680  video=0.650
+  ('lowvig_vs_drowsy', 'blink', 'logreg', 2, 42)  đoạn=0.534 (mF1 0.534)  1 phút=0.524  video=0.500
+  ('lowvig_vs_drowsy', 'blink', 'logreg', 3, 42)  đoạn=0.552 (mF1 0.543)  1 phút=0.556  video=0.474
+  ('lowvig_vs_drowsy', 'blink', 'logreg', 4, 42)  đoạn=0.575 (mF1 0.551)  1 phút=0.619  video=0.632
+  ('lowvig_vs_drowsy', 'blink', 'hgb', 0, 42)  đoạn=0.558 (mF1 0.550)  1 phút=0.583  video=0.611
+  ('lowvig_vs_drowsy', 'blink', 'hgb', 1, 42)  đoạn=0.619 (mF1 0.618)  1 phút=0.650  video=0.750
+  ('lowvig_vs_drowsy', 'blink', 'hgb', 2, 42)  đoạn=0.537 (mF1 0.535)  1 phút=0.519  video=0.611
+  ('lowvig_vs_drowsy', 'blink', 'hgb', 3, 42)  đoạn=0.524 (mF1 0.517)  1 phút=0.576  video=0.632
+  ('lowvig_vs_drowsy', 'blink', 'hgb', 4, 42)  đoạn=0.602 (mF1 0.599)  1 phút=0.665  video=0.737
+  ('lowvig_vs_drowsy', 'stats80_cal', 'logreg', 0, 42)  đoạn=0.513 (mF1 0.512)  1 phút=0.500  video=0.556
+  ('lowvig_vs_drowsy', 'stats80_cal', 'logreg', 1, 42)  đoạn=0.600 (mF1 0.596)  1 phút=0.616  video=0.700
+  ('lowvig_vs_drowsy', 'stats80_cal', 'logreg', 2, 42)  đoạn=0.490 (mF1 0.489)  1 phút=0.492  video=0.389
+  ('lowvig_vs_drowsy', 'stats80_cal', 'logreg', 3, 42)  đoạn=0.590 (mF1 0.590)  1 phút=0.596  video=0.579
+  ('lowvig_vs_drowsy', 'stats80_cal', 'logreg', 4, 42)  đoạn=0.553 (mF1 0.527)  1 phút=0.521  video=0.421
+  ('lowvig_vs_drowsy', 'stats80_cal', 'hgb', 0, 42)  đoạn=0.540 (mF1 0.539)  1 phút=0.547  video=0.556
+  ('lowvig_vs_drowsy', 'stats80_cal', 'hgb', 1, 42)  đoạn=0.600 (mF1 0.599)  1 phút=0.616  video=0.650
+  ('lowvig_vs_drowsy', 'stats80_cal', 'hgb', 2, 42)  đoạn=0.515 (mF1 0.515)  1 phút=0.530  video=0.611
+  ('lowvig_vs_drowsy', 'stats80_cal', 'hgb', 3, 42)  đoạn=0.585 (mF1 0.585)  1 phút=0.606  video=0.632
+  ('lowvig_vs_drowsy', 'stats80_cal', 'hgb', 4, 42)  đoạn=0.484 (mF1 0.476)  1 phút=0.474  video=0.474
+  ('lowvig_vs_drowsy', 'blink_cal', 'logreg', 0, 42)  đoạn=0.544 (mF1 0.516)  1 phút=0.542  video=0.611
+  ('lowvig_vs_drowsy', 'blink_cal', 'logreg', 1, 42)  đoạn=0.700 (mF1 0.695)  1 phút=0.734  video=0.800
+  ('lowvig_vs_drowsy', 'blink_cal', 'logreg', 2, 42)  đoạn=0.546 (mF1 0.545)  1 phút=0.535  video=0.444
+  ('lowvig_vs_drowsy', 'blink_cal', 'logreg', 3, 42)  đoạn=0.556 (mF1 0.530)  1 phút=0.581  video=0.579
+  ('lowvig_vs_drowsy', 'blink_cal', 'logreg', 4, 42)  đoạn=0.572 (mF1 0.559)  1 phút=0.588  video=0.526
+  ('lowvig_vs_drowsy', 'blink_cal', 'hgb', 0, 42)  đoạn=0.527 (mF1 0.524)  1 phút=0.526  video=0.611
+  ('lowvig_vs_drowsy', 'blink_cal', 'hgb', 1, 42)  đoạn=0.672 (mF1 0.672)  1 phút=0.724  video=0.800
+  ('lowvig_vs_drowsy', 'blink_cal', 'hgb', 2, 42)  đoạn=0.448 (mF1 0.447)  1 phút=0.395  video=0.333
+  ('lowvig_vs_drowsy', 'blink_cal', 'hgb', 3, 42)  đoạn=0.506 (mF1 0.506)  1 phút=0.525  video=0.474
+  ('lowvig_vs_drowsy', 'blink_cal', 'hgb', 4, 42)  đoạn=0.528 (mF1 0.527)  1 phút=0.572  video=0.579
+  ('lowvig_vs_drowsy', 'stats80+blink', 'logreg', 0, 42)  đoạn=0.528 (mF1 0.528)  1 phút=0.547  video=0.556
+  ('lowvig_vs_drowsy', 'stats80+blink', 'logreg', 1, 42)  đoạn=0.613 (mF1 0.612)  1 phút=0.626  video=0.650
+  ('lowvig_vs_drowsy', 'stats80+blink', 'logreg', 2, 42)  đoạn=0.524 (mF1 0.518)  1 phút=0.503  video=0.500
+  ('lowvig_vs_drowsy', 'stats80+blink', 'logreg', 3, 42)  đoạn=0.553 (mF1 0.531)  1 phút=0.586  video=0.579
+  ('lowvig_vs_drowsy', 'stats80+blink', 'logreg', 4, 42)  đoạn=0.515 (mF1 0.506)  1 phút=0.536  video=0.474
+  ('lowvig_vs_drowsy', 'stats80+blink', 'hgb', 0, 42)  đoạn=0.473 (mF1 0.472)  1 phút=0.448  video=0.500
+  ('lowvig_vs_drowsy', 'stats80+blink', 'hgb', 1, 42)  đoạn=0.596 (mF1 0.596)  1 phút=0.611  video=0.650
+  ('lowvig_vs_drowsy', 'stats80+blink', 'hgb', 2, 42)  đoạn=0.350 (mF1 0.349)  1 phút=0.308  video=0.278
+  ('lowvig_vs_drowsy', 'stats80+blink', 'hgb', 3, 42)  đoạn=0.524 (mF1 0.523)  1 phút=0.530  video=0.474
+  ('lowvig_vs_drowsy', 'stats80+blink', 'hgb', 4, 42)  đoạn=0.539 (mF1 0.538)  1 phút=0.567  video=0.632
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'logreg', 0, 42)  đoạn=0.535 (mF1 0.534)  1 phút=0.562  video=0.611
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'logreg', 1, 42)  đoạn=0.612 (mF1 0.611)  1 phút=0.616  video=0.600
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'logreg', 2, 42)  đoạn=0.558 (mF1 0.558)  1 phút=0.546  video=0.500
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'logreg', 3, 42)  đoạn=0.556 (mF1 0.554)  1 phút=0.571  video=0.526
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'logreg', 4, 42)  đoạn=0.600 (mF1 0.579)  1 phút=0.603  video=0.632
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'hgb', 0, 42)  đoạn=0.519 (mF1 0.518)  1 phút=0.536  video=0.500
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'hgb', 1, 42)  đoạn=0.616 (mF1 0.614)  1 phút=0.645  video=0.650
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'hgb', 2, 42)  đoạn=0.453 (mF1 0.453)  1 phút=0.454  video=0.444
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'hgb', 3, 42)  đoạn=0.588 (mF1 0.588)  1 phút=0.601  video=0.632
+  ('lowvig_vs_drowsy', 'stats80+blink_cal', 'hgb', 4, 42)  đoạn=0.480 (mF1 0.469)  1 phút=0.459  video=0.421
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'logreg', 0, 42)  đoạn=0.539 (mF1 0.534)  1 phút=0.552  video=0.500
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'logreg', 1, 42)  đoạn=0.610 (mF1 0.609)  1 phút=0.650  video=0.700
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'logreg', 2, 42)  đoạn=0.575 (mF1 0.574)  1 phút=0.589  video=0.667
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'logreg', 3, 42)  đoạn=0.642 (mF1 0.638)  1 phút=0.672  video=0.684
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'logreg', 4, 42)  đoạn=0.547 (mF1 0.531)  1 phút=0.526  video=0.474
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'hgb', 0, 42)  đoạn=0.603 (mF1 0.591)  1 phút=0.646  video=0.556
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'hgb', 1, 42)  đoạn=0.546 (mF1 0.546)  1 phút=0.537  video=0.550
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'hgb', 2, 42)  đoạn=0.562 (mF1 0.550)  1 phút=0.611  video=0.611
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'hgb', 3, 42)  đoạn=0.657 (mF1 0.656)  1 phút=0.702  video=0.684
+  ('lowvig_vs_drowsy', 'stats40_noiris_cal', 'hgb', 4, 42)  đoạn=0.541 (mF1 0.539)  1 phút=0.557  video=0.579
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 0, 42)  đoạn=0.552 (mF1 0.545)  1 phút=0.521  video=0.556
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 1, 42)  đoạn=0.608 (mF1 0.607)  1 phút=0.631  video=0.600
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 2, 42)  đoạn=0.621 (mF1 0.621)  1 phút=0.622  video=0.722
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 3, 42)  đoạn=0.641 (mF1 0.633)  1 phút=0.702  video=0.737
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'logreg', 4, 42)  đoạn=0.582 (mF1 0.566)  1 phút=0.608  video=0.632
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 0, 42)  đoạn=0.602 (mF1 0.597)  1 phút=0.641  video=0.611
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 1, 42)  đoạn=0.600 (mF1 0.598)  1 phút=0.591  video=0.550
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 2, 42)  đoạn=0.536 (mF1 0.531)  1 phút=0.519  video=0.500
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 3, 42)  đoạn=0.616 (mF1 0.616)  1 phút=0.641  video=0.632
+  ('lowvig_vs_drowsy', 'stats40_noiris+blink_cal', 'hgb', 4, 42)  đoạn=0.531 (mF1 0.522)  1 phút=0.505  video=0.474
+
+=== TỔNG HỢP (so với L0, mean ± std qua fold × seed) ===
+alert_vs_drowsy|stats80_cal|hgb          đoạn=0.833±0.082 1phút=0.848±0.080 video=0.891±0.069
+alert_vs_drowsy|stats80+blink_cal|hgb    đoạn=0.835±0.087 1phút=0.845±0.093 video=0.881±0.079
+alert_vs_drowsy|blink_cal|hgb            đoạn=0.735±0.048 1phút=0.787±0.041 video=0.860±0.075
+alert_vs_drowsy|stats40_noiris+blink_cal|hgb đoạn=0.788±0.052 1phút=0.813±0.045 video=0.838±0.071
+alert_vs_drowsy|stats40_noiris_cal|hgb   đoạn=0.787±0.064 1phút=0.810±0.057 video=0.827±0.083
+alert_vs_drowsy|blink_cal|logreg         đoạn=0.707±0.065 1phút=0.766±0.083 video=0.819±0.100
+alert_vs_drowsy|stats40_noiris+blink_cal|logreg đoạn=0.675±0.068 1phút=0.716±0.082 video=0.797±0.063
+alert_vs_drowsy|stats80+blink_cal|logreg đoạn=0.659±0.084 1phút=0.681±0.107 video=0.764±0.076
+alert_vs_drowsy|stats40_noiris_cal|logreg đoạn=0.672±0.060 1phút=0.713±0.070 video=0.755±0.063
+alert_vs_drowsy|stats80_cal|logreg       đoạn=0.646±0.076 1phút=0.692±0.105 video=0.754±0.092
+alert_vs_drowsy|blink|logreg             đoạn=0.639±0.063 1phút=0.682±0.075 video=0.710±0.106
+alert_vs_drowsy|blink|hgb                đoạn=0.606±0.025 1phút=0.643±0.049 video=0.701±0.061
+lowvig_vs_drowsy|blink|hgb               đoạn=0.568±0.037 1phút=0.599±0.053 video=0.668±0.062
+lowvig_vs_drowsy|stats40_noiris+blink_cal|logreg đoạn=0.601±0.031 1phút=0.617±0.058 video=0.649±0.070
+alert_vs_drowsy|stats80+blink|logreg     đoạn=0.619±0.070 1phút=0.652±0.094 video=0.649±0.098
+3class|stats80_cal|hgb                   đoạn=0.558±0.052 1phút=0.580±0.066 video=0.643±0.063
+3class|stats40_noiris+blink_cal|hgb      đoạn=0.528±0.038 1phút=0.559±0.046 video=0.631±0.056
+alert_vs_drowsy|stats80|logreg           đoạn=0.609±0.046 1phút=0.635±0.048 video=0.616±0.074
+lowvig_vs_drowsy|stats40_noiris_cal|logreg đoạn=0.582±0.039 1phút=0.598±0.056 video=0.605±0.097
+3class|stats40_noiris_cal|hgb            đoạn=0.522±0.032 1phút=0.549±0.031 video=0.603±0.048
+3class|stats80+blink_cal|hgb             đoạn=0.552±0.086 1phút=0.573±0.107 video=0.597±0.132
+lowvig_vs_drowsy|stats40_noiris_cal|hgb  đoạn=0.582±0.043 1phút=0.610±0.060 video=0.596±0.049
+alert_vs_drowsy|stats80|hgb              đoạn=0.588±0.068 1phút=0.590±0.077 video=0.594±0.064
+lowvig_vs_drowsy|blink_cal|logreg        đoạn=0.584±0.059 1phút=0.596±0.072 video=0.592±0.118
+lowvig_vs_drowsy|stats80_cal|hgb         đoạn=0.545±0.043 1phút=0.555±0.052 video=0.584±0.064
+lowvig_vs_drowsy|stats80+blink_cal|logreg đoạn=0.572±0.029 1phút=0.580±0.026 video=0.574±0.051
+3class|blink_cal|hgb                     đoạn=0.454±0.065 1phút=0.499±0.098 video=0.571±0.103
+lowvig_vs_drowsy|blink_cal|hgb           đoạn=0.536±0.074 1phút=0.548±0.106 video=0.559±0.155
+alert_vs_drowsy|stats80+blink|hgb        đoạn=0.595±0.051 1phút=0.609±0.061 video=0.553±0.071
+lowvig_vs_drowsy|stats40_noiris+blink_cal|hgb đoạn=0.577±0.036 1phút=0.579±0.058 video=0.553±0.061
+lowvig_vs_drowsy|stats80+blink|logreg    đoạn=0.547±0.035 1phút=0.559±0.042 video=0.552±0.062
+lowvig_vs_drowsy|blink|logreg            đoạn=0.563±0.037 1phút=0.578±0.063 video=0.551±0.074
+3class|stats80+blink_cal|logreg          đoạn=0.458±0.045 1phút=0.481±0.074 video=0.551±0.081
+3class|stats40_noiris+blink_cal|logreg   đoạn=0.468±0.028 1phút=0.505±0.035 video=0.546±0.017
+lowvig_vs_drowsy|stats80|logreg          đoạn=0.531±0.035 1phút=0.528±0.051 video=0.541±0.066
+lowvig_vs_drowsy|stats80+blink_cal|hgb   đoạn=0.531±0.062 1phút=0.539±0.076 video=0.529±0.095
+lowvig_vs_drowsy|stats80_cal|logreg      đoạn=0.549±0.043 1phút=0.545±0.051 video=0.529±0.113
+3class|stats80_cal|logreg                đoạn=0.435±0.050 1phút=0.443±0.069 video=0.517±0.072
+3class|stats40_noiris_cal|logreg         đoạn=0.445±0.024 1phút=0.467±0.034 video=0.516±0.068
+lowvig_vs_drowsy|stats80+blink|hgb       đoạn=0.496±0.083 1phút=0.493±0.107 video=0.507±0.134
+lowvig_vs_drowsy|stats80|hgb             đoạn=0.499±0.083 1phút=0.494±0.089 video=0.497±0.102
+3class|blink|logreg                      đoạn=0.419±0.030 1phút=0.458±0.052 video=0.466±0.079
+3class|stats80+blink|logreg              đoạn=0.423±0.046 1phút=0.443±0.048 video=0.462±0.077
+3class|stats80|logreg                    đoạn=0.415±0.028 1phút=0.440±0.058 video=0.453±0.065
+3class|blink|hgb                         đoạn=0.421±0.023 1phút=0.455±0.028 video=0.453±0.045
+3class|blink_cal|logreg                  đoạn=0.438±0.055 1phút=0.470±0.061 video=0.446±0.105
+3class|stats80+blink|hgb                 đoạn=0.388±0.049 1phút=0.396±0.055 video=0.402±0.084
+3class|stats80|hgb                       đoạn=0.368±0.066 1phút=0.371±0.064 video=0.359±0.078
+[run] xong sau 105.9s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261022_200228_uta_calib_shallow\metrics.json

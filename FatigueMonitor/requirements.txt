@@ -1,0 +1,61 @@
+# ===========================================================================
+# ViBED-Net Fatigue Monitor — phụ thuộc (WINDOWS). macOS: xem requirements-mac.txt
+# ===========================================================================
+# Bản 2026-10 KHÔNG cần torch / torchvision / scikit-learn nữa: mô hình là mảng numpy
+# (models/*.npz) xuất bằng research_v2/EXPORT_APP_MODELS.bat. Môi trường cũ đã có torch
+# vẫn chạy bình thường — chỉ là không dùng tới.
+#
+#     python -m pip install -r requirements.txt
+#
+# ---------------------------------------------------------------------------
+# Giao diện
+# ---------------------------------------------------------------------------
+PySide6>=6.5,<7            # Qt 6. Dùng PyQt6 cũng được nhưng phải sửa dòng import.
+pyqtgraph>=0.13            # biểu đồ thời gian thực, nhẹ hơn matplotlib rất nhiều
+
+# ---------------------------------------------------------------------------
+# Thị giác máy tính
+# ---------------------------------------------------------------------------
+opencv-python>=4.8,<4.12   # đọc webcam, vẽ overlay (4.12+ đòi numpy 2 — xung đột MediaPipe)
+
+# ⚠️⚠️ ĐỌC KỸ TRƯỚC KHI SỬA DÒNG mediapipe ⚠️⚠️
+#
+# ĐÃ ĐO TRỰC TIẾP: mediapipe 0.10.32 KHÔNG còn API Solutions. Nội dung gói chỉ còn
+#     mediapipe/ -> __init__.py, modules/, tasks/
+# không có `python/`, không có `solutions`. Google xoá Solutions từ trong chính dòng
+# 0.10.3x, KHÔNG phải đợi tới 1.0. Ghim "<1.0" là CHƯA ĐỦ — pip vẫn lấy 0.10.35 và hỏng.
+#
+# Triệu chứng khi dính phải: app mở bình thường, bấm BẮT ĐẦU thì chết với
+#     AttributeError: module 'mediapipe' has no attribute 'solutions'
+#     ModuleNotFoundError: No module named 'mediapipe.python'
+#
+# Vì sao KHÔNG chuyển sang API Tasks mới: toàn bộ đặc trưng huấn luyện sinh ra từ đúng
+# FaceMesh(refine_landmarks=True, min_detection_confidence=0.5) của 0.10.x. `FaceLandmarker`
+# của Tasks tuy cũng trả 478 điểm cùng topology nhưng khác mặc định về ngưỡng phát hiện,
+# làm mượt theo thời gian và tiền xử lý -> vector 8 chiều lệch phân phối so với lúc train,
+# mà lệch ÂM THẦM, không có gì báo. Giữ 0.10.x = giữ đúng điều kiện thí nghiệm.
+#
+# ĐÃ KIỂM CHỨNG TRÊN MÁY THẬT (Windows 10/11, Python 3.10.11, RTX 4060):
+#   0.10.35 -> ❌ không có mediapipe.python
+#   0.10.32 -> ❌ không có mediapipe.python  (đo trên Linux, Python 3.11)
+#   0.10.21 -> ✅ tạo được FaceMesh(refine_landmarks=True, min_detection_confidence=0.5)
+# Ghim CHÍNH XÁC, không dùng dải: bản nào nằm giữa 0.10.21 và 0.10.32 chưa được thử.
+#
+# Nếu một ngày bản này không còn tải được: `python tools\fix_mediapipe.py --fix`
+# sẽ tự dò bản cũ hơn còn chạy được.
+mediapipe==0.10.21             # Face Mesh + Iris — BẮT BUỘC bản còn API Solutions
+
+numpy>=1.24,<2             # mediapipe 0.10.x chưa hợp với numpy 2.x ở mọi bản
+
+# ---------------------------------------------------------------------------
+# Tuỳ chọn
+# ---------------------------------------------------------------------------
+# (âm thanh: Windows dùng winsound, macOS dùng afplay có sẵn — không cần gói nào)
+
+# Chống giả mạo — tín hiệu ④ "kết cấu" (MiniFASNet). KHÔNG bắt buộc: thiếu gói này hoặc
+# thiếu file models/minifasnet_v2_2.7_80x80.onnx thì LivenessDetector vẫn chạy bằng chớp
+# mắt + cử động cơ mặt + độ sâu 3D. Bản CPU là đủ (mô hình ~0,4 M tham số, ~1 ms/lần).
+# Tạo file ONNX: python tools/export_minifasnet_onnx.py --repo <thư mục Silent-Face-Anti-Spoofing>
+# onnxruntime>=1.16
+
+# Đọc file video .mp4/.avi/.mov: opencv-python đã kèm FFmpeg trên Windows — không cần gì thêm.

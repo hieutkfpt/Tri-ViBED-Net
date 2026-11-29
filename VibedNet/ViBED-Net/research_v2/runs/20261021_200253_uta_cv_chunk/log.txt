@@ -1,0 +1,71 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261021_200253_uta_cv_chunk
+index: 8777 đoạn, dùng 8777 đoạn có đặc trưng
+nạp đặc trưng vào RAM trong 26s
+fold 0: train=5616 (48 người) val=1405 test=1756 (48 người)
+fold 1: train=5616 (48 người) val=1405 test=1756 (48 người)
+fold 2: train=5617 (48 người) val=1405 test=1755 (48 người)
+fold 3: train=5617 (48 người) val=1405 test=1755 (48 người)
+fold 4: train=5617 (48 người) val=1405 test=1755 (48 người)
+  ('tri', 'nb_lstm', 'L1', 0, 42)  acc(L1)=0.8144 mF1(L1)=0.8181  acc(L0)=0.7768 mF1(L0)=0.7833
+  ('tri', 'nb_lstm', 'L1', 0, 7)  acc(L1)=0.8098 mF1(L1)=0.8115  acc(L0)=0.7659 mF1(L0)=0.7719
+  ('tri', 'nb_lstm', 'L1', 1, 42)  acc(L1)=0.8161 mF1(L1)=0.8180  acc(L0)=0.7870 mF1(L0)=0.7927
+  ('tri', 'nb_lstm', 'L1', 1, 7)  acc(L1)=0.8263 mF1(L1)=0.8256  acc(L0)=0.7688 mF1(L0)=0.7738
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L1', 2, 42)  acc(L1)=0.8222 mF1(L1)=0.8253  acc(L0)=0.7692 mF1(L0)=0.7758
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L1', 2, 7)  acc(L1)=0.8279 mF1(L1)=0.8312  acc(L0)=0.7846 mF1(L0)=0.7906
+  ('tri', 'nb_lstm', 'L1', 3, 42)  acc(L1)=0.7994 mF1(L1)=0.8005  acc(L0)=0.7447 mF1(L0)=0.7486
+  ('tri', 'nb_lstm', 'L1', 3, 7)  acc(L1)=0.8074 mF1(L1)=0.8068  acc(L0)=0.7128 mF1(L0)=0.7200
+  ('tri', 'nb_lstm', 'L1', 4, 42)  acc(L1)=0.8188 mF1(L1)=0.8179  acc(L0)=0.7749 mF1(L0)=0.7795
+  ('tri', 'nb_lstm', 'L1', 4, 7)  acc(L1)=0.8177 mF1(L1)=0.8181  acc(L0)=0.7766 mF1(L0)=0.7814
+  ('physio', 'nb_lstm', 'L1', 0, 42)  acc(L1)=0.6202 mF1(L1)=0.5763  acc(L0)=0.4915 mF1(L0)=0.4727
+  ('physio', 'nb_lstm', 'L1', 0, 7)  acc(L1)=0.6452 mF1(L1)=0.5599  acc(L0)=0.4789 mF1(L0)=0.4377
+  ('physio', 'nb_lstm', 'L1', 1, 42)  acc(L1)=0.6441 mF1(L1)=0.5830  acc(L0)=0.4738 mF1(L0)=0.4531
+  ('physio', 'nb_lstm', 'L1', 1, 7)  acc(L1)=0.6538 mF1(L1)=0.5726  acc(L0)=0.4869 mF1(L0)=0.4474
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L1', 2, 42)  acc(L1)=0.6302 mF1(L1)=0.5677  acc(L0)=0.4678 mF1(L0)=0.4470
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L1', 2, 7)  acc(L1)=0.6330 mF1(L1)=0.5496  acc(L0)=0.4575 mF1(L0)=0.4193
+  ('physio', 'nb_lstm', 'L1', 3, 42)  acc(L1)=0.6399 mF1(L1)=0.5835  acc(L0)=0.4581 mF1(L0)=0.4391
+  ('physio', 'nb_lstm', 'L1', 3, 7)  acc(L1)=0.6353 mF1(L1)=0.5822  acc(L0)=0.4587 mF1(L0)=0.4410
+  ('physio', 'nb_lstm', 'L1', 4, 42)  acc(L1)=0.6689 mF1(L1)=0.5992  acc(L0)=0.5048 mF1(L0)=0.4728
+  ('physio', 'nb_lstm', 'L1', 4, 7)  acc(L1)=0.6484 mF1(L1)=0.5811  acc(L0)=0.4769 mF1(L0)=0.4470
+  ('dual', 'nb_lstm', 'L1', 0, 42)  acc(L1)=0.8183 mF1(L1)=0.8209  acc(L0)=0.7893 mF1(L0)=0.7931
+  ('dual', 'nb_lstm', 'L1', 0, 7)  acc(L1)=0.8155 mF1(L1)=0.8198  acc(L0)=0.8030 mF1(L0)=0.8072
+  ('dual', 'nb_lstm', 'L1', 1, 42)  acc(L1)=0.8178 mF1(L1)=0.8196  acc(L0)=0.8104 mF1(L0)=0.8135
+  ('dual', 'nb_lstm', 'L1', 1, 7)  acc(L1)=0.8149 mF1(L1)=0.8173  acc(L0)=0.7978 mF1(L0)=0.8029
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L1', 2, 42)  acc(L1)=0.8245 mF1(L1)=0.8265  acc(L0)=0.7618 mF1(L0)=0.7683
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L1', 2, 7)  acc(L1)=0.8211 mF1(L1)=0.8221  acc(L0)=0.7533 mF1(L0)=0.7593
+  ('dual', 'nb_lstm', 'L1', 3, 42)  acc(L1)=0.8108 mF1(L1)=0.8119  acc(L0)=0.7601 mF1(L0)=0.7649
+  ('dual', 'nb_lstm', 'L1', 3, 7)  acc(L1)=0.8068 mF1(L1)=0.8091  acc(L0)=0.7704 mF1(L0)=0.7741
+  ('dual', 'nb_lstm', 'L1', 4, 42)  acc(L1)=0.8108 mF1(L1)=0.8139  acc(L0)=0.7840 mF1(L0)=0.7901
+  ('dual', 'nb_lstm', 'L1', 4, 7)  acc(L1)=0.8074 mF1(L1)=0.8115  acc(L0)=0.7943 mF1(L0)=0.7999
+  ('tri', 'nb_lstm', 'L0', 0, 42)  acc(L1)=0.7466 mF1(L1)=0.7539  acc(L0)=0.9932 mF1(L0)=0.9932
+  ('tri', 'nb_lstm', 'L0', 0, 7)  acc(L1)=0.7477 mF1(L1)=0.7552  acc(L0)=0.9943 mF1(L0)=0.9943
+  ('tri', 'nb_lstm', 'L0', 1, 42)  acc(L1)=0.7506 mF1(L1)=0.7564  acc(L0)=0.9886 mF1(L0)=0.9886
+  ('tri', 'nb_lstm', 'L0', 1, 7)  acc(L1)=0.7517 mF1(L1)=0.7579  acc(L0)=0.9903 mF1(L0)=0.9903
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L0', 2, 42)  acc(L1)=0.7425 mF1(L1)=0.7502  acc(L0)=0.9966 mF1(L0)=0.9966
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L0', 2, 7)  acc(L1)=0.7413 mF1(L1)=0.7493  acc(L0)=0.9937 mF1(L0)=0.9937
+  ('tri', 'nb_lstm', 'L0', 3, 42)  acc(L1)=0.7613 mF1(L1)=0.7678  acc(L0)=0.9949 mF1(L0)=0.9949
+  ('tri', 'nb_lstm', 'L0', 3, 7)  acc(L1)=0.7590 mF1(L1)=0.7655  acc(L0)=0.9932 mF1(L0)=0.9932
+  ('tri', 'nb_lstm', 'L0', 4, 42)  acc(L1)=0.7447 mF1(L1)=0.7519  acc(L0)=0.9880 mF1(L0)=0.9880
+  ('tri', 'nb_lstm', 'L0', 4, 7)  acc(L1)=0.7499 mF1(L1)=0.7568  acc(L0)=0.9932 mF1(L0)=0.9932
+
+=== TỔNG HỢP (mean ± std qua fold x seed) ===
+tri|nb_lstm|L1                   L1: acc=0.8160±0.0083 mF1=0.8173 | L0: acc=0.7661±0.0210 mF1=0.7717
+physio|nb_lstm|L1                L1: acc=0.6419±0.0129 mF1=0.5755 | L0: acc=0.4755±0.0149 mF1=0.4477
+dual|nb_lstm|L1                  L1: acc=0.8148±0.0055 mF1=0.8173 | L0: acc=0.7824±0.0188 mF1=0.7873
+tri|nb_lstm|L0                   L1: acc=0.7495±0.0062 mF1=0.7565 | L0: acc=0.9926±0.0026 mF1=0.9926
+[run] xong sau 4585.3s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261021_200253_uta_cv_chunk\metrics.json

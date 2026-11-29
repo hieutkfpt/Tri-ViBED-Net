@@ -1,0 +1,233 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261021_064925_uta_cv_main
+index: 8777 đoạn, dùng 8777 đoạn có đặc trưng
+nạp đặc trưng vào RAM trong 1s
+fold 0: train=5590 (31 người) val=1462 test=1725 (9 người)
+fold 1: train=5527 (30 người) val=1429 test=1821 (10 người)
+fold 2: train=5758 (31 người) val=1348 test=1671 (9 người)
+fold 3: train=5848 (31 người) val=1095 test=1834 (10 người)
+fold 4: train=5547 (30 người) val=1504 test=1726 (10 người)
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L1', 0, 42)  acc(L1)=0.3374 mF1(L1)=0.2754  acc(L0)=0.3055 mF1(L0)=0.2576
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L1', 0, 7)  acc(L1)=0.3432 mF1(L1)=0.3365  acc(L0)=0.3055 mF1(L0)=0.3026
+  ('tri', 'nb_lstm', 'L1', 1, 42)  acc(L1)=0.4503 mF1(L1)=0.3930  acc(L0)=0.3493 mF1(L0)=0.3392
+  ('tri', 'nb_lstm', 'L1', 1, 7)  acc(L1)=0.3531 mF1(L1)=0.2835  acc(L0)=0.2910 mF1(L0)=0.2700
+  ('tri', 'nb_lstm', 'L1', 2, 42)  acc(L1)=0.3537 mF1(L1)=0.3516  acc(L0)=0.3423 mF1(L0)=0.3431
+  ('tri', 'nb_lstm', 'L1', 2, 7)  acc(L1)=0.4423 mF1(L1)=0.3066  acc(L0)=0.3716 mF1(L0)=0.3003
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L1', 3, 42)  acc(L1)=0.4362 mF1(L1)=0.3021  acc(L0)=0.3724 mF1(L0)=0.3103
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L1', 3, 7)  acc(L1)=0.3746 mF1(L1)=0.3034  acc(L0)=0.3015 mF1(L0)=0.2632
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L1', 4, 42)  acc(L1)=0.4293 mF1(L1)=0.3504  acc(L0)=0.3250 mF1(L0)=0.3013
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L1', 4, 7)  acc(L1)=0.3812 mF1(L1)=0.3373  acc(L0)=0.2856 mF1(L0)=0.2804
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L1', 0, 42)  acc(L1)=0.5101 mF1(L1)=0.4280  acc(L0)=0.4446 mF1(L0)=0.3775
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L1', 0, 7)  acc(L1)=0.4893 mF1(L1)=0.4301  acc(L0)=0.4365 mF1(L0)=0.3867
+  ('physio', 'nb_lstm', 'L1', 1, 42)  acc(L1)=0.5310 mF1(L1)=0.3610  acc(L0)=0.3767 mF1(L0)=0.2807
+  ('physio', 'nb_lstm', 'L1', 1, 7)  acc(L1)=0.5371 mF1(L1)=0.3209  acc(L0)=0.3784 mF1(L0)=0.2546
+  ('physio', 'nb_lstm', 'L1', 2, 42)  acc(L1)=0.4704 mF1(L1)=0.3920  acc(L0)=0.3848 mF1(L0)=0.3480
+  ('physio', 'nb_lstm', 'L1', 2, 7)  acc(L1)=0.5009 mF1(L1)=0.3025  acc(L0)=0.3459 mF1(L0)=0.2338
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L1', 3, 42)  acc(L1)=0.4547 mF1(L1)=0.3652  acc(L0)=0.4117 mF1(L0)=0.3666
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L1', 3, 7)  acc(L1)=0.5256 mF1(L1)=0.4717  acc(L0)=0.4068 mF1(L0)=0.3863
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L1', 4, 42)  acc(L1)=0.5759 mF1(L1)=0.4123  acc(L0)=0.4131 mF1(L0)=0.3453
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L1', 4, 7)  acc(L1)=0.4815 mF1(L1)=0.3165  acc(L0)=0.2990 mF1(L0)=0.2363
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L1', 0, 42)  acc(L1)=0.3478 mF1(L1)=0.3243  acc(L0)=0.3275 mF1(L0)=0.3098
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L1', 0, 7)  acc(L1)=0.3281 mF1(L1)=0.3133  acc(L0)=0.2823 mF1(L0)=0.2581
+  ('dual', 'nb_lstm', 'L1', 1, 42)  acc(L1)=0.3202 mF1(L1)=0.2710  acc(L0)=0.2927 mF1(L0)=0.2680
+  ('dual', 'nb_lstm', 'L1', 1, 7)  acc(L1)=0.3904 mF1(L1)=0.3542  acc(L0)=0.3482 mF1(L0)=0.3421
+  ('dual', 'nb_lstm', 'L1', 2, 42)  acc(L1)=0.3752 mF1(L1)=0.2801  acc(L0)=0.2442 mF1(L0)=0.2120
+  ('dual', 'nb_lstm', 'L1', 2, 7)  acc(L1)=0.3363 mF1(L1)=0.3358  acc(L0)=0.2873 mF1(L0)=0.2797
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L1', 3, 42)  acc(L1)=0.4706 mF1(L1)=0.3698  acc(L0)=0.3740 mF1(L0)=0.3160
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L1', 3, 7)  acc(L1)=0.3713 mF1(L1)=0.3520  acc(L0)=0.3010 mF1(L0)=0.2930
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L1', 4, 42)  acc(L1)=0.4965 mF1(L1)=0.4073  acc(L0)=0.3569 mF1(L0)=0.3363
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L1', 4, 7)  acc(L1)=0.4224 mF1(L1)=0.3390  acc(L0)=0.3331 mF1(L0)=0.3093
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L0', 0, 42)  acc(L1)=0.2626 mF1(L1)=0.2295  acc(L0)=0.2719 mF1(L0)=0.2169
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L0', 0, 7)  acc(L1)=0.2701 mF1(L1)=0.2522  acc(L0)=0.3154 mF1(L0)=0.2992
+  ('tri', 'nb_lstm', 'L0', 1, 42)  acc(L1)=0.3355 mF1(L1)=0.3324  acc(L0)=0.3377 mF1(L0)=0.3280
+  ('tri', 'nb_lstm', 'L0', 1, 7)  acc(L1)=0.3526 mF1(L1)=0.3444  acc(L0)=0.3608 mF1(L0)=0.3585
+  ('tri', 'nb_lstm', 'L0', 2, 42)  acc(L1)=0.3058 mF1(L1)=0.2934  acc(L0)=0.3579 mF1(L0)=0.3522
+  ('tri', 'nb_lstm', 'L0', 2, 7)  acc(L1)=0.3465 mF1(L1)=0.2904  acc(L0)=0.3537 mF1(L0)=0.3251
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L0', 3, 42)  acc(L1)=0.3195 mF1(L1)=0.2482  acc(L0)=0.3462 mF1(L0)=0.2518
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L0', 3, 7)  acc(L1)=0.2841 mF1(L1)=0.2747  acc(L0)=0.2824 mF1(L0)=0.2560
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L0', 4, 42)  acc(L1)=0.3581 mF1(L1)=0.3365  acc(L0)=0.3656 mF1(L0)=0.3591
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri', 'nb_lstm', 'L0', 4, 7)  acc(L1)=0.4403 mF1(L1)=0.3748  acc(L0)=0.3401 mF1(L0)=0.3258
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L0', 0, 42)  acc(L1)=0.2516 mF1(L1)=0.2397  acc(L0)=0.2997 mF1(L0)=0.2809
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L0', 0, 7)  acc(L1)=0.3362 mF1(L1)=0.2997  acc(L0)=0.3901 mF1(L0)=0.3393
+  ('dual', 'nb_lstm', 'L0', 1, 42)  acc(L1)=0.3405 mF1(L1)=0.2998  acc(L0)=0.2669 mF1(L0)=0.2582
+  ('dual', 'nb_lstm', 'L0', 1, 7)  acc(L1)=0.4245 mF1(L1)=0.4262  acc(L0)=0.4053 mF1(L0)=0.4032
+  ('dual', 'nb_lstm', 'L0', 2, 42)  acc(L1)=0.3381 mF1(L1)=0.3378  acc(L0)=0.3639 mF1(L0)=0.3575
+  ('dual', 'nb_lstm', 'L0', 2, 7)  acc(L1)=0.3728 mF1(L1)=0.3274  acc(L0)=0.3986 mF1(L0)=0.3791
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L0', 3, 42)  acc(L1)=0.3402 mF1(L1)=0.2935  acc(L0)=0.3032 mF1(L0)=0.2506
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L0', 3, 7)  acc(L1)=0.2814 mF1(L1)=0.2392  acc(L0)=0.2928 mF1(L0)=0.2777
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L0', 4, 42)  acc(L1)=0.3187 mF1(L1)=0.3129  acc(L0)=0.4003 mF1(L0)=0.3658
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('dual', 'nb_lstm', 'L0', 4, 7)  acc(L1)=0.3256 mF1(L1)=0.3148  acc(L0)=0.3673 mF1(L0)=0.3716
+  ('physio', 'nb_lstm', 'L0', 0, 42)  acc(L1)=0.3959 mF1(L1)=0.2076  acc(L0)=0.3368 mF1(L0)=0.1851
+  ('physio', 'nb_lstm', 'L0', 0, 7)  acc(L1)=0.3414 mF1(L1)=0.1810  acc(L0)=0.3339 mF1(L0)=0.1757
+  ('physio', 'nb_lstm', 'L0', 1, 42)  acc(L1)=0.2180 mF1(L1)=0.1204  acc(L0)=0.3306 mF1(L0)=0.1666
+  ('physio', 'nb_lstm', 'L0', 1, 7)  acc(L1)=0.3284 mF1(L1)=0.3212  acc(L0)=0.3602 mF1(L0)=0.3243
+  ('physio', 'nb_lstm', 'L0', 2, 42)  acc(L1)=0.2950 mF1(L1)=0.2836  acc(L0)=0.3674 mF1(L0)=0.3354
+  ('physio', 'nb_lstm', 'L0', 2, 7)  acc(L1)=0.3022 mF1(L1)=0.2802  acc(L0)=0.3764 mF1(L0)=0.2869
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L0', 3, 42)  acc(L1)=0.3833 mF1(L1)=0.2959  acc(L0)=0.3233 mF1(L0)=0.2683
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L0', 3, 7)  acc(L1)=0.3969 mF1(L1)=0.3764  acc(L0)=0.4106 mF1(L0)=0.3775
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L0', 4, 42)  acc(L1)=0.2428 mF1(L1)=0.1937  acc(L0)=0.3233 mF1(L0)=0.2344
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio', 'nb_lstm', 'L0', 4, 7)  acc(L1)=0.2341 mF1(L1)=0.2020  acc(L0)=0.3262 mF1(L0)=0.2545
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L1', 0, 42)  acc(L1)=0.3426 mF1(L1)=0.3144  acc(L0)=0.3217 mF1(L0)=0.3052
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L1', 0, 7)  acc(L1)=0.3165 mF1(L1)=0.3170  acc(L0)=0.2672 mF1(L0)=0.2668
+  ('tri_mar0', 'nb_lstm', 'L1', 1, 42)  acc(L1)=0.4426 mF1(L1)=0.3912  acc(L0)=0.3487 mF1(L0)=0.3371
+  ('tri_mar0', 'nb_lstm', 'L1', 1, 7)  acc(L1)=0.3871 mF1(L1)=0.2947  acc(L0)=0.3344 mF1(L0)=0.2948
+  ('tri_mar0', 'nb_lstm', 'L1', 2, 42)  acc(L1)=0.3621 mF1(L1)=0.3369  acc(L0)=0.2873 mF1(L0)=0.2758
+  ('tri_mar0', 'nb_lstm', 'L1', 2, 7)  acc(L1)=0.3896 mF1(L1)=0.3455  acc(L0)=0.3651 mF1(L0)=0.3391
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L1', 3, 42)  acc(L1)=0.4318 mF1(L1)=0.2671  acc(L0)=0.2863 mF1(L0)=0.1933
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L1', 3, 7)  acc(L1)=0.3746 mF1(L1)=0.3323  acc(L0)=0.3195 mF1(L0)=0.3029
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L1', 4, 42)  acc(L1)=0.4479 mF1(L1)=0.3544  acc(L0)=0.3540 mF1(L0)=0.3241
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L1', 4, 7)  acc(L1)=0.3447 mF1(L1)=0.2949  acc(L0)=0.3314 mF1(L0)=0.3146
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L1', 0, 42)  acc(L1)=0.5664 mF1(L1)=0.5234  acc(L0)=0.4580 mF1(L0)=0.4301
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L1', 0, 7)  acc(L1)=0.5733 mF1(L1)=0.5420  acc(L0)=0.4707 mF1(L0)=0.4551
+  ('physio_stats', 'nb_lstm', 'L1', 1, 42)  acc(L1)=0.6431 mF1(L1)=0.5489  acc(L0)=0.4443 mF1(L0)=0.3984
+  ('physio_stats', 'nb_lstm', 'L1', 1, 7)  acc(L1)=0.6903 mF1(L1)=0.6073  acc(L0)=0.4931 mF1(L0)=0.4483
+  ('physio_stats', 'nb_lstm', 'L1', 2, 42)  acc(L1)=0.5937 mF1(L1)=0.5489  acc(L0)=0.4075 mF1(L0)=0.3900
+  ('physio_stats', 'nb_lstm', 'L1', 2, 7)  acc(L1)=0.5416 mF1(L1)=0.4952  acc(L0)=0.3764 mF1(L0)=0.3708
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L1', 3, 42)  acc(L1)=0.5758 mF1(L1)=0.5210  acc(L0)=0.4258 mF1(L0)=0.4131
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L1', 3, 7)  acc(L1)=0.5780 mF1(L1)=0.4948  acc(L0)=0.4188 mF1(L0)=0.3909
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L1', 4, 42)  acc(L1)=0.6535 mF1(L1)=0.5382  acc(L0)=0.4189 mF1(L0)=0.3822
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L1', 4, 7)  acc(L1)=0.6251 mF1(L1)=0.4944  acc(L0)=0.3859 mF1(L0)=0.3406
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L0', 0, 42)  acc(L1)=0.3229 mF1(L1)=0.2971  acc(L0)=0.3536 mF1(L0)=0.3260
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L0', 0, 7)  acc(L1)=0.2835 mF1(L1)=0.2703  acc(L0)=0.3501 mF1(L0)=0.3268
+  ('tri_mar0', 'nb_lstm', 'L0', 1, 42)  acc(L1)=0.3998 mF1(L1)=0.3481  acc(L0)=0.3229 mF1(L0)=0.3097
+  ('tri_mar0', 'nb_lstm', 'L0', 1, 7)  acc(L1)=0.4421 mF1(L1)=0.4271  acc(L0)=0.4086 mF1(L0)=0.4088
+  ('tri_mar0', 'nb_lstm', 'L0', 2, 42)  acc(L1)=0.3196 mF1(L1)=0.3086  acc(L0)=0.3058 mF1(L0)=0.3051
+  ('tri_mar0', 'nb_lstm', 'L0', 2, 7)  acc(L1)=0.3597 mF1(L1)=0.3287  acc(L0)=0.3627 mF1(L0)=0.3566
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L0', 3, 42)  acc(L1)=0.3173 mF1(L1)=0.3159  acc(L0)=0.3402 mF1(L0)=0.3275
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L0', 3, 7)  acc(L1)=0.3222 mF1(L1)=0.2733  acc(L0)=0.3299 mF1(L0)=0.2788
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L0', 4, 42)  acc(L1)=0.3633 mF1(L1)=0.3391  acc(L0)=0.3453 mF1(L0)=0.3452
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('tri_mar0', 'nb_lstm', 'L0', 4, 7)  acc(L1)=0.4473 mF1(L1)=0.3860  acc(L0)=0.4537 mF1(L0)=0.4210
+  ('physio_stats', 'nb_lstm', 'L0', 0, 42)  acc(L1)=0.4516 mF1(L1)=0.3153  acc(L0)=0.3849 mF1(L0)=0.2847
+  ('physio_stats', 'nb_lstm', 'L0', 0, 7)  acc(L1)=0.3362 mF1(L1)=0.1678  acc(L0)=0.3287 mF1(L0)=0.1649
+  ('physio_stats', 'nb_lstm', 'L0', 1, 42)  acc(L1)=0.4514 mF1(L1)=0.3508  acc(L0)=0.3394 mF1(L0)=0.2775
+  ('physio_stats', 'nb_lstm', 'L0', 1, 7)  acc(L1)=0.3992 mF1(L1)=0.3343  acc(L0)=0.4009 mF1(L0)=0.2974
+  ('physio_stats', 'nb_lstm', 'L0', 2, 42)  acc(L1)=0.4225 mF1(L1)=0.3999  acc(L0)=0.3878 mF1(L0)=0.3847
+  ('physio_stats', 'nb_lstm', 'L0', 2, 7)  acc(L1)=0.3818 mF1(L1)=0.3699  acc(L0)=0.4147 mF1(L0)=0.4007
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L0', 3, 42)  acc(L1)=0.4771 mF1(L1)=0.4015  acc(L0)=0.3795 mF1(L0)=0.3485
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L0', 3, 7)  acc(L1)=0.4373 mF1(L1)=0.4071  acc(L0)=0.3839 mF1(L0)=0.3760
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L0', 4, 42)  acc(L1)=0.4531 mF1(L1)=0.3052  acc(L0)=0.3389 mF1(L0)=0.2722
+<PROJECT_ROOT>\.venv\lib\site-packages\sklearn\metrics\_classification.py:2801: UserWarning: y_pred contains classes not in y_true
+  warnings.warn("y_pred contains classes not in y_true")
+  ('physio_stats', 'nb_lstm', 'L0', 4, 7)  acc(L1)=0.4513 mF1(L1)=0.3637  acc(L0)=0.3888 mF1(L0)=0.3473
+
+=== TỔNG HỢP (mean ± std qua fold x seed) ===
+tri|nb_lstm|L1                   L1: acc=0.3901±0.0424 mF1=0.3240 | L0: acc=0.3250±0.0305 mF1=0.2968
+physio|nb_lstm|L1                L1: acc=0.5077±0.0341 mF1=0.3800 | L0: acc=0.3897±0.0412 mF1=0.3216
+dual|nb_lstm|L1                  L1: acc=0.3859±0.0571 mF1=0.3347 | L0: acc=0.3147±0.0379 mF1=0.2924
+tri|nb_lstm|L0                   L1: acc=0.3275±0.0496 mF1=0.2977 | L0: acc=0.3332±0.0312 mF1=0.3073
+dual|nb_lstm|L0                  L1: acc=0.3330±0.0443 mF1=0.3091 | L0: acc=0.3488±0.0499 mF1=0.3284
+physio|nb_lstm|L0                L1: acc=0.3138±0.0637 mF1=0.2462 | L0: acc=0.3489±0.0275 mF1=0.2609
+tri_mar0|nb_lstm|L1              L1: acc=0.3840±0.0427 mF1=0.3248 | L0: acc=0.3216±0.0305 mF1=0.2954
+physio_stats|nb_lstm|L1          L1: acc=0.6041±0.0444 mF1=0.5314 | L0: acc=0.4299±0.0350 mF1=0.4019
+tri_mar0|nb_lstm|L0              L1: acc=0.3578±0.0529 mF1=0.3294 | L0: acc=0.3573±0.0413 mF1=0.3405
+physio_stats|nb_lstm|L0          L1: acc=0.4262±0.0402 mF1=0.3416 | L0: acc=0.3747±0.0274 mF1=0.3154
+[run] xong sau 9336.8s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261021_064925_uta_cv_main\metrics.json

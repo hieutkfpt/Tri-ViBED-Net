@@ -1,0 +1,19 @@
+[run] <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261025_162100_export_app_models
+UTA: 8777 đoạn, 48 người, nhãn L0 [2928, 2931, 2918]
+đoạn hiệu chỉnh: 989 (1/3 đầu video Tỉnh táo mỗi người)
+  CV fold 0: đoạn 0.520 · 1 phút 0.521
+  CV fold 1: đoạn 0.636 · 1 phút 0.680
+  CV fold 2: đoạn 0.498 · 1 phút 0.502
+  CV fold 3: đoạn 0.604 · 1 phút 0.626
+  CV fold 4: đoạn 0.535 · 1 phút 0.570
+CV HGB stats80_cal: 0.558 ± 0.052 (research 0,558 ± 0,052) -> KHỚP
+HGB cuối: 7788 đoạn, 100 vòng · sai số numpy/sklearn 0.00e+00
+hiệu chỉnh chuỗi eye: (8777, 60, 8), giá trị không hữu hạn (64 mẫu đầu) = 0
+LSTM cuối: val 0.649 (người chưa thấy) · sai số numpy/torch 2.10e-07
+<PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\export_app_models.py:274: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  obj = torch.load(ck, map_location="cpu")
+Ngáp: runs\20261020_210806_yawdd_subject_deep\ckpt_F_eye_stats_concat_seed42.pt · test fold 0 0.909 · sai số numpy/torch 3.10e-07
+[run] xong sau 61.0s -> <PROJECT_ROOT>\VibedNet\ViBED-Net\research_v2\runs\20261025_162100_export_app_models\metrics.json
+
+XONG — app sẵn sàng.
+Đã ghi vào: <PROJECT_ROOT>\FatigueMonitor\models
